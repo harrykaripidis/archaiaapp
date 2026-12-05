@@ -1,0 +1,10 @@
+# Κλειδιά υπογραφής: ΠΟΤΕ στο GitHub
+*.jks
+*.keystore
+*.idsig
+# Παραγόμενα
+dist/
+android/build/
+android/*.apk
+node_modules/
+*.png.tmp
