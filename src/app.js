@@ -1,4 +1,4 @@
-const VERSION='3.4';
+const VERSION='3.5';
 const ICON={
  home:'<path d="M3 10 12 4l9 6M5 10v9M9 10v9M15 10v9M19 10v9M3 21h18"/>',
  lessons:'<path d="M4 4h12a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3zM4 17a3 3 0 0 1 3-3h12"/>',
