@@ -1,0 +1,1367 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Αρχαία από την αρχή</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=GFS+Didot&family=Noto+Sans:wght@400;500;700&display=swap">
+<style>
+/* Διάταξη: splash, μετά οθόνες με κάτω μπάρα. Ύφος ερυθρόμορφου αγγείου: πηλός, μαύρο μελάνι, τερακότα, μαίανδρος. */
+:root{--bg:#ead6b6;--card:#f5e8cf;--ink:#1f1510;--mute:#6a5646;--line:#cdb48d;--acc:#b0431d;--on:#fff6e6;--ok:#2d6a3e;--okbg:#d3e4c3;--no:#9b1b30;--nobg:#f0cfc4;--bar:#1f1510;--barfg:#ead6b6;
+--u0:#b0431d;--u1:#9a6a12;--u2:#4f6a2c;--u3:#2f4d73;--u4:#7a3b64;--u5:#1d6b62;
+--disp:'GFS Didot','Noto Serif',serif;--body:'Noto Sans',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17100d;--card:#241913;--ink:#f1dfc3;--mute:#b19a80;--line:#4a3629;--acc:#e47a4b;--on:#1c110b;--ok:#9bd3a3;--okbg:#1d3524;--no:#ffa0ad;--nobg:#47212a;--bar:#0e0907;--barfg:#f1dfc3;--u0:#e47a4b;--u1:#e0b25a;--u2:#a9bb6e;--u3:#7fa6d6;--u4:#d391bb;--u5:#6cc7bb;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17100d;--card:#241913;--ink:#f1dfc3;--mute:#b19a80;--line:#4a3629;--acc:#e47a4b;--on:#1c110b;--ok:#9bd3a3;--okbg:#1d3524;--no:#ffa0ad;--nobg:#47212a;--bar:#0e0907;--barfg:#f1dfc3;--u0:#e47a4b;--u1:#e0b25a;--u2:#a9bb6e;--u3:#7fa6d6;--u4:#d391bb;--u5:#6cc7bb;color-scheme:dark}
+*{box-sizing:border-box}
+body{background-color:var(--bg);background-image:radial-gradient(var(--line) 1px,transparent 1.4px);background-size:22px 22px;color:var(--ink);font:1rem/1.6 var(--body)}
+g,.gr{font-family:var(--disp);font-size:1.12em}
+h1,h2,h3{font-family:var(--disp);font-weight:400;text-wrap:balance;margin:0}
+h3{font-size:1.25rem}
+.wrap{max-width:720px;margin:0 auto;padding-block:0 100px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));animation:enterUp .9s cubic-bezier(.2,.7,.2,1) 3.9s both}
+@keyframes enterUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes enterNav{from{opacity:0;transform:translateY(100%)}to{opacity:1;transform:none}}
+.meander{height:12px;background:var(--acc);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12'%3E%3Cpath d='M0 11h20V1H5v7h10V4' fill='none' stroke='%23000' stroke-width='2'/%3E%3C/svg%3E") repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12'%3E%3Cpath d='M0 11h20V1H5v7h10V4' fill='none' stroke='%23000' stroke-width='2'/%3E%3C/svg%3E") repeat-x;margin-top:14px}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);display:flex;justify-content:space-between;align-items:center;padding:10px 0 4px}
+.brand{font:500 .8rem var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h2.pg{font-size:1.9rem;line-height:1.2;margin:12px 0 4px}
+.mute{color:var(--mute)}
+button{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--ink);border-radius:2px;padding:9px 14px;cursor:pointer;transition:background .15s,transform .1s}
+button:hover{background:var(--line)}button:active{transform:translateY(1px)}button:focus-visible,input:focus-visible,[role=button]:focus-visible{outline:3px solid var(--acc);outline-offset:2px}button:disabled{cursor:default}
+.primary,.chip[aria-pressed="true"],.seg .on{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.primary:hover,.seg .on:hover{background:var(--acc);filter:brightness(1.08)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 2px 8px;scrollbar-width:thin}
+.chip{white-space:nowrap}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+.card{background:var(--card);border:1.5px solid var(--ink);border-radius:2px;padding:18px;margin-top:14px;box-shadow:4px 4px 0 var(--ink);outline:1px solid var(--line);outline-offset:-7px}
+.card.flat{box-shadow:none;outline:0}
+.hero{display:grid;grid-template-columns:1fr 130px;gap:14px;align-items:center}
+.hero .big{font:400 2.5rem/1.1 var(--disp)}
+.temple{width:100%;height:auto}
+.lvl-name{display:inline-block;margin:6px 0 0;padding:1px 10px;border:1.5px solid var(--acc);color:var(--acc);font-size:.85rem;font-weight:500}
+.progress{height:8px;background:var(--line);margin:10px 0;border:1px solid var(--ink)}.progress i{display:block;height:100%;background:var(--acc);transition:width .6s}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.stat{border:1.5px solid var(--ink);padding:10px 6px;text-align:center;background:var(--card)}
+.stat b{display:block;font:400 1.7rem/1.2 var(--disp);color:var(--acc)}.stat span{font-size:.78rem;color:var(--mute);line-height:1.2;display:block}
+.ringrow{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center}
+.ring{width:96px;height:96px}.ring text{font:400 22px var(--disp);fill:var(--ink)}
+.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.quick button{padding:10px 4px;font-size:.9rem}
+.fact{font-size:1.05rem}
+.wod{display:flex;flex-direction:column;gap:2px}.wod .w{font:400 2rem var(--disp)}
+.medals{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin-top:12px}
+.medal{border:1.5px solid var(--ink);padding:10px 8px;text-align:center;background:var(--card)}
+.medal .m{width:46px;height:46px;border-radius:50%;margin:0 auto 6px;display:grid;place-items:center;background:var(--acc);color:var(--on);font:400 1.3rem var(--disp)}
+.medal b{display:block;font-weight:500;font-size:.9rem}.medal small{color:var(--mute);font-size:.78rem}
+.medal.off{opacity:.45;filter:grayscale(1)}
+.unit{font:500 .8rem var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--c);margin:26px 0 8px;display:flex;gap:10px;align-items:center}.unit:after{content:"";flex:1;border-top:2px solid var(--c)}
+.list{display:grid;gap:8px}
+.row{display:grid;grid-template-columns:46px 1fr auto;gap:12px;align-items:center;text-align:left;padding:10px 12px;width:100%}
+.gl{width:46px;height:46px;border-radius:50%;border:2px solid var(--c);color:var(--c);display:grid;place-items:center;font:400 1.15rem var(--disp);background:var(--bg)}
+.row.done .gl{background:var(--c);color:var(--on)}
+.row b{display:block;font:400 1.15rem var(--disp)}.row small{color:var(--mute)}
+.tag{font-size:.9rem;color:var(--mute);white-space:nowrap}.tag.ok{color:var(--ok);font-weight:700}
+.lhead{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center;margin-top:10px}
+.lhead .gl{width:64px;height:64px;font-size:1.5rem}
+.lhead h2{margin:2px 0}.ulbl{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--c);font-weight:500}
+.scroll{overflow-x:auto;margin:6px 0}table{border-collapse:collapse;width:100%}
+th,td{border-bottom:1px solid var(--line);padding:6px 10px;text-align:left;white-space:nowrap}
+th{font-size:.82rem;color:var(--mute);font-weight:500}td{font-family:var(--disp);font-size:1.15rem}
+td.t,th.t{white-space:normal;min-width:7rem}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin:12px 0}
+.opts button{font-family:var(--disp);font-size:1.15rem;padding:12px}
+.opts .right{background:var(--okbg);border-color:var(--ok);color:var(--ok);font-weight:700}
+.opts .wrong{background:var(--nobg);border-color:var(--no);color:var(--no)}
+.fl{perspective:1200px;margin-top:14px}
+.fl .inner{display:grid;transition:transform .55s;transform-style:preserve-3d;cursor:pointer}
+.fl.flipped .inner{transform:rotateY(180deg)}
+.face{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;min-height:240px;display:grid;place-content:center;text-align:center;gap:8px;padding:18px;background:var(--card);border:1.5px solid var(--ink);box-shadow:4px 4px 0 var(--ink);outline:1px solid var(--line);outline-offset:-8px}
+.face.back{transform:rotateY(180deg)}
+.face .big{font:400 2.8rem/1.15 var(--disp)}
+.words{font:400 1.7rem/2 var(--disp);display:flex;flex-wrap:wrap;gap:0 6px}
+.words button{font:inherit;background:none;border:0;border-bottom:2px dotted var(--acc);border-radius:0;padding:0 2px}
+.words button[aria-pressed="true"]{color:var(--acc);border-bottom-style:solid}
+.gloss{min-height:3em;color:var(--mute)}
+.seg{display:grid;grid-template-columns:repeat(var(--n,2),1fr);border:1.5px solid var(--ink);margin-top:12px}.seg button{border:0;border-radius:0;padding:9px 4px;font-size:.9rem}
+.seg.two{grid-template-columns:1fr 1fr}.seg.three{grid-template-columns:repeat(3,1fr)}.seg.three button+button{border-left:0}.qn{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0}.qn .chip{min-width:44px}.drow{display:grid;grid-template-columns:2.2em 1fr;gap:2px 8px;align-items:baseline;text-align:left;width:100%;margin-top:8px;padding:10px 12px}.drow .dn{color:var(--mute);font-size:.8rem}.drow .dg{font:400 1.25rem 'GFS Didot','Noto Serif',serif}.drow .dm{grid-column:2;color:var(--mute)}.drow[aria-expanded=true]{border-color:var(--acc)}.drow[aria-expanded=true] .dm{color:var(--ink)}.sp-logo{width:min(210px,54vw);height:auto;opacity:0;transform:scale(.88);animation:logoIn 1.1s cubic-bezier(.2,.7,.2,1) .15s forwards}@keyframes logoIn{to{opacity:1;transform:none}}.seg.four{grid-template-columns:1fr 1fr}
+.seg.four button+button{border-left:0}
+.lv{font-size:.75rem;border:1px solid var(--ink);padding:1px 8px;margin-left:8px;vertical-align:middle;font-family:var(--body)}
+input[type=search]{width:100%;margin-top:12px;padding:11px 12px;font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--ink);border-radius:2px}
+.dr{display:grid;grid-template-columns:1fr 1.2fr;gap:0 12px;padding:8px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.dr small{grid-column:1/-1;color:var(--mute)}
+details summary{cursor:pointer;color:var(--acc);margin-top:8px}
+ul{padding-left:1.2em}li{margin:4px 0}
+.win{text-align:center}.win svg{display:block;margin:0 auto 4px}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;background:var(--bar);color:var(--barfg);display:flex;justify-content:center;z-index:5;padding-bottom:env(safe-area-inset-bottom,0px);animation:enterNav .8s cubic-bezier(.2,.7,.2,1) 4s both}
+nav.tabs .in{position:relative;display:grid;grid-template-columns:repeat(5,1fr);width:100%;max-width:720px}
+nav.tabs button{background:none;color:var(--barfg);border:0;border-top:3px solid transparent;border-radius:0;padding:8px 2px 9px;font-size:.74rem;display:grid;gap:2px;justify-items:center}
+nav.tabs svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+nav.tabs button[aria-current="page"]{color:var(--acc)}
+nav.tabs .ind{position:absolute;top:0;left:0;width:20%;height:3px;background:var(--acc);transform:translateX(calc(var(--i,0)*100%));transition:transform .4s cubic-bezier(.3,.8,.25,1)}
+.foot{margin:26px 0 0;text-align:center;color:var(--mute);font-size:.85rem}.foot b{font:400 1.1rem var(--disp);color:var(--ink)}
+/* Splash: μόνιμα σκούρο, ανεξάρτητο από το θέμα */
+#splash{position:fixed;inset:0;z-index:100;background:#17100d;color:#f1dfc3;display:grid;place-items:center;overflow:hidden;cursor:pointer;animation:spOut .9s ease 3.8s forwards}
+@keyframes spOut{to{opacity:0;transform:scale(1.07);visibility:hidden}}
+#splash .meander{position:absolute;left:0;right:0;margin:0;background:#e47a4b;opacity:.9}
+#splash .m1{top:calc(env(safe-area-inset-top,0px) + 18px)}#splash .m2{bottom:calc(env(safe-area-inset-bottom,0px) + 18px)}
+.sp-in{display:grid;gap:20px;justify-items:center;text-align:center;padding:24px;max-width:100%}
+.sp-t{width:min(220px,58vw);height:auto;overflow:visible}
+.sp-t path{fill:none;stroke:#e47a4b;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.1s ease calc(var(--d)*1s) forwards}
+.sp-t .fillme{fill:#e47a4b;fill-opacity:0;animation:draw 1.1s ease calc(var(--d)*1s) forwards,fillin .7s ease 1.6s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}@keyframes fillin{to{fill-opacity:.35}}
+.sp-title{font:400 clamp(1.9rem,8vw,2.6rem)/1.15 'GFS Didot','Noto Serif',serif;opacity:0;animation:rise .9s ease 1s forwards;text-wrap:balance}
+.sp-by{opacity:0;animation:rise .9s ease 1.8s forwards;display:grid;gap:2px}
+.sp-by small{letter-spacing:.22em;text-transform:uppercase;color:#b19a80;font-size:.75rem}
+.sp-by b{font:400 1.6rem 'GFS Didot','Noto Serif',serif}
+.sp-bar{width:150px;height:3px;background:#4a3629;overflow:hidden;margin-top:6px}
+.sp-bar i{display:block;height:100%;background:#e47a4b;transform:scaleX(0);transform-origin:left;animation:barfill 3.7s linear forwards}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}@keyframes barfill{to{transform:scaleX(1)}}
+body.skip #splash{display:none}body.skip .wrap,body.skip nav.tabs{animation:none}
+
+@media (prefers-reduced-motion:reduce){
+ #splash{animation:spOut .01s linear 1.4s forwards}.wrap{animation:enterUp .01s linear 1.4s both}nav.tabs{animation:enterNav .01s linear 1.4s both}
+ .sp-t path{animation:none;stroke-dashoffset:0}.sp-t .fillme{animation:none;stroke-dashoffset:0;fill-opacity:.35}.sp-title,.sp-by{animation:none;opacity:1}.sp-bar i{animation:none;transform:scaleX(1)}.fl .inner{transition:none}}
+
+/* --- v3.1: κεφαλίδα, ρυθμίσεις, έκδοση, κινήσεις --- */
+.gear{width:42px;height:42px;padding:0;display:grid;place-items:center;border-radius:50%}
+.gear svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .5s cubic-bezier(.3,.8,.25,1)}
+.gear:hover svg,.gear:focus-visible svg{transform:rotate(90deg)}
+.ver{position:fixed;right:max(10px,env(safe-area-inset-right,0px));bottom:calc(var(--tabh,66px) + 4px);font:400 10px/1 var(--body);letter-spacing:.06em;color:var(--mute);pointer-events:none;z-index:4;text-shadow:0 0 3px var(--bg),0 0 5px var(--bg),0 0 5px var(--bg);animation:fadeIn .6s ease 4.2s both}
+#splash .ver{position:absolute;bottom:calc(env(safe-area-inset-bottom,0px) + 44px);right:16px;color:#b19a80;animation:none}
+body.skip .ver{animation:none}
+.primary{box-shadow:2px 2px 0 var(--ink)}.primary:active{box-shadow:0 0 0 var(--ink)}
+h3.sec{display:flex;align-items:center;gap:12px;margin-top:26px}h3.sec:after{content:"";flex:1;border-top:1.5px solid var(--line)}
+.row{border-left:6px solid var(--c);transition:transform .15s,background .15s}.row:hover{transform:translateX(3px)}
+.sun{position:relative;isolation:isolate}
+.sun:before{content:"";position:absolute;inset:-14px -10px -6px;z-index:-1;background:repeating-conic-gradient(from -70deg at 50% 100%,var(--line) 0 5deg,transparent 5deg 11deg);-webkit-mask:linear-gradient(#000 20%,transparent);mask:linear-gradient(#000 20%,transparent);opacity:.9}
+.ring circle{transition:stroke-dasharray 1s cubic-bezier(.3,.8,.25,1)}
+.progress i{transition:width .9s cubic-bezier(.3,.8,.25,1)}
+.opts .right{animation:pop .4s}.opts .wrong{animation:shake .4s}
+@keyframes pop{0%{transform:scale(1)}45%{transform:scale(1.045)}100%{transform:scale(1)}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}@keyframes fadeOut{to{opacity:0}}
+@keyframes sheetUp{from{transform:translateY(100%)}to{transform:none}}@keyframes sheetDown{to{transform:translateY(100%)}}
+@keyframes inn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+main.stag>*{animation:inn .5s cubic-bezier(.2,.7,.2,1) both}
+main.stag>*:nth-child(2){animation-delay:.05s}main.stag>*:nth-child(3){animation-delay:.1s}main.stag>*:nth-child(4){animation-delay:.15s}main.stag>*:nth-child(5){animation-delay:.2s}main.stag>*:nth-child(6){animation-delay:.25s}main.stag>*:nth-child(n+7){animation-delay:.3s}
+.win{position:relative;overflow:hidden}.win svg{animation:pop .7s}
+.cf i{position:absolute;top:-12px;left:var(--x);width:7px;height:12px;background:var(--c);opacity:0;animation:fall 1.7s ease-in var(--dl) forwards;pointer-events:none}
+@keyframes fall{0%{opacity:1;transform:translateY(0) rotate(0)}100%{opacity:0;transform:translateY(300px) rotate(480deg)}}
+.backdrop{position:fixed;inset:0;z-index:50;background:rgba(10,6,4,.6);display:flex;align-items:flex-end;justify-content:center;animation:fadeIn .25s ease}
+.backdrop.closing{animation:fadeOut .25s ease forwards}
+.sheet{width:100%;max-width:720px;max-height:88vh;overflow:auto;background:var(--bg);color:var(--ink);border:1.5px solid var(--ink);border-bottom:0;border-radius:16px 16px 0 0;padding:10px max(16px,env(safe-area-inset-right,0px)) calc(22px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));animation:sheetUp .38s cubic-bezier(.2,.8,.2,1)}
+.closing .sheet{animation:sheetDown .25s ease forwards}
+.grab{width:44px;height:4px;background:var(--line);margin:2px auto 10px;border-radius:2px}
+.sh-head{display:flex;justify-content:space-between;align-items:center}
+.sh-head button{width:40px;height:40px;padding:0;border-radius:50%}
+.sheet h4{margin:18px 0 0;font:500 .78rem var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.sheet .seg{margin-top:8px}
+.about{margin-top:18px;padding-top:12px;border-top:1.5px solid var(--line);color:var(--mute);font-size:.9rem;text-align:center}.about b{display:block;font:400 1.15rem var(--disp);color:var(--ink)}
+body.noanim main,body.noanim main *,body.noanim .sheet,body.noanim .backdrop,body.noanim .win svg,body.noanim .nav .ind,body.noanim nav.tabs .ind{animation:none!important;transition:none!important}
+@media (prefers-reduced-motion:reduce){main.stag>*,.opts .right,.opts .wrong,.win svg,.sheet,.backdrop{animation:none}.ring circle,.progress i,nav.tabs .ind,.gear svg,.row{transition:none}.cf{display:none}}
+.spread{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.swatches{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:8px 0 2px}
+.sw{width:40px;height:40px;border-radius:50%;padding:0;border:2px solid var(--ink)}
+.sw[aria-pressed="true"]{outline:3px solid var(--ink);outline-offset:2px}
+textarea{width:100%;margin-top:8px;font:12px/1.4 ui-monospace,Menlo,Consolas,monospace;padding:8px;background:var(--card);color:var(--ink);border:1.5px solid var(--ink);border-radius:2px;resize:vertical}
+.about b{cursor:default;user-select:none;-webkit-user-select:none}
+</style>
+<div id="splash" role="presentation">
+ <div class="ver"></div>
+ <div class="meander m1"></div><div class="meander m2"></div>
+ <div class="sp-in">
+  <svg class="sp-t" viewBox="0 0 160 110" aria-hidden="true">
+   <path pathLength="1" style="--d:.1" d="M6 101H154"/><path pathLength="1" style="--d:.2" d="M13 95H147"/>
+   <path pathLength="1" style="--d:.3" d="M25 91V54H35V91"/><path pathLength="1" style="--d:.45" d="M50 91V54H60V91"/><path pathLength="1" style="--d:.6" d="M75 91V54H85V91"/><path pathLength="1" style="--d:.75" d="M100 91V54H110V91"/><path pathLength="1" style="--d:.9" d="M125 91V54H135V91"/>
+   <path pathLength="1" style="--d:.5" d="M16 54V41H144V54Z"/>
+   <path class="fillme" pathLength="1" style="--d:.7" d="M10 41L80 8L150 41Z"/>
+  </svg>
+  <div class="sp-title">Αρχαία από την αρχή</div>
+  <div class="sp-by"><small>Από τον</small><b>Χάρη Καρυπίδη</b></div>
+  <div class="sp-bar"><i></i></div>
+ </div>
+</div>
+<div class="wrap"><header class="top"><div class="brand">Αττική διάλεκτος</div><button id="gear" class="gear" aria-label="Ρυθμίσεις" title="Ρυθμίσεις"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header><div class="meander" style="margin-top:6px"></div><main id="main"></main></div>
+<nav class="tabs" aria-label="Ενότητες"><div class="in" id="tabs"></div></nav>
+<div class="ver"></div>
+<script>
+const w=s=>s.split(' ');
+const CASES=w('Ονομαστική Γενική Δοτική Αιτιατική Κλητική');
+const PERS=['α΄ ενικό','β΄ ενικό','γ΄ ενικό','α΄ πληθ.','β΄ πληθ.','γ΄ πληθ.'];
+const noun=(name,s,p)=>({name,head:['Πτώση','Ενικός','Πληθυντικός'],rows:CASES.map((c,i)=>[c,w(s)[i],w(p)[i]])});
+const verb=(name,cols,forms)=>({name,head:['Πρόσωπο',...cols],rows:PERS.map((p,i)=>[p,...forms.map(f=>w(f)[i])])});
+const grid=(name,head,rows)=>({name,head,rows:rows.map(r=>r.split('|'))});
+const GEN=['Πτώση','Αρσενικό','Θηλυκό','Ουδέτερο'];
+const P={
+art:grid('Το άρθρο',GEN,['Ονομ. εν.|ὁ|ἡ|τὸ','Γεν. εν.|τοῦ|τῆς|τοῦ','Δοτ. εν.|τῷ|τῇ|τῷ','Αιτ. εν.|τὸν|τὴν|τὸ','Ονομ. πληθ.|οἱ|αἱ|τὰ','Γεν. πληθ.|τῶν|τῶν|τῶν','Δοτ. πληθ.|τοῖς|ταῖς|τοῖς','Αιτ. πληθ.|τοὺς|τὰς|τὰ']),
+logos:noun('ὁ λόγος','λόγος λόγου λόγῳ λόγον λόγε','λόγοι λόγων λόγοις λόγους λόγοι'),
+doron:noun('τὸ δῶρον','δῶρον δώρου δώρῳ δῶρον δῶρον','δῶρα δώρων δώροις δῶρα δῶρα'),
+timi:noun('ἡ τιμή','τιμή τιμῆς τιμῇ τιμήν τιμή','τιμαί τιμῶν τιμαῖς τιμάς τιμαί'),
+chora:noun('ἡ χώρα','χώρα χώρας χώρᾳ χώραν χώρα','χῶραι χωρῶν χώραις χώρας χῶραι'),
+thal:noun('ἡ θάλασσα','θάλασσα θαλάσσης θαλάσσῃ θάλασσαν θάλασσα','θάλασσαι θαλασσῶν θαλάσσαις θαλάσσας θάλασσαι'),
+fyl:noun('ὁ φύλαξ','φύλαξ φύλακος φύλακι φύλακα φύλαξ','φύλακες φυλάκων φύλαξι(ν) φύλακας φύλακες'),
+soma:noun('τὸ σῶμα','σῶμα σώματος σώματι σῶμα σῶμα','σώματα σωμάτων σώμασι(ν) σώματα σώματα'),
+polis:noun('ἡ πόλις','πόλις πόλεως πόλει πόλιν πόλι','πόλεις πόλεων πόλεσι(ν) πόλεις πόλεις'),
+kalS:grid('καλός, καλή, καλόν (ενικός)',GEN,['Ονομαστική|καλός|καλή|καλόν','Γενική|καλοῦ|καλῆς|καλοῦ','Δοτική|καλῷ|καλῇ|καλῷ','Αιτιατική|καλόν|καλήν|καλόν','Κλητική|καλέ|καλή|καλόν']),
+kalP:grid('καλός, καλή, καλόν (πληθυντικός)',GEN,['Ονομαστική|καλοί|καλαί|καλά','Γενική|καλῶν|καλῶν|καλῶν','Δοτική|καλοῖς|καλαῖς|καλοῖς','Αιτιατική|καλούς|καλάς|καλά','Κλητική|καλοί|καλαί|καλά']),
+pron:grid('Προσωπικές αντωνυμίες',['Πτώση','ἐγώ','σύ','ἡμεῖς','ὑμεῖς'],['Ονομαστική|ἐγώ|σύ|ἡμεῖς|ὑμεῖς','Γενική|ἐμοῦ/μου|σοῦ/σου|ἡμῶν|ὑμῶν','Δοτική|ἐμοί/μοι|σοί/σοι|ἡμῖν|ὑμῖν','Αιτιατική|ἐμέ/με|σέ/σε|ἡμᾶς|ὑμᾶς']),
+outos:grid('οὗτος, αὕτη, τοῦτο',GEN,['Ονομ. εν.|οὗτος|αὕτη|τοῦτο','Γεν. εν.|τούτου|ταύτης|τούτου','Δοτ. εν.|τούτῳ|ταύτῃ|τούτῳ','Αιτ. εν.|τοῦτον|ταύτην|τοῦτο','Ονομ. πληθ.|οὗτοι|αὗται|ταῦτα','Γεν. πληθ.|τούτων|τούτων|τούτων','Δοτ. πληθ.|τούτοις|ταύταις|τούτοις','Αιτ. πληθ.|τούτους|ταύτας|ταῦτα']),
+eimi:verb('εἰμί',['Ενεστώτας','Παρατατικός','Μέλλοντας'],['εἰμί εἶ ἐστί(ν) ἐσμέν ἐστέ εἰσί(ν)','ἦ/ἦν ἦσθα ἦν ἦμεν ἦτε ἦσαν','ἔσομαι ἔσῃ/ἔσει ἔσται ἐσόμεθα ἔσεσθε ἔσονται']),
+luo:verb('λύω: βασικοί χρόνοι',['Ενεστώτας','Παρατατικός','Μέλλοντας','Αόριστος'],['λύω λύεις λύει λύομεν λύετε λύουσι(ν)','ἔλυον ἔλυες ἔλυε(ν) ἐλύομεν ἐλύετε ἔλυον','λύσω λύσεις λύσει λύσομεν λύσετε λύσουσι(ν)','ἔλυσα ἔλυσας ἔλυσε(ν) ἐλύσαμεν ἐλύσατε ἔλυσαν']),
+perf:verb('λύω: συντελικοί χρόνοι',['Παρακείμενος','Υπερσυντέλικος'],['λέλυκα λέλυκας λέλυκε(ν) λελύκαμεν λελύκατε λελύκασι(ν)','ἐλελύκειν ἐλελύκεις ἐλελύκει ἐλελύκεμεν ἐλελύκετε ἐλελύκεσαν']),
+moods:verb('λύω: εγκλίσεις ενεστώτα',['Υποτακτική','Ευκτική'],['λύω λύῃς λύῃ λύωμεν λύητε λύωσι(ν)','λύοιμι λύοις λύοι λύοιμεν λύοιτε λύοιεν']),
+imper:grid('λύω: προστακτική ενεστώτα',['Πρόσωπο','Τύπος'],['β΄ ενικό|λῦε','γ΄ ενικό|λυέτω','β΄ πληθ.|λύετε','γ΄ πληθ.|λυόντων']),
+nonfin:grid('λύω: απαρέμφατα και μετοχές (ενεργητικά)',['Χρόνος','Απαρέμφατο','Μετοχή αρσ.','Μετοχή θηλ.','Μετοχή ουδ.'],['Ενεστώτας|λύειν|λύων|λύουσα|λῦον','Μέλλοντας|λύσειν|λύσων|λύσουσα|λῦσον','Αόριστος|λῦσαι|λύσας|λύσασα|λῦσαν','Παρακείμενος|λελυκέναι|λελυκώς|λελυκυῖα|λελυκός']),
+mid:verb('λύομαι: μέση φωνή',['Ενεστώτας','Παρατατικός','Μέλλοντας','Αόριστος'],['λύομαι λύῃ/λύει λύεται λυόμεθα λύεσθε λύονται','ἐλυόμην ἐλύου ἐλύετο ἐλυόμεθα ἐλύεσθε ἐλύοντο','λύσομαι λύσῃ/λύσει λύσεται λυσόμεθα λύσεσθε λύσονται','ἐλυσάμην ἐλύσω ἐλύσατο ἐλυσάμεθα ἐλύσασθε ἐλύσαντο']),
+pass:verb('λύομαι: παθητικός αόριστος',['Αόριστος'],['ἐλύθην ἐλύθης ἐλύθη ἐλύθημεν ἐλύθητε ἐλύθησαν']),
+contr:verb('Συνηρημένα: ενεστώτας',['ποιῶ','τιμῶ','δηλῶ'],['ποιῶ ποιεῖς ποιεῖ ποιοῦμεν ποιεῖτε ποιοῦσι(ν)','τιμῶ τιμᾷς τιμᾷ τιμῶμεν τιμᾶτε τιμῶσι(ν)','δηλῶ δηλοῖς δηλοῖ δηλοῦμεν δηλοῦτε δηλοῦσι(ν)']),
+num:grid('Αριθμητικά',['Αριθμός','Αρχαία'],['1|εἷς, μία, ἕν','2|δύο','3|τρεῖς, τρία','4|τέτταρες, τέτταρα','5|πέντε','6|ἕξ','7|ἑπτά','8|ὀκτώ','9|ἐννέα','10|δέκα','20|εἴκοσι(ν)','100|ἑκατόν','1.000|χίλιοι','10.000|μύριοι']),
+prep:grid('Βασικές προθέσεις',['Πρόθεση','Πτώση','Συνηθισμένη σημασία'],['ἐν|δοτική|μέσα σε','εἰς|αιτιατική|προς τα μέσα, σε','ἐκ, ἐξ|γενική|μέσα από','ἀπό|γενική|από','πρό|γενική|πριν, μπροστά από','σύν|δοτική|μαζί με','διά|γενική / αιτιατική|διαμέσου / εξαιτίας','κατά|γενική / αιτιατική|εναντίον / σύμφωνα με','μετά|γενική / αιτιατική|μαζί με / ύστερα από','ὑπέρ|γενική / αιτιατική|για χάρη / πέρα από','ὑπό|γεν. / δοτ. / αιτ.|από (ποιητικό αίτιο) / κάτω από','περί|γεν. / δοτ. / αιτ.|σχετικά με / γύρω από'])
+};
+const DRILL={'Ονόματα':w('art logos doron timi chora thal fyl soma polis'),'Επίθετα και αντωνυμίες':w('kalS kalP pron outos'),'Ρήματα':w('eimi luo perf moods mid pass contr')};
+// Ερώτηση: 'κείμενο|σωστή|λάθος|λάθος'
+const U=['Βάσεις','Ονόματα και αντωνυμίες','Το ρήμα','Σύνταξη'];
+const L=[
+{id:'pn',u:0,s:'ἁ',t:'Πνεύματα και τόνοι',d:'Τα σημάδια του πολυτονικού',h:`<p>Κάθε λέξη που αρχίζει από φωνήεν παίρνει <b>πνεύμα</b>: <b>ψιλή</b> (<g>ἀ</g>) ή <b>δασεία</b> (<g>ἁ</g>). Στην αρχαία προφορά η δασεία ακουγόταν σαν h. Γι’ αυτό λέμε <g>καθ’ ἡμέραν</g>: το τ έγινε θ.</p><ul><li>Το αρχικό <g>υ</g> και το αρχικό <g>ρ</g> παίρνουν δασεία: <g>ὕδωρ, ῥόδον</g>.</li><li>Στις διφθόγγους το πνεύμα μπαίνει στο δεύτερο γράμμα: <g>εἰμί, οἶκος</g>.</li><li>Τόνοι: <b>οξεία</b> (<g>ά</g>), <b>βαρεία</b> (<g>ὰ</g>) και <b>περισπωμένη</b> (<g>ᾶ</g>).</li><li>Η οξεία της λήγουσας γίνεται βαρεία όταν ακολουθεί άλλη λέξη χωρίς στίξη: <g>καλὸς ἄνθρωπος</g>. Εξαιρούνται ορισμένες λέξεις, όπως οι εγκλιτικές.</li><li>Η <b>υπογεγραμμένη</b> (<g>ᾳ, ῃ, ῳ</g>) είναι ένα ι γραμμένο κάτω από το φωνήεν.</li></ul>`,
+q:['Ποια λέξη είναι γραμμένη σωστά;|ὕδωρ|ὐδωρ|ύδωρ','Πώς λέγεται το σημάδι στο ἁ;|Δασεία|Ψιλή|Περισπωμένη','Πού μπαίνει το πνεύμα στη λέξη «οικος»;|οἶκος|ὀίκος|οίκὀς','Ποιο γράμμα έχει υπογεγραμμένη;|ῳ|ῶ|ὠ','Τι πνεύμα παίρνει το αρχικό ρ;|Δασεία|Ψιλή|Κανένα']},
+{id:'pr',u:0,s:'ᾱ',t:'Προφορά και φθόγγοι',d:'Μακρά, βραχέα και δίφθογγοι',h:`<p>Η αρχαία προφορά διέφερε από τη σημερινή. Η ανασύστασή της από τους γλωσσολόγους αφορά κατά προσέγγιση την Αττική της κλασικής εποχής.</p><ul><li><b>Βραχέα</b> φωνήεντα: <g>ε, ο</g>. <b>Μακρά</b>: <g>η, ω</g>. <b>Δίχρονα</b> (άλλοτε μακρά, άλλοτε βραχέα): <g>α, ι, υ</g>.</li><li>Κύριες δίφθογγοι: <g>αι, ει, οι, υι, αυ, ευ, ηυ, ου</g>.</li><li>Στο σχολείο και σήμερα στην Ελλάδα τα αρχαία διαβάζονται συνήθως με τη νεοελληνική προφορά.</li><li>Η <b>περισπωμένη</b> μπαίνει μόνο σε μακρό φωνήεν ή δίφθογγο.</li></ul>`,
+q:['Ποια είναι τα βραχέα φωνήεντα;|ε, ο|η, ω|α, ι','Ποια είναι τα δίχρονα;|α, ι, υ|ε, η, ο|ο, ω, υ','Σε ποιο φωνήεν δεν μπαίνει ποτέ περισπωμένη;|ε|η|ω','Ποια είναι δίφθογγος;|ευ|εα|ηα','Το ω είναι:|μακρό|βραχύ|δίχρονο']},
+{id:'art',u:1,s:'ὁ',t:'Το άρθρο',d:'ὁ, ἡ, τό',h:`<p>Το άρθρο δείχνει γένος, αριθμό και πτώση, οπότε βοηθά να αναγνωρίσεις το ουσιαστικό. Σε σχέση με τα νέα ελληνικά υπάρχει η <b>δοτική</b>. Άρθρο στην κλητική δεν υπάρχει· χρησιμοποιείται συχνά το <g>ὦ</g>.</p>`,tb:['art'],
+q:['Δοτική ενικού, αρσενικό:|τῷ|τοῦ|τὸν','Ονομαστική πληθυντικού, θηλυκό:|αἱ|οἱ|ἡ','Αιτιατική πληθυντικού, αρσενικό:|τοὺς|τοῖς|τῶν','Δοτική πληθυντικού, θηλυκό:|ταῖς|τὰς|τῆς','Ονομαστική πληθυντικού, ουδέτερο:|τὰ|τὸ|οἱ']},
+{id:'b',u:1,s:'ος',t:'Β΄ κλίση',d:'λόγος, δῶρον',h:`<p>Εδώ ανήκουν κυρίως αρσενικά σε <g>-ος</g> και ουδέτερα σε <g>-ον</g>. Υπάρχουν και θηλυκά σε -ος, όπως <g>ἡ ὁδός, ἡ νῆσος</g>. Στα ουδέτερα η ονομαστική, η αιτιατική και η κλητική είναι ίδιες.</p>`,tb:['logos','doron'],
+q:['Γενική ενικού του λόγος:|λόγου|λόγῳ|λόγων','«τοῖς δώροις» είναι:|δοτική πληθυντικού|γενική πληθυντικού|ονομαστική πληθυντικού','Κλητική ενικού του λόγος:|λόγε|λόγο|λόγον','Ονομαστική πληθυντικού του δῶρον:|δῶρα|δῶροι|δώρων','Τι γένος είναι η λέξη «ὁδός»;|Θηλυκό|Αρσενικό|Ουδέτερο']},
+{id:'a',u:1,s:'η',t:'Α΄ κλίση',d:'τιμή, χώρα, θάλασσα',h:`<p>Τα θηλυκά της α΄ κλίσης λήγουν σε <g>-η</g> ή <g>-α</g>. Μετά από <g>ε, ι, ρ</g> το α διατηρείται σε όλο τον ενικό (<g>χώρα, χώρας</g>). Αλλιώς το -α γίνεται -η στη γενική και τη δοτική (<g>θάλασσα, θαλάσσης</g>). Η γενική πληθυντικού τονίζεται στη λήγουσα: <g>χωρῶν</g>. Υπάρχουν και αρσενικά, όπως <g>ὁ ναύτης, ὁ νεανίας</g>.</p>`,tb:['timi','chora','thal'],
+q:['Δοτική ενικού του τιμή:|τιμῇ|τιμῆς|τιμήν','Γενική πληθυντικού του χώρα:|χωρῶν|χώρων|χώραις','Γενική ενικού του χώρα:|χώρας|χώρης|χώρᾳ','Γενική ενικού του θάλασσα:|θαλάσσης|θαλάσσας|θαλασσῶν','Τι γένος είναι ο «ναύτης»;|Αρσενικό|Θηλυκό|Ουδέτερο']},
+{id:'g',u:1,s:'ξ',t:'Γ΄ κλίση',d:'φύλαξ, σῶμα, πόλις',h:`<p>Στη γ΄ κλίση το <b>θέμα</b> φαίνεται συνήθως στη γενική ενικού: βγάζεις την κατάληξη <g>-ος</g> από το <g>φύλακος</g> και μένει <g>φυλακ-</g>. Τα ονόματα είναι συνήθως <b>περιττοσύλλαβα</b>: η γενική έχει μία συλλαβή παραπάνω. Η <g>πόλις</g> ακολουθεί δικό της πρότυπο, με γενική <g>πόλεως</g>.</p>`,tb:['fyl','soma','polis'],
+q:['Γενική ενικού του φύλαξ:|φύλακος|φύλαξου|φυλάκων','Δοτική πληθυντικού του φύλαξ:|φύλαξι(ν)|φύλακοις|φύλακες','Ονομαστική πληθυντικού του σῶμα:|σώματα|σώμαι|σωμάτων','Γενική ενικού του πόλις:|πόλεως|πόλιδος|πόλης','Δοτική ενικού του σῶμα:|σώματι|σώματος|σώμασι(ν)']},
+{id:'adj',u:1,s:'καλ',t:'Επίθετα',d:'καλός, καλή, καλόν',h:`<p>Το επίθετο <b>συμφωνεί</b> με το ουσιαστικό σε γένος, αριθμό και πτώση. Το αρσενικό και το ουδέτερο κλίνονται κατά τη β΄ κλίση, το θηλυκό κατά την α΄. Όταν το θέμα τελειώνει σε ε, ι, ρ, το θηλυκό λήγει σε -α: <g>δίκαιος, δικαία, δίκαιον</g>.</p><p><b>Θέση:</b> <g>ὁ σοφὸς ἀνήρ</g> σημαίνει «ο σοφός άνδρας» (επιθετικός). <g>σοφὸς ὁ ἀνήρ</g> σημαίνει «ο άνδρας είναι σοφός» (κατηγορούμενο).</p>`,tb:['kalS','kalP'],
+q:['«τῇ καλῇ χώρᾳ» είναι:|δοτική ενικού|γενική ενικού|αιτιατική ενικού','Θηλυκό του δίκαιος:|δικαία|δικαίη|δίκαιος','«καλὸς ὁ ἵππος» σημαίνει:|το άλογο είναι ωραίο|το ωραίο άλογο|ωραία άλογα','Συμπλήρωσε: τὰ ___ δῶρα|καλὰ|καλοὶ|καλαὶ','Αιτιατική πληθυντικού αρσενικού:|καλούς|καλοῖς|καλῶν']},
+{id:'pro',u:1,s:'ἐγώ',t:'Αντωνυμίες',d:'ἐγώ, σύ, οὗτος',h:`<p>Οι τύποι <g>μου, μοι, με, σου, σοι, σε</g> είναι <b>εγκλιτικοί</b>: ακούγονται μαζί με την προηγούμενη λέξη. Η δεικτική <g>οὗτος</g> (αυτός εδώ) συνοδεύει ουσιαστικό με άρθρο: <g>οὗτος ὁ ἀνήρ</g>. Η <g>αὐτός</g> σημαίνει «ο ίδιος», ενώ <g>ὁ αὐτός</g> σημαίνει «ο ίδιος με πριν, ο αυτός».</p>`,tb:['pron','outos'],
+q:['Δοτική του ἡμεῖς:|ἡμῖν|ἡμῶν|ἡμᾶς','Αιτιατική του ὑμεῖς:|ὑμᾶς|ὑμῖν|ὑμῶν','Θηλυκό του οὗτος:|αὕτη|οὕτη|τοῦτο','Ουδέτερο πληθυντικό του οὗτος:|ταῦτα|τοῦτα|αὗται','«ἐμοί» είναι:|δοτική|γενική|ονομαστική']},
+{id:'num',u:1,s:'γ΄',t:'Αριθμητικά',d:'Από το ἕν ως το μύριοι',h:`<p>Τα πρώτα τέσσερα αριθμητικά κλίνονται. Πολλά ζουν σε νεοελληνικές λέξεις: <g>πέντε</g> (πεντάγωνο), <g>ἕξ</g> (εξάγωνο), <g>μύριοι</g> (μυριάδες). Οι αρχαίοι έγραφαν αριθμούς και με γράμματα: <g>α΄</g> = 1, <g>β΄</g> = 2, <g>ι΄</g> = 10.</p>`,tb:['num'],
+q:['Το θηλυκό του εἷς:|μία|ἕνα|ἕν','Πόσο είναι το χίλιοι;|1.000|100|10.000','«ἑπτά» είναι το:|7|6|8','Πόσο είναι το μύριοι;|10.000|1.000.000|1.000','«τέτταρες» σημαίνει:|τέσσερις|σαράντα|τρεις']},
+{id:'eimi',u:2,s:'εἰμί',t:'Το ρήμα εἰμί',d:'«είμαι» σε τρεις χρόνους',h:`<p>Το <g>εἰμί</g> είναι από τα πιο συχνά ρήματα. Όταν το υποκείμενο είναι ουδέτερο πληθυντικού, το ρήμα μπαίνει συνήθως στον ενικό (<b>αττική σύνταξη</b>): <g>τὰ δῶρά ἐστι καλά</g>.</p>`,tb:['eimi'],
+q:['«Είμαστε» στα αρχαία:|ἐσμέν|ἐστέ|ἦμεν','«ἔσται» σημαίνει:|θα είναι (αυτός)|ήταν (αυτός)|είστε','β΄ ενικό ενεστώτα:|εἶ|ἦ|ἐστί(ν)','«ἦσαν» σημαίνει:|ήταν (αυτοί)|είναι (αυτοί)|θα είναι (αυτοί)','«ἐστέ» σημαίνει:|είστε|είμαστε|ήσαστε']},
+{id:'luo',u:2,s:'λύω',t:'Οριστική: λύω',d:'Ενεστώτας ως αόριστος',h:`<p>Ο <b>παρατατικός</b> και ο <b>αόριστος</b> παίρνουν στην οριστική <b>αύξηση</b> (<g>ἐ-</g>). Ο μέλλοντας και ο αόριστος του λύω έχουν το χαρακτηριστικό <g>-σ-</g>. Το <g>λύω</g> σημαίνει «λύνω».</p>`,tb:['luo'],
+q:['«Θα λύσουμε»:|λύσομεν|ἐλύσαμεν|λύομεν','«ἐλύετε» είναι:|παρατατικός|αόριστος|ενεστώτας','α΄ ενικό αορίστου:|ἔλυσα|ἔλυον|λύσω','Τι δείχνει το ἐ- στο ἔλυον;|Αύξηση (παρελθόν)|Μέλλοντα|Πληθυντικό','γ΄ πληθυντικό ενεστώτα:|λύουσι(ν)|λύομεν|ἔλυσαν']},
+{id:'perf',u:2,s:'λέ',t:'Παρακείμενος',d:'Αναδιπλασιασμός και συντελικοί χρόνοι',h:`<p>Ο <b>παρακείμενος</b> δηλώνει πράξη ολοκληρωμένη, με αποτέλεσμα που διαρκεί. Στα ρήματα που αρχίζουν από ένα απλό σύμφωνο σχηματίζεται με <b>αναδιπλασιασμό</b>: το αρχικό σύμφωνο επαναλαμβάνεται με ε (<g>λύω → λέλυκα, παιδεύω → πεπαίδευκα</g>). Τα δασέα τρέπονται: <g>θύω → τέθυκα</g>. Ο <b>υπερσυντέλικος</b> παίρνει και αύξηση.</p>`,tb:['perf'],
+q:['Παρακείμενος του παιδεύω:|πεπαίδευκα|ἐπαίδευσα|παιδεύσω','Παρακείμενος του θύω:|τέθυκα|θέθυκα|ἔθυσα','«ἐλελύκειν» είναι:|υπερσυντέλικος|παρακείμενος|παρατατικός','α΄ πληθυντικό παρακειμένου:|λελύκαμεν|ἐλύσαμεν|λελύκατε','Ο παρακείμενος δηλώνει:|ολοκληρωμένη πράξη με αποτέλεσμα που διαρκεί|πράξη στο μέλλον|ευχή']},
+{id:'mood',u:2,s:'ῃ',t:'Εγκλίσεις',d:'Υποτακτική, ευκτική, προστακτική',h:`<p>Η <b>υποτακτική</b> έχει μακρό θεματικό φωνήεν (<g>ω, η</g>) και δηλώνει συχνά προτροπή ή προσδοκία: <g>ἴωμεν</g> (ας πάμε). Η <b>ευκτική</b> έχει συνήθως δίφθογγο με ι (<g>οι</g>) και δηλώνει ευχή ή, με το <g>ἄν</g>, δυνατότητα. Η <b>προστακτική</b> δίνει εντολή.</p>`,tb:['moods','imper'],
+q:['«λύωμεν» (ας λύσουμε) είναι:|υποτακτική|ευκτική|οριστική','«λύοιμι» είναι:|ευκτική|υποτακτική|προστακτική','β΄ ενικό προστακτικής:|λῦε|λύῃς|λύοις','«λυέτω» σημαίνει:|ας λύνει (αυτός)|λύνε (εσύ)|θα λύσω','Ποια έγκλιση εκφράζει κυρίως ευχή;|Ευκτική|Οριστική|Προστακτική']},
+{id:'inf',u:2,s:'ειν',t:'Απαρέμφατο και μετοχή',d:'Οι ονοματικοί τύποι',h:`<p>Το <b>απαρέμφατο</b> δεν δηλώνει πρόσωπο. Συχνά αποδίδεται με «να»: <g>βούλομαι λύειν</g> (θέλω να λύνω). Η <b>μετοχή</b> έχει γένη και πτώσεις σαν επίθετο και χρόνους σαν ρήμα: <g>ὁ λύων</g> (αυτός που λύνει).</p>`,tb:['nonfin'],
+q:['Απαρέμφατο ενεστώτα:|λύειν|λῦσαι|λύων','Απαρέμφατο αορίστου:|λῦσαι|λύσειν|λελυκέναι','Θηλυκό μετοχής ενεστώτα:|λύουσα|λύσασα|λελυκυῖα','«ὁ λύων» σημαίνει:|αυτός που λύνει|αυτός που θα λύσει|το να λύνεις','«λελυκέναι» είναι απαρέμφατο:|παρακειμένου|αορίστου|μέλλοντα']},
+{id:'mid',u:2,s:'μαι',t:'Μέση και παθητική φωνή',d:'λύομαι',h:`<p>Στη <b>μέση</b> διάθεση το υποκείμενο ενεργεί για τον εαυτό του ή συμμετέχει στο αποτέλεσμα. Στην <b>παθητική</b> δέχεται την ενέργεια, και το ποιητικό αίτιο εκφέρεται συχνά με <g>ὑπό</g> και γενική. Στον ενεστώτα και τον παρατατικό οι τύποι των δύο διαθέσεων είναι ίδιοι. Ο μέλλοντας και ο αόριστος έχουν χωριστούς παθητικούς τύπους (<g>λυθήσομαι, ἐλύθην</g>).</p>`,tb:['mid','pass'],
+q:['α΄ ενικό μέσου ενεστώτα:|λύομαι|λύω|ἐλυόμην','«ἐλύθην» είναι:|παθητικός αόριστος|μέσος αόριστος|παρατατικός','γ΄ πληθυντικό μέσου ενεστώτα:|λύονται|λύουσι(ν)|ἐλύοντο','Το ποιητικό αίτιο εκφέρεται συχνά με:|ὑπό + γενική|ἐν + δοτική|εἰς + αιτιατική','«ἐλύσατο» είναι:|μέσος αόριστος|ενεργητικός αόριστος|μέσος μέλλοντας']},
+{id:'con',u:2,s:'ῶ',t:'Συνηρημένα ρήματα',d:'ποιῶ, τιμῶ, δηλῶ',h:`<p>Στα ρήματα σε <g>-έω, -άω, -όω</g> το τελικό φωνήεν του θέματος <b>συναιρείται</b> με το φωνήεν της κατάληξης στον ενεστώτα και τον παρατατικό: <g>ποιέω → ποιῶ, τιμάω → τιμῶ, δηλόω → δηλῶ</g>. Τα λεξικά συχνά δίνουν και τον ασυναίρετο τύπο, για να φαίνεται το θέμα.</p>`,tb:['contr'],
+q:['ποιέομεν γίνεται:|ποιοῦμεν|ποιῶμεν|ποιεῖμεν','β΄ ενικό του τιμῶ:|τιμᾷς|τιμεῖς|τιμοῖς','β΄ πληθυντικό του δηλῶ:|δηλοῦτε|δηλᾶτε|δηλεῖτε','γ΄ ενικό του ποιῶ:|ποιεῖ|ποιᾷ|ποιοῖ','Σε ποιους χρόνους γίνεται η συναίρεση;|Ενεστώτα και παρατατικό|Μέλλοντα και αόριστο|Μόνο στον παρακείμενο']},
+{id:'prep',u:3,s:'ἐν',t:'Προθέσεις',d:'Ποια πτώση θέλει η καθεμία',h:`<p>Κάθε πρόθεση συντάσσεται με μία ή περισσότερες πτώσεις, και η σημασία συχνά αλλάζει με την πτώση. Σύγκρινε: <g>μετὰ τῶν φίλων</g> (μαζί με τους φίλους) και <g>μετὰ ταῦτα</g> (ύστερα από αυτά).</p>`,tb:['prep'],
+q:['Η ἐν συντάσσεται με:|δοτική|γενική|αιτιατική','Η εἰς συντάσσεται με:|αιτιατική|δοτική|γενική','«ἐκ τῆς πόλεως» σημαίνει:|μέσα από την πόλη|προς την πόλη|μέσα στην πόλη','«μετὰ ταῦτα» σημαίνει:|ύστερα από αυτά|μαζί με αυτούς|εξαιτίας αυτών','Η σύν συντάσσεται με:|δοτική|γενική|αιτιατική']},
+{id:'cases',u:3,s:'τῷ',t:'Χρήσεις των πτώσεων',d:'Τι δείχνει η κάθε πτώση',h:`<ul><li><b>Ονομαστική:</b> υποκείμενο και κατηγορούμενο.</li><li><b>Γενική:</b> κτήση (<g>ὁ τοῦ ἀνδρὸς οἶκος</g>), διαίρεση, αιτία, σύγκριση.</li><li><b>Δοτική:</b> έμμεσο αντικείμενο (<g>δίδωμι τῷ παιδί</g>), όργανο (<g>λίθοις βάλλω</g>), χρόνος (<g>τῇ τρίτῃ ἡμέρᾳ</g>).</li><li><b>Αιτιατική:</b> άμεσο αντικείμενο, έκταση χώρου ή χρόνου.</li><li><b>Κλητική:</b> προσφώνηση (<g>ὦ φίλε</g>).</li></ul>`,
+q:['Στο «λίθοις βάλλω» η δοτική δηλώνει:|όργανο|κτήση|προσφώνηση','«ὦ φίλε» είναι σε:|κλητική|αιτιατική|ονομαστική','Η κτήση δηλώνεται κυρίως με:|γενική|δοτική|αιτιατική','Το άμεσο αντικείμενο είναι συνήθως σε:|αιτιατική|ονομαστική|κλητική','«τῇ τρίτῃ ἡμέρᾳ» σημαίνει:|την τρίτη ημέρα|της τρίτης ημέρας|για τρεις ημέρες']}
+];
+// 'αρχαία|σημασία|σημείωση'
+const deck=s=>s.trim().split('\n').map(x=>x.split('|'));
+const V={
+'Άνθρωποι':deck(`ὁ ἄνθρωπος|άνθρωπος|ανθρωπολογία
+ὁ ἀνήρ|άνδρας|ανδρικός
+ἡ γυνή|γυναίκα|γυναικείος
+ὁ / ἡ παῖς|παιδί|παιδεία
+ὁ πατήρ|πατέρας|πατρικός
+ἡ μήτηρ|μητέρα|μητρικός
+ὁ ἀδελφός|αδελφός|αδελφικός
+ἡ θυγάτηρ|κόρη|θυγατέρα
+ὁ υἱός|γιος|υιοθεσία
+ὁ φίλος|φίλος|φιλία
+ὁ διδάσκαλος|δάσκαλος|διδασκαλία
+ὁ μαθητής|μαθητής|μάθηση
+ὁ ναύτης|ναύτης|ναυτικός
+ὁ ἰατρός|γιατρός|ιατρείο
+ὁ γεωργός|γεωργός|γεωργία
+ὁ ξένος|ξένος, φιλοξενούμενος|φιλοξενία`),
+'Φύση':deck(`τὸ ὕδωρ|νερό|υδραυλικός
+τὸ πῦρ|φωτιά|πυροσβέστης
+ἡ γῆ|γη|γεωγραφία
+ὁ ἀήρ|αέρας|αεροπλάνο
+ὁ ἥλιος|ήλιος|ηλιακός
+ἡ σελήνη|φεγγάρι|σεληνιακός
+ὁ ἀστήρ|αστέρι|αστρονομία
+ὁ οὐρανός|ουρανός|ουράνιος
+ἡ θάλαττα, θάλασσα|θάλασσα|θαλάσσιος
+ὁ ποταμός|ποτάμι|ποταμόπλοιο
+τὸ ὄρος|βουνό|ορειβασία
+τὸ δένδρον|δέντρο|δενδροφύτευση
+ὁ λίθος|πέτρα|λιθόστρωτο
+ὁ ὄμβρος|βροχή|όμβρια ύδατα
+ὁ ἄνεμος|άνεμος|ανεμόμυλος
+ἡ νύξ|νύχτα|νυχτερινός`),
+'Ζώα':deck(`ὁ ἵππος|άλογο|ιππασία
+ὁ / ἡ κύων|σκύλος|κυνηγός
+ὁ ἰχθύς|ψάρι|ιχθυοπωλείο
+ὁ / ἡ ὄρνις|πουλί|ορνιθολογία
+ὁ / ἡ βοῦς|βόδι, αγελάδα|βουκόλος
+ὁ λέων|λιοντάρι|λεοντόκαρδος
+ὁ λύκος|λύκος|λυκόσκυλο
+ὁ ὄφις|φίδι|οφιοειδής
+ὁ / ἡ αἴξ|κατσίκα|αιγοπρόβατα
+ὁ / ἡ ὗς|γουρούνι|—
+τὸ πρόβατον|πρόβατο (και γενικά βοσκήματα)|προβατίνα
+ὁ ὄνος|γάιδαρος|ονηλάτης
+ἡ ἀλώπηξ|αλεπού|αλωπεκίαση
+ἡ μέλιττα|μέλισσα|μελισσοκόμος`),
+'Σπίτι και τροφή':deck(`ὁ οἶκος|σπίτι|οικογένεια
+ἡ οἰκία|σπίτι, κατοικία|κατοικία
+ἡ θύρα|πόρτα|θυρωρός
+ἡ τράπεζα|τραπέζι|τράπεζα
+ἡ κλίνη|κρεβάτι|κλινική
+ὁ ἄρτος|ψωμί|αρτοποιείο
+ὁ οἶνος|κρασί|οινοποιείο
+τὸ κρέας|κρέας|κρεοπωλείο
+τὸ γάλα|γάλα|γαλακτοκομικά
+τὸ μέλι|μέλι|μελισσοκομία
+ὁ σῖτος|σιτάρι, τροφή|σιτηρά
+τὸ ἔλαιον|λάδι|ελαιώνας
+οἱ ἅλες|αλάτι|αλυκή
+τὸ ᾠόν|αυγό|ωοειδής
+τὸ ἱμάτιον|πανωφόρι, ρούχο|ιματισμός`),
+'Σώμα':deck(`ἡ κεφαλή|κεφάλι|κεφαλαίο
+ὁ ὀφθαλμός|μάτι|οφθαλμίατρος
+τὸ οὖς|αυτί|ωτορινολαρυγγολόγος
+ἡ ῥίς|μύτη|ρινικός
+τὸ στόμα|στόμα|στοματικός
+ὁ ὀδούς|δόντι|οδοντίατρος
+ἡ γλῶττα|γλώσσα|γλωσσολογία
+ἡ χείρ|χέρι|χειρουργός
+ὁ πούς|πόδι|ποδήλατο
+ἡ καρδία|καρδιά|καρδιολόγος
+τὸ αἷμα|αίμα|αιματολογικός
+ἡ θρίξ|τρίχα|τριχωτός`),
+'Πόλη και πολιτεία':deck(`ἡ πόλις|πόλη, πόλη-κράτος|πολίτης
+ὁ πολίτης|πολίτης|πολιτική
+ὁ δῆμος|λαός, δήμος|δημοκρατία
+ἡ ἀγορά|χώρος συγκέντρωσης, αγορά|αγορανόμος
+ἡ βουλή|συμβούλιο, σκέψη|βουλευτής
+ὁ νόμος|νόμος, έθιμο|νόμιμος
+ὁ βασιλεύς|βασιλιάς|βασίλειο
+ὁ στρατιώτης|στρατιώτης|στρατιωτικός
+ἡ μάχη|μάχη|μαχητής
+ὁ πόλεμος|πόλεμος|πολεμικός
+ἡ εἰρήνη|ειρήνη|ειρηνικός
+ἡ νίκη|νίκη|νικητής
+τὸ τεῖχος|τείχος|οχύρωση
+ὁ λιμήν|λιμάνι|λιμενικός
+ἡ ὁδός|δρόμος|οδηγός
+τὸ ἱερόν|ναός, ιερός χώρος|ιερέας`),
+'Ρήματα':deck(`λέγω|λέω|λόγος
+γράφω|γράφω|γραφείο
+ὁράω, ὁρῶ|βλέπω|όραση
+ἀκούω|ακούω|ακουστικό
+ἐσθίω|τρώω|—
+πίνω|πίνω|πόσιμος
+βαίνω|βαδίζω|βήμα
+τρέχω|τρέχω|τροχός
+φέρω|φέρνω, κουβαλώ|φορείο
+ἄγω|οδηγώ|αγωγός
+ἔχω|έχω|σχέση
+λαμβάνω|παίρνω|λήψη
+δίδωμι|δίνω|δόση
+μανθάνω|μαθαίνω|μάθημα
+διδάσκω|διδάσκω|διδαχή
+γιγνώσκω|γνωρίζω|γνώση
+βούλομαι|θέλω|βούληση
+μάχομαι|πολεμώ|μάχη
+φεύγω|φεύγω, είμαι εξόριστος|φυγή
+θύω|θυσιάζω|θυσία
+καθεύδω|κοιμάμαι|—
+φιλέω, φιλῶ|αγαπώ|φιλία`),
+'Επίθετα':deck(`ἀγαθός|καλός, ενάρετος|αγαθοεργία
+κακός|κακός|κακία
+καλός|όμορφος, ωραίος|καλλονή
+αἰσχρός|άσχημος, ντροπιαστικός|αισχρός
+σοφός|σοφός|σοφία
+μέγας|μεγάλος|μεγαλείο
+μικρός|μικρός|μικρόβιο
+πολύς|πολύς|πολύχρωμος
+ὀλίγος|λίγος|ολιγαρχία
+νέος|νέος|νεότητα
+παλαιός|παλιός|παλαιοπωλείο
+μακρός|μακρύς|μακρινός
+βραχύς|σύντομος, κοντός|βραχύβιος
+ταχύς|γρήγορος|ταχύτητα
+βραδύς|αργός|βραδύνω
+ἰσχυρός|δυνατός|ισχύς`),
+'Μικρές λέξεις':deck(`καί|και, επίσης|—
+οὐ, οὐκ, οὐχ|δεν|άρνηση στην οριστική
+μή|να μη, μη|άρνηση π.χ. στην προστακτική
+μέν … δέ|από τη μια … από την άλλη|δείχνει αντίθεση
+γάρ|γιατί|δεν μπαίνει πρώτη
+ἀλλά|αλλά|—
+οὖν|λοιπόν|δεν μπαίνει πρώτη
+εἰ|αν|—
+ὅτι|ότι, επειδή|—
+νῦν|τώρα|—
+τότε|τότε|—
+ἀεί|πάντα|αείμνηστος
+οὐδέποτε|ποτέ (με άρνηση)|—
+ἐνταῦθα|εδώ, εκεί|—
+εὖ|καλά (επίρρημα)|ευτυχία
+σήμερον|σήμερα|σημερινός
+αὔριον|αύριο|αυριανός
+χθές|χθες|χθεσινός`),
+'Άλλαξαν σημασία':deck(`ἀπαντάω, ἀπαντῶ|συναντώ|Σήμερα: δίνω απάντηση
+ὁμιλέω, ὁμιλῶ|συναναστρέφομαι|Σήμερα: μιλώ
+ἡ δουλεία|σκλαβιά|Πρόσεξε τη «δουλειά»
+ἄλογος, -ον|χωρίς λογική|Από εδώ βγήκε το «άλογο»
+ἡ ἐκκλησία|συνέλευση των πολιτών|Σήμερα: ναός, θρησκευτική κοινότητα
+σκοπέω, σκοπῶ|παρατηρώ, εξετάζω|Σήμερα: «σκοπεύω»
+φθάνω|προλαβαίνω, κάνω κάτι πρώτος|Σήμερα: φτάνω
+ὁ στόλος|εκστρατεία, αποστολή|Σήμερα: σύνολο πλοίων
+τὰ χρήματα|πράγματα, αγαθά, χρήματα|Η σημασία ήταν ευρύτερη
+πονηρός|άθλιος, κακός|Σήμερα: πανούργος
+ἡ ὥρα|εποχή, κατάλληλος χρόνος|Σήμερα κυρίως: 60 λεπτά
+ἰδιώτης|απλός πολίτης χωρίς αξίωμα|Αργότερα και: αμαθής`)
+};
+// [πηγή, μετάφραση, 'λέξη=εξήγηση|...']
+const gl=s=>s.split('|').map(x=>x.split('='));
+const R=[
+['Δελφικό παράγγελμα','Γνώρισε τον εαυτό σου.',gl('Γνῶθι=γνώρισε (προστακτική αορίστου του γιγνώσκω)|σαυτόν=τον εαυτό σου')],
+['Δελφικό παράγγελμα','Τίποτα σε υπερβολή.',gl('Μηδὲν=τίποτα|ἄγαν=υπερβολικά')],
+['Αποδίδεται στον Κλεόβουλο','Το μέτρο είναι άριστο.',gl('Μέτρον=το μέτρο|ἄριστον=άριστο· το «είναι» εννοείται')],
+['Αποδίδεται στον Ηράκλειτο από μεταγενέστερες πηγές','Τα πάντα ρέουν.',gl('Πάντα=όλα|ῥεῖ=ρέει (αττική σύνταξη)')],
+['Παροιμιακή φράση','Τα ωραία είναι δύσκολα.',gl('Χαλεπὰ=δύσκολα|τὰ=άρθρο ουδετέρου πληθυντικού|καλά=τα ωραία')],
+['Ο Λεωνίδας, κατά τον Πλούταρχο','Έλα να τα πάρεις.',gl('Μολὼν=αφού έρθεις (μετοχή αορίστου)|λαβέ=πάρε')],
+['Ιπποκράτης, Αφορισμοί (ιωνική διάλεκτος)','Η ζωή είναι σύντομη, ενώ η τέχνη μεγάλη.',gl('Ὁ=άρθρο|βίος=ζωή|βραχύς,=σύντομος|ἡ=άρθρο|δὲ=ενώ, και|τέχνη=τέχνη (εδώ η ιατρική)|μακρή=μακρά (ιωνικός τύπος)')],
+['Πρωταγόρας','Ο άνθρωπος είναι το μέτρο όλων των πραγμάτων.',gl('Πάντων=όλων|χρημάτων=των πραγμάτων|μέτρον=μέτρο|ἄνθρωπος=ο άνθρωπος')],
+['Θουκυδίδης 1.22, για το έργο του','Απόκτημα παντοτινό.',gl('Κτῆμα=απόκτημα|ἐς=για (άλλος τύπος της εἰς)|αἰεί=πάντα')],
+['Ο Αρχιμήδης, κατά τον Βιτρούβιο','Το βρήκα!',gl('Εὕρηκα=έχω βρει (παρακείμενος του εὑρίσκω)')],
+['Πίνδαρος, 1ος Ολυμπιόνικος','Άριστο είναι το νερό.',gl('Ἄριστον=άριστο|μὲν=από τη μια (ακολουθεί σύγκριση)|ὕδωρ=το νερό')],
+['Αποδίδεται στον Πιττακό','Να αναγνωρίζεις την κατάλληλη στιγμή.',gl('Καιρὸν=την κατάλληλη στιγμή|γνῶθι=γνώρισε')],
+['Αποδίδεται στον Χίλωνα','Μη σπαταλάς τον χρόνο.',gl('Χρόνου=τον χρόνο (γενική)|φείδου=να λογαριάζεις, μη σπαταλάς')],
+['Αποδίδεται στον Βία','Οι περισσότεροι άνθρωποι είναι κακοί.',gl('Οἱ=άρθρο|πλεῖστοι=περισσότεροι|κακοί=κακοί')],
+['Παροιμιακή φράση','Η αρχή είναι το μισό του παντός.',gl('Ἀρχὴ=η αρχή|ἥμισυ=το μισό|παντός=του όλου (γενική)')],
+['Ο Αύγουστος, κατά τον Σουητώνιο','Σπεύδε αργά.',gl('Σπεῦδε=βιάσου (προστακτική)|βραδέως=αργά')],
+['Λακωνικό ρητό, κατά τον Πλούταρχο (δωρική διάλεκτος)','Ή θα φέρεις πίσω την ασπίδα ή θα σε φέρουν πάνω σ’ αυτήν.',gl('Ἢ=ή|τὰν=αυτήν (την ασπίδα)|ἢ=ή|ἐπὶ=πάνω|τᾶς=σ’ αυτήν')],
+['Παροιμιακή φράση','Στο κρασί βρίσκεται η αλήθεια.',gl('Ἐν=μέσα σε|οἴνῳ=κρασί (δοτική)|ἀλήθεια=η αλήθεια')]
+];
+const T=[
+{t:'Ὁ οἶκος',lv:'Εύκολο',src:'Κείμενο εξάσκησης, γραμμένο για την εφαρμογή',tr:'Ο οίκος είναι μικρός, αλλά ωραίος. Στον οίκο είναι ο πατέρας και η μητέρα.',w:gl('Ὁ=άρθρο|οἶκός=σπίτι|ἐστι=είναι|μικρός,=μικρός|ἀλλὰ=αλλά|καλός.=ωραίος|Ἐν=μέσα σε|τῷ=άρθρο, δοτική|οἴκῳ=σπίτι (δοτική)|εἰσιν=είναι (γ΄ πληθ.)|ὁ=άρθρο|πατὴρ=πατέρας|καὶ=και|ἡ=άρθρο|μήτηρ.=μητέρα')},
+{t:'Ὁ γεωργός',lv:'Εύκολο',src:'Κείμενο εξάσκησης, γραμμένο για την εφαρμογή',tr:'Ο γεωργός έχει ένα άλογο και έναν σκύλο. Ο σκύλος φυλάγει το σπίτι.',w:gl('Ὁ=άρθρο|γεωργὸς=γεωργός|ἵππον=άλογο (αιτιατική)|ἔχει=έχει|καὶ=και|κύνα.=σκύλο (αιτιατική)|Ὁ=άρθρο|δὲ=και|κύων=σκύλος|τὴν=άρθρο, αιτιατική|οἰκίαν=σπίτι|φυλάττει.=φυλάγει')},
+{t:'Ὁ διδάσκαλος',lv:'Μέτριο',src:'Κείμενο εξάσκησης, γραμμένο για την εφαρμογή',tr:'Ο δάσκαλος διδάσκει τα παιδιά. Τα παιδιά μαθαίνουν γράμματα, γιατί θέλουν να είναι σοφά.',w:gl('Ὁ=άρθρο|διδάσκαλος=δάσκαλος|τοὺς=άρθρο, αιτιατική πληθ.|παῖδας=παιδιά|διδάσκει.=διδάσκει|Οἱ=άρθρο|δὲ=και|παῖδες=παιδιά|γράμματα=γράμματα|μανθάνουσιν·=μαθαίνουν|βούλονται=θέλουν|γὰρ=γιατί|σοφοὶ=σοφοί|εἶναι.=να είναι (απαρέμφατο)')},
+{t:'Κύρου Ἀνάβασις',lv:'Αυθεντικό',src:'Ξενοφῶν, Κύρου Ἀνάβασις 1.1.1 (η αρχή)',tr:'Ο Δαρείος και η Παρυσάτιδα αποκτούν δύο γιους: μεγαλύτερος ο Αρταξέρξης και νεότερος ο Κύρος.',w:gl('Δαρείου=του Δαρείου|καὶ=και|Παρυσάτιδος=της Παρυσάτιδας|γίγνονται=γεννιούνται|παῖδες=γιοι, παιδιά|δύο,=δύο|πρεσβύτερος=μεγαλύτερος|μὲν=από τη μια|Ἀρταξέρξης,=ο Αρταξέρξης|νεώτερος=νεότερος|δὲ=από την άλλη|Κῦρος.=ο Κύρος')},
+{t:'Ἱστοριῶν α΄',lv:'Αυθεντικό',src:'Θουκυδίδης 1.1.1 (απόσπασμα από την αρχή)',tr:'Ο Θουκυδίδης ο Αθηναίος συνέγραψε τον πόλεμο των Πελοποννησίων και των Αθηναίων, πώς πολέμησαν μεταξύ τους.',w:gl('Θουκυδίδης=ο Θουκυδίδης|Ἀθηναῖος=Αθηναίος|ξυνέγραψε=συνέγραψε|τὸν=άρθρο|πόλεμον=πόλεμο|τῶν=άρθρο, γενική|Πελοποννησίων=Πελοποννησίων|καὶ=και|Ἀθηναίων,=Αθηναίων|ὡς=πώς|ἐπολέμησαν=πολέμησαν|πρὸς=εναντίον|ἀλλήλους.=ο ένας του άλλου')}
+];
+
+// ===== Επέκταση περιεχομένου =====
+Object.assign(P,{
+alpha:grid('Το αλφάβητο',['Γράμμα','Όνομα','Αρχαία προφορά (προσέγγιση)'],['Α α|ἄλφα|a / ā','Β β|βῆτα|b','Γ γ|γάμμα|g (πριν από γ, κ, ξ, χ ως ng)','Δ δ|δέλτα|d','Ε ε|ἒ ψιλόν|e (βραχύ)','Ζ ζ|ζῆτα|zd','Η η|ἦτα|ē (μακρό, ανοιχτό)','Θ θ|θῆτα|t με εκπνοή','Ι ι|ἰῶτα|i / ī','Κ κ|κάππα|k','Λ λ|λάμβδα|l','Μ μ|μῦ|m','Ν ν|νῦ|n','Ξ ξ|ξῖ|ks','Ο ο|ὂ μικρόν|o (βραχύ)','Π π|πῖ|p','Ρ ρ|ῥῶ|r','Σ σ ς|σίγμα|s','Τ τ|ταῦ|t','Υ υ|ὖ ψιλόν|y (σαν το γαλλικό u)','Φ φ|φῖ|p με εκπνοή','Χ χ|χῖ|k με εκπνοή','Ψ ψ|ψῖ|ps','Ω ω|ὦ μέγα|ō (μακρό)']),
+degree:grid('Βαθμοί επιθέτων',['Θετικός','Συγκριτικός','Υπερθετικός'],['σοφός|σοφώτερος|σοφώτατος','δίκαιος|δικαιότερος|δικαιότατος','καλός|καλλίων|κάλλιστος','ἀγαθός|ἀμείνων / βελτίων|ἄριστος / βέλτιστος','κακός|κακίων / χείρων|κάκιστος / χείριστος','μέγας|μείζων|μέγιστος','πολύς|πλείων|πλεῖστος','ταχύς|θάσσων|τάχιστος','ὀλίγος|ἐλάσσων|ἐλάχιστος']),
+tis:grid('Ερωτηματική αντωνυμία τίς, τί',['Πτώση','Αρσ. / Θηλ.','Ουδέτερο'],['Ονομαστική|τίς|τί','Γενική|τίνος|τίνος','Δοτική|τίνι|τίνι','Αιτιατική|τίνα|τί']),
+rel:grid('Αναφορική αντωνυμία ὅς, ἥ, ὅ',GEN,['Ονομ. εν.|ὅς|ἥ|ὅ','Γεν. εν.|οὗ|ἧς|οὗ','Δοτ. εν.|ᾧ|ᾗ|ᾧ','Αιτ. εν.|ὅν|ἥν|ὅ','Ονομ. πληθ.|οἵ|αἵ|ἅ','Γεν. πληθ.|ὧν|ὧν|ὧν','Δοτ. πληθ.|οἷς|αἷς|οἷς','Αιτ. πληθ.|οὕς|ἅς|ἅ']),
+adv:grid('Επιρρήματα',['Επίθετο','Επίρρημα','Σημασία'],['καλός|καλῶς|ωραία','σοφός|σοφῶς|σοφά','δίκαιος|δικαίως|δίκαια','ταχύς|ταχέως|γρήγορα','ἀληθής|ἀληθῶς|αληθινά','ἀγαθός|εὖ|καλά (ανώμαλο)','μέγας|μεγάλως|πολύ']),
+mi:verb('Ενεστώτας σε -μι: δίδωμι, τίθημι, ἵστημι',['δίδωμι','τίθημι','ἵστημι'],['δίδωμι δίδως δίδωσι(ν) δίδομεν δίδοτε διδόασι(ν)','τίθημι τίθης τίθησι(ν) τίθεμεν τίθετε τιθέασι(ν)','ἵστημι ἵστης ἵστησι(ν) ἵσταμεν ἵστατε ἱστᾶσι(ν)']),
+miaor:verb('Αόριστος σε -μι: δίδωμι, τίθημι',['δίδωμι','τίθημι'],['ἔδωκα ἔδωκας ἔδωκε(ν) ἐδώκαμεν ἐδώκατε ἔδοσαν','ἔθηκα ἔθηκας ἔθηκε(ν) ἐθήκαμεν ἐθήκατε ἔθεσαν']),
+oida:verb('Ρήματα οἶδα και φημί',['οἶδα (ξέρω)','φημί (λέω)'],['οἶδα οἶσθα οἶδε(ν) ἴσμεν ἴστε ἴσασι(ν)','φημί φῄς φησί(ν) φαμέν φατέ φασί(ν)']),
+princ:grid('Ανώμαλα ρήματα: βασικοί χρόνοι',['Ενεστώτας','Μέλλοντας','Αόριστος'],['λέγω|ἐρῶ / λέξω|εἶπον','ὁράω|ὄψομαι|εἶδον','φέρω|οἴσω|ἤνεγκον','λαμβάνω|λήψομαι|ἔλαβον','ἔρχομαι|εἶμι / ἐλεύσομαι|ἦλθον','γίγνομαι|γενήσομαι|ἐγενόμην','ἔχω|ἕξω / σχήσω|ἔσχον','μανθάνω|μαθήσομαι|ἔμαθον','βαίνω|βήσομαι|ἔβην','πίπτω|πεσοῦμαι|ἔπεσον']),
+conj:grid('Σύνδεσμοι δευτερευουσών προτάσεων',['Σύνδεσμος','Σημασία','Συνήθης έγκλιση'],['ὅτι|ότι, επειδή|οριστική','ὡς|ότι, καθώς|οριστική','ἐπεί, ἐπειδή|όταν, αφού, επειδή|οριστική','ἵνα|για να|υποτακτική','ὅπως|για να|υποτακτική','εἰ|αν|οριστική','ἐάν|αν|υποτακτική','ὥστε|ώστε|απαρέμφατο ή οριστική'])
+});
+DRILL['Επίθετα και αντωνυμίες'].push('degree','tis','rel');
+DRILL['Ρήματα'].push('mi','miaor','oida','princ');
+const NEW=[
+{id:'alpha',u:0,s:'Α',t:'Το αλφάβητο',d:'24 γράμματα και τα ονόματά τους',h:`<p>Το ελληνικό αλφάβητο έχει <b>24 γράμματα</b>, όπως και σήμερα. Τα ονόματά τους στα αρχαία είναι λίγο διαφορετικά: το Ε λέγεται <g>ἒ ψιλόν</g>, το Ο <g>ὂ μικρόν</g>, το Υ <g>ὖ ψιλόν</g> και το Ω <g>ὦ μέγα</g>. Το σίγμα γράφεται <g>ς</g> στο τέλος της λέξης και <g>σ</g> αλλού: <g>σοφός</g>, αλλά <g>λόγος</g>.</p><p>Τα γράμματα <g>θ, φ, χ</g> ήταν «δασέα»: προφέρονταν ως τ, π, κ με μια εκπνοή.</p>`,tb:['alpha'],
+q:['Πώς λέγεται το γράμμα Ψ;|ψῖ|ξῖ|φῖ','Το τελικό σίγμα γράφεται:|ς|σ|ζ','Πόσα γράμματα έχει το αλφάβητο;|24|22|26','Ποιο από τα γράμματα ήταν δασύ κ;|χ|κ|γ','Το Ω λέγεται:|ὦ μέγα|ὂ μικρόν|ὖ ψιλόν']},
+{id:'acc',u:0,s:'ά',t:'Κανόνες τονισμού',d:'Λήγουσα, παραλήγουσα, προπαραλήγουσα',h:`<p>Οι τρεις τελευταίες συλλαβές λέγονται <b>λήγουσα</b> (η τελευταία), <b>παραλήγουσα</b> (η προτελευταία) και <b>προπαραλήγουσα</b>.</p><ul><li>Ο τόνος μπαίνει μόνο σε μία από τις τρεις τελευταίες συλλαβές.</li><li>Η <b>περισπωμένη</b> μπαίνει μόνο σε μακρό φωνήεν ή δίφθογγο, στη λήγουσα ή την παραλήγουσα.</li><li>Η προπαραλήγουσα παίρνει μόνο <b>οξεία</b>, και μόνο όταν η λήγουσα είναι βραχεία.</li><li>Αν η παραλήγουσα είναι μακρά και η λήγουσα βραχεία, η παραλήγουσα παίρνει περισπωμένη: <g>σῶμα, δῶρον, τεῖχος</g>.</li></ul>`,
+q:['Σε πόσες από τις τελευταίες συλλαβές μπορεί να μπει τόνος;|Τρεις|Δύο|Μία','Η προπαραλήγουσα παίρνει:|Μόνο οξεία|Μόνο περισπωμένη|Μόνο βαρεία','Ποια λέξη τονίζεται σωστά;|δῶρον|δώρον|δωρόν','Η περισπωμένη μπαίνει σε:|μακρό φωνήεν ή δίφθογγο|βραχύ φωνήεν|οποιοδήποτε φωνήεν','Πώς λέγεται η προτελευταία συλλαβή;|Παραλήγουσα|Λήγουσα|Προπαραλήγουσα']},
+{id:'deg',u:1,s:'-τερ',t:'Βαθμοί επιθέτων',d:'σοφώτερος, σοφώτατος, ἄριστος',h:`<p>Τα περισσότερα επίθετα σχηματίζουν συγκριτικό σε <g>-τερος</g> και υπερθετικό σε <g>-τατος</g>. Αν η συλλαβή πριν από το -ος είναι βραχεία, το ο γίνεται ω: <g>σοφός → σοφώτερος</g>, αλλά <g>δίκαιος → δικαιότερος</g>. Άλλα έχουν ανώμαλους τύπους, όπως <g>ἀγαθός → ἀμείνων → ἄριστος</g>.</p><p>Ο δεύτερος όρος της σύγκρισης μπαίνει σε γενική: <g>σοφώτερος τοῦ ἀδελφοῦ</g>. Το «από όλους» δηλώνεται με γενική διαιρετική: <g>ὁ ἄριστος τῶν στρατιωτῶν</g>.</p>`,tb:['degree'],
+q:['Υπερθετικός του σοφός:|σοφώτατος|σοφότατος|σοφώτερος','Συγκριτικός του μέγας:|μείζων|μέγων|μεγάλιστος','Υπερθετικός του κακός (ένας τύπος):|κάκιστος|ἄριστος|μέγιστος','Το «ἄριστος» είναι υπερθετικός του:|ἀγαθός|καλός|μέγας','Στο «σοφώτερος τοῦ ἀδελφοῦ» η γενική δηλώνει:|σύγκριση|κτήση|αιτία']},
+{id:'rel',u:1,s:'τίς',t:'Ερωτηματικές και αναφορικές',d:'τίς, τις, ὅς',h:`<p><g>τίς, τί</g> με οξεία σημαίνει «ποιος;» και «τι;»: <g>τίς ἐστιν;</g> Χωρίς τόνο (<g>τις, τι</g>) σημαίνει «κάποιος» και στηρίζεται στην προηγούμενη λέξη: <g>ἄνθρωπός τις</g> (κάποιος άνθρωπος).</p><p>Η αναφορική <g>ὅς, ἥ, ὅ</g> («ο οποίος», «που») παίρνει <b>γένος και αριθμό</b> από τη λέξη που προσδιορίζει και <b>πτώση</b> από τη δική της πρόταση: <g>ὁ ἀνήρ, ὃν ὁρῶ</g> (ο άνδρας που βλέπω).</p>`,tb:['tis','rel'],
+q:['«τίς ἐστιν;» σημαίνει:|ποιος είναι;|κάποιος είναι|ποιος ήταν;','«ἄνθρωπός τις» σημαίνει:|κάποιος άνθρωπος|ποιος άνθρωπος;|κάθε άνθρωπος','Αιτιατική ενικού αρσενικού της αναφορικής:|ὅν|ὅς|οὗ','Στο «ὁ ἀνήρ, ὃν ὁρῶ» η αναφορική είναι σε:|αιτιατική|ονομαστική|δοτική','Η αναφορική συμφωνεί με το πρωτοθέμα σε:|γένος και αριθμό|πτώση και πρόσωπο|μόνο σε πτώση']},
+{id:'adv',u:1,s:'ως',t:'Επιρρήματα',d:'καλῶς, ταχέως, ἀεί',h:`<p>Τα περισσότερα επιρρήματα προκύπτουν από επίθετα με κατάληξη <g>-ως</g>: <g>καλός → καλῶς, σοφός → σοφῶς</g>. Το επίθετο σε <g>-ύς</g> κάνει <g>-έως</g>: <g>ταχύς → ταχέως</g>. Σε σύγκριση χρησιμοποιείται το ουδέτερο του συγκριτικού (<g>σοφώτερον</g>) και το ουδέτερο πληθυντικού του υπερθετικού (<g>τάχιστα</g>).</p><p>Συχνά επιρρήματα που δεν σχηματίζονται έτσι: <g>νῦν</g> (τώρα), <g>τότε</g>, <g>ἀεί</g> (πάντα), <g>ἐκεῖ</g>, <g>ἐνταῦθα</g> (εδώ), <g>ἄνω</g> (πάνω), <g>κάτω</g>.</p>`,tb:['adv'],
+q:['Επίρρημα του καλός:|καλῶς|καλόν|καλός','Επίρρημα του δίκαιος:|δικαίως|δίκαιον|δικαία','Επίρρημα του ταχύς:|ταχέως|ταχύως|ταχύς','«ἀεί» σημαίνει:|πάντα|ποτέ|ξανά','«ἐκεῖ» σημαίνει:|εκεί|εδώ|πού']},
+{id:'mi',u:2,s:'μι',t:'Ρήματα σε -μι',d:'δίδωμι, τίθημι, ἵστημι',h:`<p>Στα ρήματα σε <g>-μι</g> η κατάληξη προστίθεται <b>κατευθείαν στο θέμα</b>, χωρίς θεματικό φωνήεν: <g>δί-δω-μι</g> (δίνω), <g>τί-θη-μι</g> (βάζω), <g>ἵ-στη-μι</g> (στήνω). Το θέμα έχει αναδιπλασιασμό στον ενεστώτα. Ο αόριστος του δίδωμι και του τίθημι έχει χαρακτηριστικό <g>-κ-</g> (<g>ἔδωκα, ἔθηκα</g>), αλλά όχι στο γ΄ πληθυντικό: <g>ἔδοσαν, ἔθεσαν</g>.</p>`,tb:['mi','miaor'],
+q:['«δίδωμι» σημαίνει:|δίνω|θέτω|στήνω','«τίθημι» σημαίνει:|βάζω, θέτω|δίνω|στέκομαι','β΄ ενικό ενεστώτα του δίδωμι:|δίδως|δίδοις|δίδοσαι','α΄ ενικό αορίστου του δίδωμι:|ἔδωκα|ἔδωσα|δώσω','γ΄ πληθυντικό ενεστώτα του τίθημι:|τιθέασι(ν)|τίθενται|ἔθεσαν']},
+{id:'oida',u:2,s:'οἶδα',t:'Τα ρήματα οἶδα και φημί',d:'«ξέρω» και «λέω»',h:`<p>Το <g>οἶδα</g> είναι παρακείμενος που σημαίνει «ξέρω» (κατά κυριολεξία «έχω δει»). Το <g>φημί</g> σημαίνει «λέω, ισχυρίζομαι» και οι περισσότεροι τύποι του ενεστώτα είναι εγκλιτικοί, εκτός από το β΄ ενικό <g>φῄς</g>. Το <g>οὐ φημί</g> σημαίνει «λέω ότι δεν».</p>`,tb:['oida'],
+q:['«οἶδα» σημαίνει:|ξέρω|βλέπω|λέω','α΄ πληθυντικό του οἶδα:|ἴσμεν|οἴδαμεν|εἴδομεν','«φησί(ν)» σημαίνει:|λέει (αυτός)|ξέρει|βλέπει','β΄ ενικό του φημί:|φῄς|φήσεις|φαμέν','Το οἶδα έχει τύπο:|παρακειμένου με σημασία ενεστώτα|αορίστου|μέλλοντα']},
+{id:'princ',u:2,s:'ἔ',t:'Ανώμαλα ρήματα',d:'λέγω, ὁράω, ἔρχομαι και άλλα',h:`<p>Πολλά πολύ συχνά ρήματα παίρνουν τους χρόνους τους από διαφορετικά θέματα, και τους μαθαίνεις ως <b>βασικούς χρόνους</b>. Ο <b>β΄ αόριστος</b> σχηματίζεται χωρίς -σ-, με παρατατικού τύπου καταλήξεις: <g>λαμβάνω → ἔλαβον</g>. Τα ρήματα αυτά αξίζει να τα μάθεις απέξω, γιατί βοηθούν στην ανάγνωση πραγματικών κειμένων.</p>`,tb:['princ'],
+q:['Αόριστος του λαμβάνω:|ἔλαβον|ἔλυσα|ἔληψα','Αόριστος του ὁράω:|εἶδον|ἔλαβον|ἦλθον','Αόριστος του ἔρχομαι:|ἦλθον|ἔβην|ἔπεσον','Μέλλοντας του γίγνομαι:|γενήσομαι|ἐγενόμην|γίγνομαι','Αόριστος του λέγω:|εἶπον|ἔφερον|ἔβαλον']},
+{id:'neg',u:3,s:'οὐ',t:'Άρνηση',d:'οὐ και μή',h:`<p>Ο αρνητικός <g>οὐ</g> γίνεται <g>οὐκ</g> πριν από φωνήεν με ψιλή και <g>οὐχ</g> πριν από δασεία. Χρησιμοποιείται στην οριστική και σε αρνητικές κρίσεις. Το <g>μή</g> μπαίνει στην προστακτική, την υποτακτική, την ευκτική ευχής, συχνά στο απαρέμφατο και στις προτάσεις σκοπού.</p><p>Οι σύνθετες αρνήσεις (<g>οὐδείς, οὐδέν, οὐδέποτε, μηδείς</g>) <b>δεν ακυρώνουν</b> η μία την άλλη, αλλά ενισχύονται: <g>οὐδεὶς οὐδὲν ποιεῖ</g> (κανείς δεν κάνει τίποτα).</p>`,
+q:['Πριν από δασεία το οὐ γίνεται:|οὐχ|οὐκ|οὐδ','Με προστακτική χρησιμοποιείται:|μή|οὐ|οὐδέν','«οὐδεὶς» σημαίνει:|κανείς|κάποιος|όλοι','«μηδέποτε» σημαίνει:|ποτέ (με μή)|πάντα|κάποτε','Δύο αρνήσεις στα αρχαία συνήθως:|ενισχύουν την άρνηση|κάνουν κατάφαση|ακυρώνονται']},
+{id:'sub',u:3,s:'ὅτι',t:'Δευτερεύουσες προτάσεις',d:'ὅτι, ἵνα, ἐάν',h:`<p>Οι σύνδεσμοι καθορίζουν το νόημα και συχνά την έγκλιση του ρήματος:</p><ul><li><b>Σκοπός:</b> <g>ἵνα</g> ή <g>ὅπως</g> με υποτακτική: <g>ἔρχομαι ἵνα μάθω</g>.</li><li><b>Υπόθεση:</b> <g>εἰ</g> με οριστική, <g>ἐάν</g> με υποτακτική.</li><li><b>Αιτία ή περιεχόμενο:</b> <g>ὅτι</g> με οριστική.</li><li><b>Χρόνος:</b> <g>ἐπεί</g>, <g>ἐπειδή</g>.</li></ul>`,tb:['conj'],
+q:['«ἵνα» + υποτακτική δηλώνει:|σκοπό|αιτία|χρόνο','Το «ἐάν» συντάσσεται με:|υποτακτική|ευκτική|απαρέμφατο','«ἐπεί» σημαίνει:|όταν, επειδή|για να|αν','Το «ὅτι» μπορεί να σημαίνει:|ότι ή επειδή|μόνο αν|μόνο για να','Ποιος σύνδεσμος εισάγει σκοπό;|ἵνα|ἐπεί|εἰ']},
+{id:'abs',u:3,s:'τοῦ',t:'Γενική απόλυτη και απαρέμφατο',d:'τοῦ ἡλίου δύντος',h:`<p>Η <b>γενική απόλυτη</b> είναι μια μετοχή με το υποκείμενό της σε γενική, και δηλώνει συνήθως χρόνο, αιτία ή υπόθεση. Χρησιμοποιείται όταν το υποκείμενό της δεν είναι υποκείμενο ή αντικείμενο της κύριας πρότασης: <g>τοῦ ἡλίου δύντος οἱ στρατιῶται ἀπῆλθον</g> (όταν έδυσε ο ήλιος, οι στρατιώτες έφυγαν).</p><p>Στην <b>αιτιατική με απαρέμφατο</b> το υποκείμενο του απαρεμφάτου μπαίνει σε αιτιατική: <g>νομίζω τὸν φίλον σοφὸν εἶναι</g> (νομίζω ότι ο φίλος είναι σοφός).</p>`,
+q:['Η γενική απόλυτη αποτελείται από:|ουσιαστικό και μετοχή σε γενική|ουσιαστικό σε δοτική|μετοχή σε αιτιατική','«τοῦ ἡλίου δύντος» σημαίνει:|όταν έδυσε ο ήλιος|ο ήλιος θα δύσει|ο δύτης του ήλιου','Στο «νομίζω τὸν φίλον σοφὸν εἶναι» ο φίλος είναι σε:|αιτιατική|γενική|ονομαστική','Η αιτιατική με απαρέμφατο αποδίδεται στα νέα ελληνικά με:|ότι + ρήμα|να + μετοχή|αρνητική πρόταση','Υποκείμενο του «εἶναι» στο «τὸν φίλον σοφὸν εἶναι»:|τὸν φίλον|σοφὸν|νομίζω']}
+];
+L.unshift(NEW[0]);L.push(...NEW.slice(1));
+L.splice(L.findIndex(l=>l.id==='pr')+1,0,L.splice(L.findIndex(l=>l.id==='acc'),1)[0]);
+L.sort((a,b)=>a.u-b.u);
+Object.assign(V,{
+'Θεοί και θρησκεία':deck(`ὁ θεός|θεός|θεολογία
+ἡ θεά|θεά|—
+ὁ Ζεύς|ο Δίας|—
+ἡ Ἀθηνᾶ|η Αθηνά|Αθήνα
+ὁ Ἀπόλλων|ο Απόλλωνας|—
+ὁ ναός|ναός|ναός
+ὁ βωμός|βωμός|βωμός
+ἡ θυσία|θυσία|θυσία
+τὸ μαντεῖον|χρηστήριο|μαντεία
+ἡ εὐχή|ευχή, προσευχή|ευχή
+ὁ ἥρως|ήρωας|ηρωικός
+ἡ ψυχή|ψυχή|ψυχολογία
+ὁ δαίμων|θεϊκή δύναμη, πνεύμα|δαιμόνιο
+ἡ τύχη|τύχη|τυχερός
+ὁ ἱερεύς|ιερέας|ιερατείο`),
+'Χρόνος και εποχές':deck(`ἡ ἡμέρα|μέρα|εφημερίδα
+ἡ ἕως|αυγή|ηώς
+ἡ ἑσπέρα|βράδυ|εσπερινός
+ὁ χρόνος|χρόνος|χρονολογία
+τὸ ἔτος|έτος|ετήσιος
+ὁ μήν|μήνας|μηνιαίος
+τὸ ἔαρ|άνοιξη|εαρινός
+τὸ θέρος|καλοκαίρι|θερινός
+τὸ φθινόπωρον|φθινόπωρο|φθινοπωρινός
+ὁ χειμών|χειμώνας|χειμερινός
+ὁ καιρός|κατάλληλη στιγμή|καιρικός
+πρῶτον|πρώτα|πρώτος
+ἔπειτα|έπειτα|—
+ὕστερον|αργότερα|ύστερος`),
+'Σκέψη και τέχνες':deck(`ὁ νοῦς|νους|νοημοσύνη
+ἡ σοφία|σοφία|φιλοσοφία
+ἡ φύσις|φύση|φυσική
+ἡ ἀλήθεια|αλήθεια|—
+ἡ τέχνη|τέχνη, δεξιότητα|τεχνικός
+ἡ ἀρετή|αρετή|—
+ἡ δικαιοσύνη|δικαιοσύνη|δίκαιος
+ἡ ἱστορία|έρευνα, ιστορία|ιστορικός
+ἡ ποίησις|ποίηση, δημιουργία|ποιητής
+τὸ θέατρον|θέατρο|θεατής
+ἡ μουσική|μουσική|μουσείο
+τὸ βιβλίον|βιβλίο|βιβλιοθήκη
+ἡ ἐπιστολή|γράμμα|επιστολή
+ἡ γνώμη|γνώμη|γνωμικό
+ὁ ποιητής|ποιητής|ποίηση`),
+'Στρατός και ναυτικό':deck(`ὁ στρατηγός|στρατηγός|στρατηγική
+ἡ στρατιά|στρατός|στρατιωτικός
+ὁ ὁπλίτης|βαριά οπλισμένος στρατιώτης|οπλίτης
+ὁ ἱππεύς|ιππέας|ιππικό
+τὸ ὅπλον|όπλο|όπλο
+ἡ ἀσπίς|ασπίδα|ασπίδα
+τὸ δόρυ|δόρυ, λόγχη|δορυφόρος
+ἡ τριήρης|τριήρης (πολεμικό πλοίο)|τριήρης
+ἡ ναυμαχία|ναυμαχία|ναυμαχία
+ὁ ἐχθρός|εχθρός|έχθρα
+ἡ φυλακή|φύλαξη, φυλακή|φύλακας
+ἡ σπονδή|προσφορά, ανακωχή|σπονδές
+ὁ κῆρυξ|κήρυκας|κήρυγμα
+τὸ τρόπαιον|τρόπαιο|τρόπαιο`),
+'Ρήματα ΙΙ':deck(`ἔρχομαι|έρχομαι, πηγαίνω|—
+πέμπω|στέλνω|πομπή
+ἵστημι|στήνω, στέκω|στάση
+τίθημι|βάζω|θέση
+κελεύω|διατάζω|κέλευσμα
+πείθω|πείθω|πειθώ
+πιστεύω|πιστεύω|πίστη
+νομίζω|νομίζω, θεωρώ|νόμος
+οἶδα|ξέρω|ιδέα
+ἀποθνῄσκω|πεθαίνω|θάνατος
+ζάω, ζῶ|ζω|ζωή
+ἀγγέλλω|αναγγέλλω|άγγελος
+κρίνω|κρίνω|κρίση
+πράττω|πράττω, κάνω|πράξη
+ποιέω, ποιῶ|κάνω, δημιουργώ|ποιητής
+ἄρχω|αρχίζω, κυβερνώ|αρχή
+νικάω, νικῶ|νικώ|νίκη
+δοκέω, δοκῶ|φαίνομαι, νομίζω|δόγμα
+ἐρωτάω, ἐρωτῶ|ρωτώ|ερώτηση
+ἀποκρίνομαι|απαντώ|απόκριση
+κτάομαι, κτῶμαι|αποκτώ|κτήμα
+βάλλω|ρίχνω|βλήμα
+πίπτω|πέφτω|πτώση`),
+'Επίθετα ΙΙ':deck(`δίκαιος|δίκαιος|δικαιοσύνη
+ἄδικος|άδικος|αδικία
+ἐχθρός|εχθρικός|έχθρα
+πλούσιος|πλούσιος|πλούτος
+πένης|φτωχός|πενία
+ἐλεύθερος|ελεύθερος|ελευθερία
+ἀνδρεῖος|γενναίος|ανδρεία
+δειλός|δειλός|δειλία
+ἀληθής|αληθινός|αλήθεια
+ψευδής|ψευδής|ψέμα
+ἡδύς|γλυκός, ευχάριστος|ηδονή
+πικρός|πικρός|πίκρα
+λευκός|λευκός|λευκό
+μέλας|μαύρος|μελάνι
+ἴσος|ίσος|ισότητα
+πρῶτος|πρώτος|πρωτεύουσα
+ἕτερος|άλλος (από δύο)|ετερογενής
+ὅμοιος|όμοιος|ομοιότητα
+πᾶς|όλος, κάθε|πάντα`)
+});
+R.push(
+['Παρμενίδης','Γιατί το να σκέφτεσαι και το να υπάρχεις είναι το ίδιο.',gl('Τὸ=άρθρο|γὰρ=γιατί|αὐτὸ=το ίδιο|νοεῖν=να σκέφτεσαι|ἐστίν=είναι|τε=και|καὶ=και|εἶναι=να υπάρχεις')],
+['Αριστοτέλης, Πολιτικά','Ο άνθρωπος είναι από τη φύση του πολιτικό ον.',gl('Ἄνθρωπος=άνθρωπος|φύσει=από τη φύση|πολιτικὸν=πολιτικό, κοινωνικό|ζῷον=ον, ζώο')],
+['Αριστοτέλης (απόδοση)','Η φύση δεν κάνει τίποτα μάταια.',gl('Ἡ=άρθρο|φύσις=φύση|οὐδὲν=τίποτα|μάτην=μάταια|ποιεῖ=κάνει')],
+['Επιγραφή στην Ακαδημία Πλάτωνα (κατά την παράδοση)','Να μη μπαίνει κανείς που δεν ξέρει γεωμετρία.',gl('Μηδεὶς=κανείς|ἀγεωμέτρητος=που δεν ξέρει γεωμετρία|εἰσίτω=ας μπει (προστακτική)')],
+['Αποδίδεται στον Πλάτωνα','Ο θεός πάντα γεωμετρεί.',gl('Ἀεὶ=πάντα|ὁ=άρθρο|θεὸς=θεός|γεωμετρεῖ=γεωμετρεί')],
+['Παροιμία','Τα πράγματα των φίλων είναι κοινά.',gl('Κοινὰ=κοινά|τὰ=άρθρο|τῶν=των|φίλων=φίλων')],
+['Παροιμία','Κουκουβάγια στην Αθήνα: κάτι περιττό.',gl('Γλαῦκ’=κουκουβάγια|εἰς=σε|Ἀθήνας=Αθήνα')],
+['Αποδίδεται στον Καλλίμαχο','Μεγάλο βιβλίο, μεγάλο κακό.',gl('Μέγα=μεγάλο|βιβλίον=βιβλίο|κακόν=κακό')],
+['Σόλων (απλοποιημένη διατύπωση)','Γερνώ πάντα μαθαίνοντας.',gl('Γηράσκω=γερνώ|ἀεὶ=πάντα|διδασκόμενος=μαθαίνοντας')]
+);
+T.push(
+{t:'Ἡ θάλαττα',lv:'Εύκολο',src:'Κείμενο εξάσκησης, εμπνευσμένο από τον Ξενοφώντα',tr:'Οι στρατιώτες ανεβαίνουν στο βουνό και βλέπουν τη θάλασσα. Φωνάζουν: Θάλασσα, θάλασσα!',w:gl('Οἱ=οι|στρατιῶται=στρατιώτες|ἐπὶ=πάνω σε|τὸ=το|ὄρος=βουνό|ἀναβαίνουσι=ανεβαίνουν|καὶ=και|ὁρῶσι=βλέπουν|τὴν=την|θάλατταν.=θάλασσα|Βοῶσι·=φωνάζουν|Θάλαττα,=θάλασσα|θάλαττα!=θάλασσα')},
+{t:'Ὁ Σωκράτης',lv:'Εύκολο',src:'Γνωστή διατύπωση (παράφραση της Ἀπολογίας του Πλάτωνα)',tr:'Ο Σωκράτης λέει: Ένα ξέρω, ότι δεν ξέρω τίποτα.',w:gl('Ὁ=άρθρο|Σωκράτης=ο Σωκράτης|λέγει·=λέει|Ἓν=ένα (πράγμα)|οἶδα=ξέρω|ὅτι=ότι|οὐδὲν=τίποτα|οἶδα.=ξέρω')},
+{t:'Ὁ τέττιξ',lv:'Μέτριο',src:'Κείμενο εξάσκησης, διασκευή μύθου του Αισώπου',tr:'Το καλοκαίρι τα μυρμήγκια εργάζονται, ενώ το τζιτζίκι τραγουδά. Ο χειμώνας έρχεται· το τζιτζίκι δεν έχει ψωμί.',w:gl('Τὸ=άρθρο|θέρος=καλοκαίρι|οἱ=οι|μύρμηκες=μυρμήγκια|ἐργάζονται,=εργάζονται|ὁ=άρθρο|δὲ=ενώ|τέττιξ=τζιτζίκι|ᾄδει.=τραγουδά|Ὁ=άρθρο|χειμὼν=χειμώνας|ἔρχεται·=έρχεται|οὐκ=δεν|ἔχει=έχει|ἄρτον.=ψωμί')},
+{t:'Ἰλιάς',lv:'Αυθεντικό',src:'Όμηρος, Ιλιάδα α 1 (επική διάλεκτος)',tr:'Τραγούδα, θεά, την οργή του Αχιλλέα, του γιου του Πηλέα.',w:gl('Μῆνιν=οργή (αιτιατική)|ἄειδε,=τραγούδα (προστακτική)|θεά,=θεά (κλητική)|Πηληϊάδεω=του γιου του Πηλέα|Ἀχιλῆος=του Αχιλλέα')},
+{t:'Ἱστορίαι',lv:'Αυθεντικό',src:'Ηρόδοτος, Ἱστορίαι 1.1 (ιωνική διάλεκτος)',tr:'Αυτή είναι η έκθεση της έρευνας του Ηροδότου από την Αλικαρνασσό.',w:gl('Ἡροδότου=του Ηροδότου|Ἁλικαρνησσέος=από την Αλικαρνασσό|ἱστορίης=της έρευνας|ἀπόδεξις=παρουσίαση, έκθεση|ἥδε.=αυτή εδώ')}
+);
+
+// ===== Επέκταση 3: ρίζες, σύνθετα, ερωτήσεις, μετοχές, λέξεις, φράσεις, κείμενα =====
+U.push('Λέξεις και ρίζες');
+Object.assign(P,{
+prefix:grid('Προθέσεις σε σύνθεση',['Πρόθεμα','Σημασία','Παράδειγμα'],['ἀπο-|μακριά, από|ἀπέρχομαι (φεύγω)','εἰσ-|μέσα|εἰσέρχομαι (μπαίνω)','ἐκ-, ἐξ-|έξω|ἐξέρχομαι (βγαίνω)','συν-|μαζί|συλλέγω (μαζεύω)','προ-|μπροστά, πριν|προβαίνω (προχωρώ)','ἐπι-|πάνω|ἐπιγράφω (γράφω πάνω)','κατα-|κάτω, εναντίον|καταβαίνω (κατεβαίνω)','ἀνα-|πάνω, ξανά|ἀναβαίνω (ανεβαίνω)','δια-|διαμέσου|διαβαίνω (διασχίζω)','παρα-|δίπλα|παρέρχομαι (περνώ δίπλα)','περι-|γύρω|περιέρχομαι (γυρίζω)','ὑπο-|κάτω, κρυφά|ὑπογράφω (υπογράφω)']),
+roots:grid('Συχνές ρίζες και προθέματα',['Ρίζα','Σημασία','Λέξεις'],['φιλ-|αγάπη|φιλοσοφία, φιλάνθρωπος','μισ-|μίσος|μισάνθρωπος','τηλε-|μακριά|τηλέφωνο, τηλεόραση','μικρο-|μικρός|μικροσκόπιο','μακρο-|μακρύς|μακρόβιος','πολυ-|πολύς|πολύχρωμος','μονο-|μόνος|μονόλογος','ἀ-, ἀν-|χωρίς (στερητικό)|ἀνώνυμος','δυς-|κακός, δύσκολος|δυστυχία','εὖ-|καλός|εὐτυχία','αὐτο-|ο ίδιος|αυτόματο','ἀντι-|απέναντι|αντίθεση','ὁμο-|ίδιος|ομόφωνος','ἑτερο-|άλλος|ετερογενής','ἀνθρωπο-|άνθρωπος|ανθρωπιστής']),
+erot:grid('Ερωτηματικές λέξεις',['Λέξη','Σημασία','Παράδειγμα'],['τίς|ποιος|τίς ἦλθεν;','ποῖος|τι είδους|ποῖον δῶρον;','πόσος|πόσος|πόσοι ἦλθον;','πότε|πότε|πότε ἔρχεται;','ποῦ|πού|ποῦ ἐστιν;','πῶς|πώς|πῶς ἔχεις;','διὰ τί|γιατί|διὰ τί φεύγεις;','ἆρα|ερώτηση ναι ή όχι|ἆρα φεύγεις;','ἆρ’ οὐ|περιμένει ναι|ἆρ’ οὐ καλός ἐστιν;','ἆρα μή|περιμένει όχι|ἆρα μὴ φοβῇ;']),
+parti:grid('Μετοχές του λύω (ενεργητικές)',['Μετοχή','Αρσενικό','Θηλυκό','Ουδέτερο'],['Ενεστώτα, ονομ.|λύων|λύουσα|λῦον','Ενεστώτα, γεν.|λύοντος|λυούσης|λύοντος','Αορίστου, ονομ.|λύσας|λύσασα|λῦσαν','Αορίστου, γεν.|λύσαντος|λυσάσης|λύσαντος'])
+});
+DRILL['Ρήματα'].push('parti');
+const LBL={art:'Άρθρο',logos:'λόγος',doron:'δῶρον',timi:'τιμή',chora:'χώρα',thal:'θάλασσα',fyl:'φύλαξ',soma:'σῶμα',polis:'πόλις',kalS:'καλός εν.',kalP:'καλός πληθ.',pron:'ἐγώ, σύ',outos:'οὗτος',eimi:'εἰμί',luo:'λύω χρόνοι',perf:'λύω παρακείμενος',moods:'λύω εγκλίσεις',imper:'λύω προστακτική',nonfin:'λύω μετοχές',mid:'λύομαι μέση',pass:'λύομαι παθητική',contr:'συνηρημένα',degree:'βαθμοί',tis:'τίς',rel:'ὅς',mi:'-μι ενεστώτας',miaor:'-μι αόριστος',oida:'οἶδα, φημί',princ:'ανώμαλα',parti:'μετοχές',alpha:'αλφάβητο',num:'αριθμητικά',prep:'προθέσεις',adv:'επιρρήματα',conj:'σύνδεσμοι',prefix:'προθέματα',roots:'ρίζες',erot:'ερωτήσεις'};
+const TG=Object.assign({},DRILL,{'Άλλοι πίνακες':['alpha','num','prep','adv','conj','prefix','roots','erot']});
+L.push(
+{id:'part',u:2,s:'-ων',t:'Χρήσεις της μετοχής',d:'λύων, λύσας',h:`<p>Η <b>μετοχή</b> είναι ρηματικό επίθετο. Ως επιθετική λειτουργεί σαν επίθετο: <g>ὁ λύων</g> (αυτός που λύνει). Ως επιρρηματική δηλώνει χρόνο, αιτία ή υπόθεση: <g>ταῦτα εἰπὼν ἀπῆλθεν</g> (αφού είπε αυτά, έφυγε).</p><p>Η μετοχή του ενεστώτα δηλώνει συνήθως πράξη <b>ταυτόχρονη</b> με το κύριο ρήμα, ενώ η μετοχή του αορίστου συνήθως πράξη <b>προηγούμενη</b>. Συμφωνεί με το όνομα στο οποίο αναφέρεται σε γένος, αριθμό και πτώση.</p>`,tb:['parti'],
+q:['Μετοχή αορίστου, αρσενικό ονομαστική:|λύσας|λύων|λελυκώς','Γενική ενικού του λύων:|λύοντος|λύσαντος|λυούσης','«ταῦτα εἰπὼν ἀπῆλθεν» σημαίνει:|αφού τα είπε, έφυγε|θα τα πει και θα φύγει|για να τα πει, έφυγε','Η μετοχή αορίστου δηλώνει συνήθως:|προηγούμενη πράξη|ταυτόχρονη πράξη|μελλοντική πράξη','Θηλυκό ονομαστική του λύων:|λύουσα|λύσασα|λῦον']},
+{id:'erot',u:3,s:'ἆρα',t:'Ερωτήσεις',d:'τίς, πότε, ποῦ, ἆρα',h:`<p>Οι ερωτηματικές λέξεις τονίζονται πάντα με οξεία: <g>τίς, πότε, ποῦ, πῶς</g>. Ερώτηση «ναι ή όχι» αρχίζει συχνά με <g>ἆρα</g> (με περισπωμένη, για να ξεχωρίζει από το <g>ἄρα</g> = λοιπόν). Το <g>ἆρ’ οὐ</g> περιμένει «ναι» και το <g>ἆρα μή</g> περιμένει «όχι».</p>`,tb:['erot'],
+q:['«ποῦ ἐστιν;» σημαίνει:|πού είναι;|ποιος είναι;|πότε είναι;','«διὰ τί» σημαίνει:|γιατί;|πώς;|πότε;','Η ερώτηση «ἆρ’ οὐ …;» περιμένει απάντηση:|ναι|όχι|καμία','«πῶς ἔχεις;» σημαίνει:|πώς είσαι;|πού πας;|ποιος είσαι;','«πότε;» είναι ερωτηματικό επίρρημα:|χρόνου|τόπου|τρόπου']},
+{id:'syn',u:4,s:'ἀνα',t:'Σύνθετα ρήματα',d:'ἀναβαίνω, ἐξέρχομαι',h:`<p>Πολλά ρήματα σχηματίζονται με <b>πρόθεμα</b>, που αλλάζει τη σημασία τους: <g>βαίνω → ἀναβαίνω, καταβαίνω, διαβαίνω</g>. Στους χρόνους του παρελθόντος η <b>αύξηση</b> μπαίνει ανάμεσα στο πρόθεμα και το ρήμα, και το φωνήεν της πρόθεσης συνήθως χάνεται: <g>ἀπο + ἔβαινον → ἀπέβαινον</g>. Το <g>ἐκ</g> γίνεται <g>ἐξ</g> πριν από φωνήεν.</p>`,tb:['prefix'],
+q:['«ἀναβαίνω» σημαίνει:|ανεβαίνω|κατεβαίνω|περνώ','«ἐξέρχομαι» σημαίνει:|βγαίνω|μπαίνω|γυρίζω','«συλλέγω» σημαίνει:|μαζεύω|σκορπίζω|λέω','Το πρόθεμα κατα- δείχνει συνήθως:|κίνηση προς τα κάτω|κίνηση προς τα πάνω|συνοδεία','«διαβαίνω» σημαίνει:|περνώ, διασχίζω|ανεβαίνω|μπαίνω']},
+{id:'ety',u:4,s:'ῥίζα',t:'Ρίζες και νεοελληνικά',d:'Πώς ζουν τα αρχαία σήμερα',h:`<p>Χιλιάδες νεοελληνικές και διεθνείς λέξεις είναι αρχαίες ρίζες που ενώνονται: <g>φιλο-σοφία</g> (αγάπη για τη σοφία), <g>τηλε-φωνο</g> (φωνή από μακριά), <g>μισ-άνθρωπος</g> (αυτός που μισεί τους ανθρώπους). Αν γνωρίζεις τα προθέματα και τις ρίζες, μαντεύεις τη σημασία πολλών νέων λέξεων.</p>`,tb:['roots'],
+q:['«τηλε-» σημαίνει:|μακριά|κοντά|πάνω','Το «ἀ-» στην αρχή λέξης συχνά είναι:|στερητικό|βεβαιωτικό|ερωτηματικό','«φιλόσοφος» σημαίνει κατά λέξη:|αυτός που αγαπά τη σοφία|αυτός που μισεί τη σοφία|αυτός που διδάσκει','«εὖ-» σημαίνει:|καλά|δύσκολα|πολύ','Ο «μισάνθρωπος» είναι αυτός που:|μισεί τους ανθρώπους|αγαπά τους ανθρώπους|μελετά τον άνθρωπο']}
+);
+L.sort((a,b)=>a.u-b.u);
+Object.assign(V,{
+'Τόποι και ταξίδι':deck(`ἡ νῆσος|νησί|νησιώτης
+ἡ ἤπειρος|στεριά|ήπειρος
+τὸ ἄστυ|πόλη|αστικός
+ὁ ἀγρός|χωράφι|αγρότης
+ἡ κώμη|χωριό|κωμόπολη
+τὸ πεδίον|πεδιάδα|πεδιάδα
+ἡ πέτρα|βράχος|πέτρα
+τὸ ἄντρον|σπήλαιο|άντρο
+ἡ πύλη|πύλη|πυλώνας
+ὁ πλοῦς|ταξίδι με πλοίο|πλους
+τὸ πλοῖον|πλοίο|πλοίο
+ἡ ἀποικία|αποικία|αποικία
+ἡ ἐρημία|ερημιά|έρημος
+ἡ ἄκρα|ακρωτήριο, κορυφή|άκρο
+ὁ τόπος|τόπος|τοπικός`),
+'Συναισθήματα':deck(`ὁ φόβος|φόβος|φοβία
+ἡ λύπη|λύπη|λυπημένος
+ἡ χαρά|χαρά|χαρούμενος
+ὁ ἔρως|έρωτας|ερωτικός
+ὁ θυμός|θυμός, οργή|θυμός
+ἡ ἐλπίς|ελπίδα|ελπίδα
+ὁ πόνος|κόπος, πόνος|πόνος
+ἡ ἡδονή|ευχαρίστηση|ηδονή
+ἡ ὀργή|οργή|οργή
+ὁ ὕπνος|ύπνος|ύπνος
+ὁ θάνατος|θάνατος|θανατικός
+ὁ βίος|ζωή|βιολογία
+ἡ ζωή|ζωή|ζωή`),
+'Ρίζες της επιστήμης':deck(`ὁ ἀριθμός|αριθμός|αριθμητική
+ἡ μηχανή|μηχανή|μηχανικός
+ἡ φωνή|φωνή|τηλέφωνο
+τὸ γράμμα|γράμμα|γραμματική
+ἡ κίνησις|κίνηση|κινηματογράφος
+τὸ φῶς|φως|φωτογραφία
+ὁ κόσμος|τάξη, στολίδι, κόσμος|κοσμητικός
+τὸ ὄνομα|όνομα|ονομασία
+τὸ ἄστρον|άστρο|αστρονομία
+ἡ ἀρχή|αρχή|αρχαίος
+ἡ ὕλη|ξύλο, ύλη|ύλη
+τὸ ἔργον|έργο|εργάτης
+ὁ τρόπος|τρόπος|τροπή
+ἡ θέσις|θέση|θέμα`),
+'Χρήσιμες φράσεις':deck(`Χαῖρε|γεια σου, χαίρε|—
+Χαίρετε|γεια σας|—
+Ἔρρωσο|αντίο, να είσαι καλά|—
+Πῶς ἔχεις;|πώς είσαι;|—
+Εὖ ἔχω|είμαι καλά|—
+Τίς εἶ σύ;|ποιος είσαι εσύ;|—
+Τί ὄνομά σοί ἐστιν;|πώς σε λένε;|—
+Ἕλλην εἰμί|είμαι Έλληνας|—
+Οὐκ οἶδα|δεν ξέρω|—
+Μὴ φοβοῦ|μη φοβάσαι|—
+Χάριν σοι οἶδα|σε ευχαριστώ|—
+Εὖ γε|μπράβο|—
+Τί ἐστιν;|τι είναι;|—
+Ποῦ ἐστιν ἡ ἀγορά;|πού είναι η αγορά;|—
+Ἀκούω σου|σε ακούω|—`)
+});
+R.push(
+['Αποδίδεται στον Διογένη','Άνθρωπο ψάχνω.',gl('Ἄνθρωπον=άνθρωπο|ζητῶ=ψάχνω')],
+['Αποδίδεται στον Αρχιμήδη','Μη μου χαλάς τους κύκλους.',gl('Μὴ=μη|μου=μου|τοὺς=τους|κύκλους=κύκλους|τάραττε=ταράζεις (προστακτική)')],
+['Παροιμία','Ένας άνδρας, κανένας άνδρας (η ισχύς είναι στην ομάδα).',gl('Εἷς=ένας|ἀνὴρ=άνδρας|οὐδεὶς=κανένας|ἀνήρ=άνδρας')]
+);
+T.push(
+{t:'Τὸ ἄστυ',lv:'Εύκολο',src:'Κείμενο εξάσκησης, γραμμένο για την εφαρμογή',tr:'Η πόλη είναι μεγάλη. Στην αγορά οι πολίτες αγοράζουν ψωμί και κρασί. Τα παιδιά παίζουν στο ιερό.',w:gl('Ἡ=άρθρο|πόλις=πόλη|μεγάλη=μεγάλη|ἐστίν.=είναι|Ἐν=σε|τῇ=άρθρο|ἀγορᾷ=αγορά (δοτική)|οἱ=άρθρο|πολῖται=πολίτες|ἀγοράζουσιν=αγοράζουν|ἄρτον=ψωμί|καὶ=και|οἶνον.=κρασί|Οἱ=άρθρο|δὲ=και|παῖδες=παιδιά|ἐν=σε|τῷ=άρθρο|ἱερῷ=ιερό (δοτική)|παίζουσιν.=παίζουν')},
+{t:'Ὁ Ἀρχιμήδης',lv:'Μέτριο',src:'Κείμενο εξάσκησης, εμπνευσμένο από γνωστό ανέκδοτο',tr:'Ο Αρχιμήδης είναι στο λουτρό. Το νερό ανεβαίνει. Εκείνος φωνάζει: Το βρήκα, το βρήκα!',w:gl('Ὁ=άρθρο|Ἀρχιμήδης=ο Αρχιμήδης|ἐν=σε|τῷ=άρθρο|βαλανείῳ=λουτρό (δοτική)|ἐστίν.=είναι|Τὸ=άρθρο|ὕδωρ=νερό|ἀναβαίνει.=ανεβαίνει|Ὁ=ο|δὲ=όμως, και|βοᾷ·=φωνάζει|Εὕρηκα,=έχω βρει (το βρήκα)|εὕρηκα!=το βρήκα')},
+{t:'Ὀδύσσεια',lv:'Αυθεντικό',src:'Όμηρος, Οδύσσεια α 1 (επική διάλεκτος)',tr:'Πες μου, Μούσα, για τον πολυμήχανο άνδρα.',w:gl('Ἄνδρα=άνδρα (αιτιατική)|μοι=μου (δοτική)|ἔννεπε,=πες (προστακτική)|Μοῦσα,=Μούσα (κλητική)|πολύτροπον=πολυμήχανο')}
+);
+const FACTS=[
+'Η λέξη «σχολείο» προέρχεται από το αρχαίο <g>σχολή</g>, που σήμαινε ελεύθερος χρόνος.',
+'Η λέξη «ιδιώτης» σήμαινε τον πολίτη που δεν είχε δημόσιο αξίωμα. Η σημερινή της σημασία είναι διαφορετική.',
+'Τα ονόματα <g>ἄλφα</g> και <g>βῆτα</g> προέρχονται από τα φοινικικά αλφαβητικά ονόματα που πέρασαν στους Έλληνες.',
+'Η λέξη «θέατρο» προέρχεται από το ρήμα <g>θεάομαι</g>, που σημαίνει «κοιτάζω, παρακολουθώ».',
+'Το «μουσείο» ήταν αρχικά ο τόπος των Μουσών, το <g>μουσεῖον</g>.',
+'Η λέξη «τηλέφωνο» ενώνει το <g>τῆλε</g> (μακριά) με τη <g>φωνή</g>.',
+'Η <b>δασεία</b> προφερόταν σαν h. Από τη μορφή του αρχαίου γράμματος H προήλθε και το σύμβολό της.',
+'Η λέξη «ψυχή» συνδέεται με το ρήμα <g>ψύχω</g> (φυσώ), γιατί συνδεόταν με την πνοή.',
+'Η λέξη «ακαδημία» ονομάστηκε από τον χώρο κοντά στην Αθήνα, όπου δίδαξε ο Πλάτων.',
+'Η λέξη «ἐκκλησία» σήμαινε στην Αθήνα τη συνέλευση των πολιτών, πριν πάρει τη θρησκευτική της σημασία.',
+'Η λέξη «οικονομία» ενώνει τον <g>οἶκο</g> με το <g>νόμος</g>: κατά λέξη «διοίκηση του σπιτιού».',
+'Η λέξη «δημοκρατία» ενώνει το <g>δῆμος</g> με το <g>κράτος</g> (δύναμη, εξουσία).'
+];
+
+// ===== Επέκταση 4: νέα μαθήματα, ενότητα «Γλώσσα και ιστορία», περισσότερες λέξεις, ρητά, κείμενα =====
+U.push('Γλώσσα και ιστορία');
+Object.assign(P,{
+aner:noun('ὁ ἀνήρ','ἀνήρ ἀνδρός ἀνδρί ἄνδρα ἄνερ','ἄνδρες ἀνδρῶν ἀνδράσι(ν) ἄνδρας ἄνδρες'),
+pater:noun('ὁ πατήρ','πατήρ πατρός πατρί πατέρα πάτερ','πατέρες πατέρων πατράσι(ν) πατέρας πατέρες'),
+genos:noun('τὸ γένος','γένος γένους γένει γένος γένος','γένη γενῶν γένεσι(ν) γένη γένη'),
+vowc:grid('Συναίρεση φωνηέντων',['Φωνήεντα','Αποτέλεσμα','Παράδειγμα'],['ε + ε|ει|ποιέετε → ποιεῖτε','ε + ο|ου|ποιέομεν → ποιοῦμεν','α + ε|α|τιμάετε → τιμᾶτε','α + ο|ω|τιμάομεν → τιμῶμεν','ο + ε|ου|δηλόετε → δηλοῦτε','ο + ο|ου|δηλόομεν → δηλοῦμεν','ε + α|η|γένεα → γένη']),
+augm:grid('Αύξηση στον παρατατικό',['Ρήμα','Παρατατικός','Κανόνας'],['λύω|ἔλυον|συλλαβική: ἐ-','ἄγω|ἦγον|χρονική: α → η','ἀκούω|ἤκουον|χρονική: α → η','ἐθέλω|ἤθελον|χρονική: ε → η','ὀνομάζω|ὠνόμαζον|χρονική: ο → ω','αἰτέω|ᾔτουν|χρονική: αι → ῃ','οἰκέω|ᾤκουν|χρονική: οι → ῳ']),
+place:grid('Πού, πότε, πόσο',['Ερώτηση','Σύνταξη','Παράδειγμα'],['Πού (στάση)|ἐν + δοτική|ἐν τῇ πόλει (στην πόλη)','Προς τα πού|εἰς + αιτιατική|εἰς τὴν πόλιν (προς την πόλη)','Από πού|ἐκ ή ἀπό + γενική|ἐκ τῆς πόλεως (από την πόλη)','Πότε (στιγμή)|δοτική|τῇ δευτέρᾳ ἡμέρᾳ (τη δεύτερη μέρα)','Πόσο καιρό|αιτιατική|δέκα ἡμέρας (δέκα μέρες)','Μέσα σε ποιο διάστημα|γενική|νυκτός (τη νύχτα)']),
+eimiopt:verb('εἰμί: ευκτική',['Ευκτική'],['εἴην εἴης εἴη εἶμεν εἶτε εἶεν']),
+dial:grid('Διάλεκτοι',['Διάλεκτος','Περιοχή','Γνωστοί συγγραφείς'],['Αττική|Αθήνα, Αττική|Πλάτων, Θουκυδίδης, Σοφοκλής','Ιωνική|Ιωνία, Κυκλάδες|Ηρόδοτος, Ιπποκράτης','Επική|μικτή, με ιωνική βάση|Όμηρος','Δωρική|Πελοπόννησος, Κρήτη|Πίνδαρος (χορική λυρική)','Αιολική|Λέσβος, Βοιωτία|Σαπφώ, Αλκαίος']),
+authors:grid('Συγγραφείς και είδη',['Συγγραφέας','Είδος','Έργο'],['Ὅμηρος|έπος|Ιλιάδα, Οδύσσεια','Ἡσίοδος|έπος|Θεογονία, Έργα και Ημέραι','Πίνδαρος|λυρική ποίηση|Ολυμπιόνικοι','Αἰσχύλος|τραγωδία|Ορέστεια','Σοφοκλῆς|τραγωδία|Οιδίπους Τύραννος, Αντιγόνη','Εὐριπίδης|τραγωδία|Μήδεια, Βάκχαι','Ἀριστοφάνης|κωμωδία|Βάτραχοι, Νεφέλαι','Ἡρόδοτος|ιστορία|Ἱστορίαι','Θουκυδίδης|ιστορία|Ξυγγραφή (Πελοποννησιακός πόλεμος)','Ξενοφῶν|ιστορία|Ἀνάβασις','Πλάτων|φιλοσοφία|Πολιτεία, Συμπόσιον','Ἀριστοτέλης|φιλοσοφία|Ἠθικὰ Νικομάχεια, Πολιτικά','Δημοσθένης|ρητορική|Φιλιππικοί'])
+});
+Object.assign(LBL,{aner:'ἀνήρ',pater:'πατήρ',genos:'γένος',vowc:'συναίρεση',augm:'αύξηση',place:'πού, πότε',eimiopt:'εἰμί ευκτική',dial:'διάλεκτοι',authors:'συγγραφείς'});
+DRILL['Ονόματα'].push('aner','pater','genos');
+DRILL['Ρήματα'].push('eimiopt');
+TG['Άλλοι πίνακες'].push('vowc','augm','place','dial','authors');
+const L2=[
+{id:'g2',u:1,s:'ἀνήρ',t:'Γ΄ κλίση ΙΙ',d:'ἀνήρ, πατήρ, γένος',h:`<p>Μερικά ουσιαστικά της γ΄ κλίσης έχουν ιδιαίτερη κλίση. Το <g>ἀνήρ</g> παίρνει <g>δ</g> στο θέμα (<g>ἀνδρ-</g>), εκτός από την ονομαστική και την κλητική του ενικού. Το <g>πατήρ</g> και η <g>μήτηρ</g> χάνουν το ε στη γενική και τη δοτική (<g>πατρός, πατρί</g>). Τα ουδέτερα σε <g>-ος</g>, όπως το <g>γένος</g>, συναιρούνται: <g>γένεος → γένους</g>, <g>γένεϊ → γένει</g>, <g>γένεα → γένη</g>.</p>`,tb:['aner','pater','genos'],
+q:['Γενική ενικού του ἀνήρ:|ἀνδρός|ἀνέρος|ἀνήρου','Αιτιατική ενικού του πατήρ:|πατέρα|πατρόν|πάτερ','Γενική ενικού του γένος:|γένους|γένεος|γένου','Δοτική πληθυντικού του ἀνήρ:|ἀνδράσι(ν)|ἀνδρῶν|ἄνδρες','Ονομαστική πληθυντικού του γένος:|γένη|γένεα|γένοι']},
+{id:'vow',u:0,s:'ει',t:'Συναίρεση φωνηέντων',d:'Όταν δύο φωνήεντα ενώνονται',h:`<p>Όταν δύο φωνήεντα συναντιούνται μέσα στη λέξη, πολλές φορές <b>συναιρούνται</b> σε ένα μακρό φωνήεν ή δίφθογγο. Αυτό εξηγεί τα συνηρημένα ρήματα και πολλούς τύπους ονομάτων.</p><p>Για τον τόνο: αν ο τόνος ήταν στο πρώτο από τα δύο φωνήεντα, η συναιρεμένη συλλαβή παίρνει περισπωμένη (<g>ποιέω → ποιῶ</g>). Αν ήταν στο δεύτερο, παίρνει οξεία (<g>ἑστάως → ἑστώς</g>).</p>`,tb:['vowc'],
+q:['ε + ε δίνουν:|ει|η|ου','ο + ε δίνουν:|ου|ω|οι','α + ο δίνουν:|ω|ου|α','τιμάομεν γίνεται:|τιμῶμεν|τιμοῦμεν|τιμεῖμεν','δηλόομεν γίνεται:|δηλοῦμεν|δηλῶμεν|δηλοῖμεν']},
+{id:'augm',u:2,s:'ἦγ',t:'Αύξηση',d:'ἔλυον, ἦγον, ὠνόμαζον',h:`<p>Στην οριστική των ιστορικών χρόνων (παρατατικός, αόριστος, υπερσυντέλικος) το ρήμα παίρνει <b>αύξηση</b>. Αν αρχίζει από σύμφωνο, μπαίνει <g>ἐ-</g> (<b>συλλαβική</b>): <g>λύω → ἔλυον</g>. Αν αρχίζει από φωνήεν, το φωνήεν <b>μακραίνει</b> (<b>χρονική</b>): <g>α, ε → η</g>, <g>ο → ω</g>, <g>αι → ῃ</g>, <g>οι → ῳ</g>.</p>`,tb:['augm'],
+q:['Παρατατικός του ἄγω:|ἦγον|ἔαγον|ἄγον','Παρατατικός του ὀνομάζω:|ὠνόμαζον|ἀνόμαζον|ὄνομαζον','Παρατατικός του ἀκούω:|ἤκουον|ἔκουον|ἀκούον','Παρατατικός του λύω:|ἔλυον|ἤλυον|λύον','Η χρονική αύξηση:|μακραίνει το αρχικό φωνήεν|προσθέτει ε- μπροστά|διπλασιάζει το σύμφωνο']},
+{id:'place',u:3,s:'πού',t:'Πού, πότε, πόσο',d:'Τόπος και χρόνος',h:`<p>Η σύνταξη τόπου και χρόνου ακολουθεί σταθερούς τύπους. Ο <b>τόπος</b> δηλώνεται κυρίως με προθέσεις: <g>ἐν</g> + δοτική (στάση), <g>εἰς</g> + αιτιατική (κίνηση προς), <g>ἐκ, ἀπό</g> + γενική (κίνηση από). Ο <b>χρόνος</b> δηλώνεται με δοτική για τη στιγμή, αιτιατική για τη διάρκεια και γενική για το διάστημα μέσα στο οποίο συμβαίνει κάτι.</p>`,tb:['place'],
+q:['«ἐν τῇ πόλει» απαντά στο:|πού|προς τα πού|από πού','«εἰς τὴν πόλιν» σημαίνει:|προς την πόλη|μέσα από την πόλη|από την πόλη','«ἐκ τῆς πόλεως» σημαίνει:|μέσα από την πόλη|προς την πόλη|στην πόλη','Η διάρκεια (πόσο καιρό) δηλώνεται με:|αιτιατική|δοτική|κλητική','«νυκτός» (γενική χρόνου) σημαίνει:|μέσα στη νύχτα|για όλη τη νύχτα|προς τη νύχτα']},
+{id:'opt',u:3,s:'εἴθε',t:'Ευχή και δυνατότητα',d:'εἴθε και ἄν με ευκτική',h:`<p>Η <b>ευκτική</b> έχει δύο βασικές χρήσεις. Με το <g>εἴθε</g> (ή <g>εἰ γάρ</g>) δηλώνει <b>ευχή</b> για το μέλλον: <g>εἴθε σοφὸς εἴης</g> (μακάρι να είσαι σοφός). Με το μόριο <g>ἄν</g> δηλώνει <b>δυνατότητα</b>: <g>λέγοιμι ἄν</g> (θα έλεγα, θα μπορούσα να πω).</p>`,tb:['eimiopt'],
+q:['Το «εἴθε» δηλώνει:|ευχή|απορία|εντολή','«λέγοιμι ἄν» σημαίνει:|θα έλεγα|είπα|ας λέγω','Ευχή για το μέλλον εκφράζεται με:|εἴθε + ευκτική|ἵνα + οριστική|μή + απαρέμφατο','«εἴθε σοφὸς εἴης» σημαίνει:|μακάρι να είσαι σοφός|ήσουν σοφός|να είσαι σοφός (εντολή)','Η ευκτική με «ἄν» δηλώνει:|δυνατότητα|βεβαιότητα|παρελθόν']},
+{id:'dia',u:5,s:'Ἀ',t:'Οι διάλεκτοι',d:'Αττική, ιωνική, δωρική και άλλες',h:`<p>Η αρχαία ελληνική είχε πολλές διαλέκτους. Αυτή που μαθαίνουμε είναι η <b>αττική</b>, γιατί σε αυτήν γράφτηκαν τα περισσότερα έργα του 5ου και του 4ου αι. π.Χ.</p><ul><li>Η αττική έχει <g>η</g> όπου η δωρική έχει <g>ᾱ</g>: <g>μήτηρ</g> (αττική), <g>μάτηρ</g> (δωρική).</li><li>Η ιωνική έχει <g>η</g> ακόμη και μετά από ε, ι, ρ, όπου η αττική κρατά α: <g>χώρα</g> (αττική), <g>χώρη</g> (ιωνική).</li></ul>`,tb:['dial'],
+q:['Στην ιωνική η αττική λέξη «χώρα» γίνεται:|χώρη|χώρω|χώρου','Ο Ηρόδοτος γράφει σε:|ιωνική διάλεκτο|δωρική διάλεκτο|Κοινή','Η αττική «μήτηρ» στη δωρική γίνεται:|μάτηρ|μώτηρ|μῆτρος','Ο Όμηρος γράφει σε:|επική γλώσσα|καθαρή αττική|Κοινή','Η διάλεκτος που μαθαίνουμε στο σχολείο είναι η:|αττική|δωρική|αιολική']},
+{id:'lit',u:5,s:'Ὅ',t:'Συγγραφείς και είδη',d:'Έπος, τραγωδία, ιστορία, φιλοσοφία',h:`<p>Η αρχαία ελληνική γραμματεία χωρίζεται σε <b>είδη</b>: έπος, λυρική ποίηση, τραγωδία, κωμωδία, ιστορία, φιλοσοφία και ρητορική. Κάθε είδος έχει τα δικά του γνωστά ονόματα.</p>`,tb:['authors'],
+q:['Ποιος έγραψε την Ιλιάδα, κατά την παράδοση;|Ο Όμηρος|Ο Ησίοδος|Ο Πίνδαρος','Ο Θουκυδίδης έγραψε για:|τον Πελοποννησιακό πόλεμο|τους θεούς του Ολύμπου|τις Βάκχες','Ο Σοφοκλής ήταν:|τραγικός ποιητής|ιστορικός|ρήτορας','Ο Αριστοφάνης έγραψε:|κωμωδίες|τραγωδίες|ιστορικά έργα','Ο Δημοσθένης ήταν:|ρήτορας|φιλόσοφος|ποιητής']},
+{id:'koine',u:5,s:'Κ',t:'Η Κοινή ελληνική',d:'Από την αττική στον ελληνιστικό κόσμο',h:`<p>Μετά τις κατακτήσεις του Μεγάλου Αλεξάνδρου (4ος αι. π.Χ.) η ελληνική έγινε η διεθνής γλώσσα της Ανατολικής Μεσογείου, η <b>Κοινή</b>. Σε αυτήν γράφτηκαν η Καινή Διαθήκη και έργα όπως του Πολύβιου.</p><p>Η Κοινή είναι απλούστερη από την αττική: ο δυϊκός αριθμός χάνεται, η ευκτική χρησιμοποιείται λιγότερο και σταδιακά η δοτική υποχωρεί.</p>`,
+q:['Η Κοινή διαδόθηκε μετά:|τις κατακτήσεις του Μεγάλου Αλεξάνδρου|τους Περσικούς πολέμους|τον Τρωικό πόλεμο','Η Καινή Διαθήκη γράφτηκε σε:|Κοινή ελληνική|αττική διάλεκτο|ιωνική διάλεκτο','Ποιος αριθμός υπάρχει στην αττική αλλά χάνεται στην Κοινή;|Ο δυϊκός|Ο πληθυντικός|Ο ενικός','Η Κοινή ήταν:|διεθνής γλώσσα του ελληνιστικού κόσμου|γλώσσα μόνο της Σπάρτης|γλώσσα μόνο της ποίησης','Ο Πολύβιος έγραψε σε:|Κοινή|δωρική διάλεκτο|επική γλώσσα']}
+];
+const gi=L.findIndex(l=>l.id==='g');L.splice(gi+1,0,L2.find(l=>l.id==='g2'));
+const ai=L.findIndex(l=>l.id==='acc');L.splice(ai+1,0,L2.find(l=>l.id==='vow'));
+L.push(...L2.filter(l=>l.id!=='g2'&&l.id!=='vow'));
+L.sort((a,b)=>a.u-b.u);
+Object.assign(V,{
+'Οικογένεια και κοινωνία':deck(`ὁ πάππος|παππούς|παππούς
+ἡ τήθη|γιαγιά|—
+ἡ ἀδελφή|αδελφή|αδελφή
+τὸ τέκνον|παιδί|τέκνο
+ὁ γονεύς|γονιός|γονείς
+ὁ γαμβρός|γαμπρός|γαμπρός
+ἡ νύμφη|νύφη|νύμφη
+ὁ δοῦλος|δούλος, σκλάβος|δούλος
+ὁ δεσπότης|αφέντης|δεσπότης
+ὁ γέρων|γέροντας|γερουσία
+ὁ νεανίας|νεαρός άνδρας|νεανικός
+ὁ κηδεμών|κηδεμόνας|κηδεμόνας
+ὁ ἀνεψιός|ξάδερφος|—`),
+'Φαγητό και σκεύη':deck(`ὁ καρπός|καρπός|καρπός
+τὸ σῦκον|σύκο|σύκο
+ἡ ἄμπελος|αμπέλι|αμπέλι
+ἡ ἐλαία|ελιά|ελιά
+ὁ τυρός|τυρί|τυρί
+τὸ δεῖπνον|βραδινό γεύμα|δείπνο
+τὸ ἄριστον|πρωινό ή μεσημεριανό γεύμα|άριστος
+τὸ ποτήριον|ποτήρι|ποτήρι
+ἡ κύλιξ|κύπελλο|κύλικας
+ὁ κρατήρ|αγγείο ανάμειξης κρασιού|κρατήρας
+ἡ ὑδρία|δοχείο νερού|υδρία
+τὸ ὄψον|φαγητό που συνοδεύει το ψωμί|οψοφάγος`),
+'Φύση ΙΙ':deck(`ἡ δρῦς|βελανιδιά|δρυμός
+ἡ πεύκη|πεύκο|πεύκο
+τὸ ἄνθος|άνθος|άνθος
+τὸ ῥόδον|τριαντάφυλλο|ρόδο
+ὁ κῆπος|κήπος|κήπος
+ἡ πηγή|πηγή|πηγή
+ὁ λόφος|λόφος|λόφος
+ἡ χιών|χιόνι|χιόνι
+ἡ ἀστραπή|αστραπή|αστραπή
+ἡ βροντή|βροντή|βροντή
+ὁ πάγος|πάγος, βράχος|Άρειος Πάγος
+ἡ ἄρκτος|αρκούδα|Αρκτικός
+ὁ κόραξ|κοράκι|κόρακας`),
+'Ρήματα ΙΙΙ':deck(`εὑρίσκω|βρίσκω|εύρημα
+ζητέω, ζητῶ|ψάχνω, ζητώ|ζήτηση
+τρέφω|τρέφω|τροφή
+φυλάττω|φυλάω|φύλακας
+παύω|σταματώ|παύση
+μένω|μένω|μονή
+καλέω, καλῶ|φωνάζω, καλώ|κλήση
+αἰτέω, αἰτῶ|ζητώ|αίτηση
+τρέπω|γυρίζω|τροπή
+αὐξάνω|αυξάνω|αύξηση
+δείκνυμι|δείχνω|δείγμα
+ἀκολουθέω, ἀκολουθῶ|ακολουθώ|ακολουθία
+ἀπόλλυμι|καταστρέφω, χάνω|απώλεια
+λείπω|αφήνω, λείπω|έλλειψη
+θάπτω|θάβω|τάφος
+ἀναγιγνώσκω|διαβάζω|ανάγνωση
+κεῖμαι|βρίσκομαι ξαπλωμένος|κοιμητήριο`),
+'Επίθετα ΙΙΙ':deck(`χρήσιμος|χρήσιμος|χρήση
+ἀναγκαῖος|αναγκαίος|ανάγκη
+ἱκανός|ικανός|ικανότητα
+ὅλος|ολόκληρος|ολόκληρος
+ἔσχατος|τελευταίος, ακραίος|έσχατος
+ἀκριβής|ακριβής|ακρίβεια
+χαλεπός|δύσκολος|—
+ῥᾴδιος|εύκολος|—
+ξηρός|ξηρός|ξηρασία
+ὑγρός|υγρός|υγρασία
+θερμός|ζεστός|θερμός
+ψυχρός|κρύος|ψύχος
+ὑψηλός|ψηλός|ύψος
+βαθύς|βαθύς|βάθος
+εὐρύς|πλατύς|ευρύς
+στενός|στενός|στενό`),
+'Χρήσιμες φράσεις ΙΙ':deck(`Τί πράττεις;|τι κάνεις;|—
+Σὺ ποῦ οἰκεῖς;|εσύ πού μένεις;|—
+Οἰκῶ ἐν Ἀθήναις|μένω στην Αθήνα|—
+Μανθάνω τὴν ἑλληνικὴν γλῶτταν|μαθαίνω την ελληνική γλώσσα|—
+Φιλῶ σε|σε αγαπώ|—
+Βούλομαι πίνειν ὕδωρ|θέλω να πιω νερό|—
+Κάλει τὸν ἰατρόν|φώναξε τον γιατρό|—
+Ἄγε δή|έλα τώρα|—
+Ὦ φίλε|φίλε μου|—
+Τίνος ἕνεκα;|για ποιον λόγο;|—
+Καλὴ ἡμέρα|καλή μέρα|—`),
+'Θεοί και ήρωες':deck(`ὁ Ἑρμῆς|ο Ερμής|ερμητικός
+ἡ Ἄρτεμις|η Άρτεμις|—
+ὁ Ἄρης|ο Άρης|—
+ἡ Ἀφροδίτη|η Αφροδίτη|αφροδισιακός
+ὁ Ποσειδῶν|ο Ποσειδώνας|—
+ὁ Διόνυσος|ο Διόνυσος|διονυσιακός
+ἡ Δημήτηρ|η Δήμητρα|—
+ὁ Ἥφαιστος|ο Ήφαιστος|ηφαίστειο
+ἡ Ἥρα|η Ήρα|—
+ὁ Ἅιδης|ο Άδης|—
+ὁ Ὀδυσσεύς|ο Οδυσσέας|—
+ὁ Ἀχιλλεύς|ο Αχιλλέας|—
+ὁ Ἡρακλῆς|ο Ηρακλής|—
+ἡ Ἑλένη|η Ελένη|—
+ὁ Θησεύς|ο Θησέας|—`)
+});
+R.push(
+['Πλάτων (αποδίδεται στον Σωκράτη)','Κανείς δεν είναι κακός με τη θέλησή του.',gl('Οὐδεὶς=κανείς|ἑκὼν=με τη θέλησή του|κακός=κακός')],
+['Αποδίδεται στον Βίαντα','Η εξουσία δείχνει τον άνθρωπο.',gl('Ἀρχὴ=η εξουσία|ἄνδρα=άνδρα|δείκνυσι=δείχνει')],
+['Αποδίδεται στον Περίανδρο','Η εξάσκηση είναι το παν.',gl('Μελέτη=εξάσκηση|τὸ=άρθρο|πᾶν=το παν')],
+['Παροιμία','Μαζί με την Αθηνά κίνα και το χέρι σου.',gl('Σὺν=μαζί με|Ἀθηνᾷ=η Αθηνά (δοτική)|καὶ=και|χεῖρα=το χέρι (αιτιατική)|κίνει=κίνα (προστακτική)')],
+['Σοφοκλής, Αντιγόνη 332','Πολλά είναι τα φοβερά, μα τίποτα δεν είναι φοβερότερο από τον άνθρωπο.',gl('Πολλὰ=πολλά|τὰ=άρθρο|δεινὰ=θαυμαστά και φοβερά|κοὐδὲν=και τίποτα|ἀνθρώπου=από τον άνθρωπο|δεινότερον=πιο δεινό|πέλει=είναι')],
+['Πλάτων, Ἀπολογία (ελαφρώς προσαρμοσμένο)','Η ζωή που δεν εξετάζεται δεν αξίζει να τη ζει ο άνθρωπος.',gl('Ὁ=άρθρο|ἀνεξέταστος=που δεν εξετάζεται|βίος=ζωή|οὐ=δεν|βιωτὸς=αξίζει να βιωθεί|ἀνθρώπῳ=για τον άνθρωπο')],
+['Ευκλείδης, κοινή έννοια (απόδοση)','Το όλον είναι μεγαλύτερο από το μέρος.',gl('Τὸ=άρθρο|ὅλον=το όλον|μεῖζόν=μεγαλύτερο|ἐστι=είναι|τοῦ=του|μέρους=μέρους (γενική σύγκρισης)')],
+['Ηράκλειτος','Ο χαρακτήρας είναι για τον άνθρωπο η μοίρα του.',gl('Ἦθος=χαρακτήρας|ἀνθρώπῳ=για τον άνθρωπο|δαίμων=μοίρα, οδηγός')],
+['Ηράκλειτος','Ο πόλεμος είναι πατέρας όλων.',gl('Πόλεμος=ο πόλεμος|πάντων=όλων|μὲν=μεν|πατήρ=πατέρας|ἐστι=είναι')],
+['Όμηρος, Ιλιάδα μ 243','Ένας είναι ο καλύτερος οιωνός: να πολεμάς για την πατρίδα.',gl('Εἷς=ένας|οἰωνὸς=οιωνός|ἄριστος=ο καλύτερος|ἀμύνεσθαι=να αμύνεσαι|περὶ=για|πάτρης=πατρίδας (ιωνική γενική)')]
+);
+T.push(
+{t:'Ὁ Ὀδυσσεύς',lv:'Εύκολο',src:'Κείμενο εξάσκησης, γραμμένο για την εφαρμογή',tr:'Ο Οδυσσέας ταξιδεύει από την Τροία προς το σπίτι. Υποφέρει πολλά κακά στη θάλασσα. Στο τέλος βλέπει την πατρίδα.',w:gl('Ὁ=άρθρο|Ὀδυσσεὺς=ο Οδυσσέας|ἐκ=από|Τροίας=Τροία (γενική)|οἴκαδε=προς το σπίτι|πλεῖ.=ταξιδεύει με πλοίο|Πολλὰ=πολλά|δὲ=και|κακὰ=κακά|πάσχει=υφίσταται|ἐν=σε|τῇ=άρθρο|θαλάττῃ.=θάλασσα (δοτική)|Τέλος=στο τέλος|δὲ=και|τὴν=την|πατρίδα=πατρίδα|ὁρᾷ.=βλέπει')},
+{t:'Ὁ δῆμος',lv:'Μέτριο',src:'Κείμενο εξάσκησης, γραμμένο για την εφαρμογή',tr:'Στην Αθήνα οι πολίτες συγκεντρώνονται στην εκκλησία του δήμου· μιλούν και ψηφίζουν. Ο λαός κυβερνά.',w:gl('Ἐν=σε|ταῖς=άρθρο|Ἀθήναις=Αθήνα (δοτική)|οἱ=άρθρο|πολῖται=πολίτες|ἐν=σε|τῇ=άρθρο|ἐκκλησίᾳ=συνέλευση|συνέρχονται·=συγκεντρώνονται|λέγουσι=μιλούν|καὶ=και|ψηφίζονται.=ψηφίζουν|Ὁ=άρθρο|δῆμος=ο λαός|κρατεῖ.=κυβερνά')},
+{t:'Ὁ ἰατρός',lv:'Μέτριο',src:'Κείμενο εξάσκησης, γραμμένο για την εφαρμογή',tr:'Ο γιατρός βλέπει το παιδί. Το παιδί είναι άρρωστο. Ο γιατρός λέει: Πίνε νερό και ξεκουράσου.',w:gl('Ὁ=άρθρο|ἰατρὸς=γιατρός|τὸν=άρθρο|παῖδα=παιδί (αιτιατική)|ὁρᾷ.=βλέπει|Ὁ=άρθρο|δὲ=και|παῖς=παιδί|νοσεῖ.=είναι άρρωστο|Ὁ=άρθρο|ἰατρὸς=γιατρός|λέγει·=λέει|Πίνε=πίνε (προστακτική)|ὕδωρ=νερό|καὶ=και|ἀναπαύου.=ξεκουράσου (προστακτική μέσης)')},
+{t:'Ἐν ἀρχῇ',lv:'Αυθεντικό',src:'Κατά Ιωάννην 1,1 (Κοινή ελληνική)',tr:'Στην αρχή ήταν ο Λόγος.',w:gl('Ἐν=σε|ἀρχῇ=αρχή (δοτική)|ἦν=ήταν|ὁ=άρθρο|λόγος.=ο Λόγος')}
+);
+FACTS.push(
+'Το <g>φάρμακον</g> σήμαινε στα αρχαία και «φάρμακο» και «δηλητήριο».',
+'Η λέξη «βάρβαρος» δήλωνε αρχικά όποιον δεν μιλούσε ελληνικά. Η λέξη μιμείται τον ήχο «βαρ-βαρ».',
+'Η λέξη «αλήθεια» (<g>ἀλήθεια</g>) ενώνει το στερητικό <g>ἀ-</g> με το <g>λήθη</g>: κατά λέξη «ό,τι δεν κρύβεται».',
+'Ο «ενθουσιασμός» προέρχεται από το <g>ἔνθεος</g>: αυτός που έχει θεό μέσα του.',
+'Το «αστείο» προέρχεται από το <g>ἀστεῖος</g>, δηλαδή «αυτός της πόλης» (<g>ἄστυ</g>), με την έννοια του ευγενικού, του πνευματώδους.',
+'Το «χάος» (<g>χάος</g>) σήμαινε αρχικά το κενό, το ανοιχτό άνοιγμα, όχι την αταξία.',
+'Ο «τύραννος» (<g>τύραννος</g>) δεν είχε στην αρχή αρνητική σημασία: δήλωνε όποιον κυβερνούσε χωρίς να είναι κληρονομικός βασιλιάς.',
+'Οι αρχαίες επιγραφές γράφονται με κεφαλαία γράμματα και συχνά χωρίς κενά ανάμεσα στις λέξεις.',
+'Οι τόνοι και τα πνεύματα αποδίδονται παραδοσιακά στον Αριστοφάνη του Βυζαντίου (3ος-2ος αι. π.Χ.), για να βοηθούν στην προφορά.',
+'Η λέξη «φιλοσοφία» ενώνει το <g>φίλος</g> (αγαπώ) με τη <g>σοφία</g>.'
+);
+
+// ===== Δελφικά παραγγέλματα (147, όπως τα διασώζει ο Στοβαίος) =====
+const DELPH=[
+['Ἕπου θεῷ','Ακολούθα τον θεό.'],['Νόμῳ πείθου','Υπάκουε στον νόμο.'],['Θεοὺς σέβου','Σέβου τους θεούς.'],['Γονεῖς αἰδοῦ','Σέβου τους γονείς σου.'],['Ἡττῶ ὑπὸ δικαίου','Να υποχωρείς μπροστά στο δίκαιο.'],
+['Γνῶθι μαθών','Κράτα στη γνώση σου όσα έμαθες.'],['Ἀκούσας νόει','Όταν ακούς, να καταλαβαίνεις.'],['Σαυτὸν ἴσθι','Να ξέρεις τον εαυτό σου.'],['Γαμεῖν μέλλε','Να έχεις στον νου σου τον γάμο.'],['Καιρὸν γνῶθι','Να γνωρίζεις την κατάλληλη στιγμή.'],
+['Φρόνει θνητά','Να σκέφτεσαι σαν θνητός.'],['Ξένος ὢν ἴσθι','Όταν είσαι ξένος, να φέρεσαι ως ξένος, με σεμνότητα.'],['Ἑστίαν τίμα','Τίμα την εστία, το σπιτικό σου.'],['Ἄρχε σεαυτοῦ','Κυβέρνα τον εαυτό σου.'],['Φίλοις βοήθει','Βοήθα τους φίλους σου.'],
+['Θυμοῦ κράτει','Συγκράτα τον θυμό σου.'],['Φρόνησιν ἄσκει','Καλλιέργησε τη φρόνηση.'],['Πρόνοιαν τίμα','Σέβου την πρόνοια.'],['Ὅρκῳ μὴ χρῶ','Μην ορκίζεσαι.'],['Φιλίαν ἀγάπα','Αγάπα τη φιλία.'],
+['Παιδείας ἀντέχου','Κράτα γερά την παιδεία.'],['Δόξαν δίωκε','Επιδίωκε την καλή φήμη.'],['Σοφίαν ζήλου','Ζήλεψε τη σοφία.'],['Καλὸν εὖ λέγε','Μίλα καλά για ό,τι είναι καλό.'],['Ψέγε μηδένα','Μην κατηγορείς κανέναν.'],
+['Ἐπαίνει ἀρετήν','Επαίνα την αρετή.'],['Πρᾶττε δίκαια','Πράττε δίκαια.'],['Φίλοις εὐνόει','Να είσαι ευμενής προς τους φίλους σου.'],['Ἐχθροὺς ἀμύνου','Απόκρουε τους εχθρούς σου.'],['Εὐγένειαν ἄσκει','Καλλιέργησε την ευγένεια του χαρακτήρα.'],
+['Κακίας ἀπέχου','Απόφευγε την κακία.'],['Κοινὸς γίνου','Γίνε κοινωνικός.'],['Ἴδια φύλαττε','Φύλαγε τα δικά σου.'],['Ἀλλοτρίων ἀπέχου','Μην αγγίζεις τα ξένα.'],['Ἄκουε πάντα','Άκουε τα πάντα.'],
+['Εὔφημος ἴσθι','Να μιλάς με ευφημία, ή να τηρείς ευλαβή σιωπή.'],['Φίλῳ χαρίζου','Κάνε χάρη στον φίλο σου.'],['Μηδὲν ἄγαν','Τίποτα με υπερβολή.'],['Χρόνου φείδου','Φείδου τον χρόνο σου.'],['Ὅρα τὸ μέλλον','Κοίταζε το μέλλον.'],
+['Ὕβριν μίσει','Μίσα την ύβρη.'],['Ἱκέτας αἰδοῦ','Σέβου τους ικέτες.'],['Πᾶσιν ἁρμόζου','Προσαρμόζου σε όλους.'],['Υἱοὺς παίδευε','Μόρφωνε τους γιους σου.'],['Ἔχων χαρίζου','Όταν έχεις, να δίνεις.'],
+['Δόλον φοβοῦ','Να φοβάσαι τον δόλο.'],['Εὐλόγει πάντας','Να μιλάς καλά για όλους.'],['Φιλόσοφος γίνου','Γίνε φιλόσοφος.'],['Ὅσια κρῖνε','Κρίνε με βάση τα όσια.'],['Γνοὺς πρᾶττε','Πράττε αφού πρώτα καταλάβεις.'],
+['Φόνου ἀπέχου','Απόφευγε τον φόνο.'],['Εὔχου δυνατά','Να εύχεσαι όσα είναι δυνατά.'],['Σοφοῖς χρῶ','Συναναστρέφου τους σοφούς.'],['Ἦθος δοκίμαζε','Δοκίμαζε τον χαρακτήρα των ανθρώπων.'],['Λαβὼν ἀπόδος','Όταν πάρεις, να ανταποδίδεις.'],
+['Ὑφορῶ μηδένα','Μην υποψιάζεσαι κανέναν.'],['Τέχνῃ χρῶ','Να ασκείς την τέχνη σου.'],['Ὃ μέλλεις, δός','Δώσε αυτό που σκοπεύεις να δώσεις.'],['Εὐεργεσίας τίμα','Να εκτιμάς τις ευεργεσίες.'],['Φθόνει μηδενί','Μη φθονείς κανέναν.'],
+['Φυλακῇ πρόσεχε','Να προσέχεις και να φυλάγεσαι.'],['Ἐλπίδα αἴνει','Επαίνα την ελπίδα.'],['Διαβολὴν μίσει','Μίσα τη συκοφαντία.'],['Δικαίως κτῶ','Απόκτα δίκαια.'],['Ἀγαθοὺς τίμα','Τίμα τους αγαθούς.'],
+['Κριτὴν γνῶθι','Να γνωρίζεις τον κριτή σου.'],['Γάμους κράτει','Κράτα υπό έλεγχο τα γαμήλια (η ερμηνεία είναι αμφίβολη).'],['Τύχην νόμιζε','Να αναγνωρίζεις την τύχη.'],['Ἐγγύην φεῦγε','Απόφευγε την εγγύηση για χρέη.'],['Ἁπλῶς διαλέγου','Μίλα απλά.'],
+['Ὁμοίοις χρῶ','Συναναστρέφου τους όμοιούς σου.'],['Δαπανῶν ἄρχου','Έλεγχε τα έξοδά σου.'],['Κτώμενος ἥδου','Να χαίρεσαι όσα αποκτάς.'],['Αἰσχύνην σέβου','Σέβου την αιδώ, την ντροπή.'],['Χάριν ἐκτέλει','Ανταπόδωσε τη χάρη.'],
+['Εὐτυχίαν εὔχου','Εύχου την ευτυχία.'],['Τύχην στέργε','Αποδέξου την τύχη σου.'],['Ἀκούων ὅρα','Καθώς ακούς, να παρατηρείς.'],['Ἐργάζου κτητά','Δούλευε για πράγματα που μπορείς να αποκτήσεις.'],['Ἔριν μίσει','Μίσα τη φιλονικία.'],
+['Ὄνειδος ἔχθαιρε','Αποστρέψου το όνειδος.'],['Γλῶτταν ἴσχε','Συγκράτα τη γλώσσα σου.'],['Ὕβριν ἀμύνου','Απόκρουε την ύβρη.'],['Κρῖνε δίκαια','Κρίνε δίκαια.'],['Χρῶ χρήμασιν','Χρησιμοποίησε τα χρήματά σου.'],
+['Ἀδωροδόκητος δίκαζε','Δίκαζε χωρίς να δωροδοκείσαι.'],['Αἰτιῶ παρόντα','Κατηγόρησε αυτόν που είναι παρών.'],['Λέγε εἰδώς','Μίλα όταν ξέρεις.'],['Βίας μὴ ἔχου','Μην καταφεύγεις στη βία.'],['Ἀλύπως βίου','Ζήσε χωρίς λύπες.'],
+['Ὁμίλει πρᾴως','Μίλα με πραότητα.'],['Πέρας ἐπιτέλει μὴ ἀποδειλιῶν','Φέρε στο τέλος ό,τι ξεκίνησες, χωρίς να δειλιάσεις.'],['Φιλοφρόνει πᾶσιν','Φέρσου φιλικά σε όλους.'],['Υἱοῖς μὴ καταρῶ','Μην καταριέσαι τους γιους σου.'],['Γυναικὸς ἄρχε','Κυβέρνα τη γυναίκα σου (ταιριάζει στα ήθη της εποχής).'],
+['Σεαυτὸν εὖ ποίει','Να φέρεσαι καλά στον εαυτό σου.'],['Εὐπροσήγορος γίνου','Να είσαι ευγενικός στον λόγο σου.'],['Ἀποκρίνου ἐν καιρῷ','Απάντα την κατάλληλη στιγμή.'],['Πόνει μετ’ εὐκλείας','Να κοπιάζεις με δόξα και τιμή.'],['Πρᾶττε ἀμετανοήτως','Πράττε έτσι ώστε να μη μετανιώσεις.'],
+['Ἁμαρτάνων μετανόει','Όταν σφάλλεις, να μετανοείς.'],['Ὀφθαλμοῦ κράτει','Έλεγχε το βλέμμα σου.'],['Βουλεύου χρόνῳ','Σκέψου με χρόνο, όχι βιαστικά.'],['Πρᾶττε συντόμως','Πράττε γρήγορα.'],['Φιλίαν φύλαττε','Φύλαγε τη φιλία.'],
+['Εὐγνώμων γίνου','Γίνε ευγνώμων.'],['Ὁμόνοιαν δίωκε','Επιδίωκε την ομόνοια.'],['Ἄρρητον κρύπτε','Κράτα κρυφό ό,τι είναι απόρρητο.'],['Τὸ κρατοῦν φοβοῦ','Να φοβάσαι την εξουσία.'],['Τὸ συμφέρον θηρῶ','Κυνήγα το συμφέρον.'],
+['Καιρὸν προσδέχου','Να περιμένεις την κατάλληλη ώρα.'],['Ἔχθρας διάλυε','Λύνε τις έχθρες.'],['Γῆρας προσδέχου','Δέξου τα γηρατειά.'],['Ἐπὶ ῥώμῃ μὴ καυχῶ','Μην καυχιέσαι για τη δύναμή σου.'],['Εὐφημίαν ἄσκει','Καλλιέργησε την ευφημία, τον καλό λόγο.'],
+['Ἀπέχθειαν φεῦγε','Απόφευγε την έχθρα.'],['Πλούτει δικαίως','Να πλουτίζεις δίκαια.'],['Δόξαν μὴ λεῖπε','Μην εγκαταλείπεις την καλή φήμη.'],['Κακίαν μίσει','Μίσα την κακία.'],['Κινδύνευε φρονίμως','Ρίσκαρε με φρόνηση.'],
+['Μανθάνων μὴ κάμνε','Μην κουράζεσαι να μαθαίνεις.'],['Φειδόμενος μὴ λεῖπε','Μην πάψεις να είσαι οικονόμος.'],['Χρησμοὺς θαύμαζε','Θαύμαζε τους χρησμούς.'],['Οὓς τρέφεις, ἀγάπα','Αγάπα όσους αναθρέφεις.'],['Ἀπόντι μὴ μάχου','Μη μάχεσαι με τον απόντα.'],
+['Πρεσβύτερον αἰδοῦ','Σέβου τον μεγαλύτερο.'],['Νεώτερον δίδασκε','Δίδασκε τον νεότερο.'],['Πλούτῳ ἀπίστει','Μην εμπιστεύεσαι τον πλούτο.'],['Σεαυτὸν αἰδοῦ','Σέβου τον εαυτό σου.'],['Μὴ ἄρχε ὑβρίζειν','Μην είσαι εσύ που θα αρχίσει να υβρίζει.'],
+['Προγόνους στεφάνου','Στεφάνωνε, δηλαδή τίμα, τους προγόνους σου.'],['Θνῆσκε ὑπὲρ πατρίδος','Να πεθαίνεις για την πατρίδα.'],['Τῷ βίῳ μὴ ἄχθου','Μη δυσανασχετείς με τη ζωή.'],['Ἐπὶ νεκρῷ μὴ γέλα','Μη γελάς με τον νεκρό.'],['Ἀτυχοῦντι συνάχθου','Συμπόνα τον άτυχο.'],
+['Χαρίζου ἀβλαβῶς','Κάνε χάρες χωρίς να βλάπτεις.'],['Μὴ ἐπὶ παντὶ λυποῦ','Μη λυπάσαι για το καθετί.'],['Ἐξ εὐγενῶν γέννα','Απόκτα παιδιά από ευγενείς γονείς.'],['Ἐπαγγέλλου μηδενί','Μην υπόσχεσαι σε κανέναν.'],['Φθιμένους μὴ ἀδίκει','Μην αδικείς τους πεθαμένους.'],
+['Εὖ πάσχε ὡς θνητός','Να δέχεσαι τα καλά σαν θνητός.'],['Τύχῃ μὴ πίστευε','Μην εμπιστεύεσαι την τύχη.'],['Παῖς ὢν κόσμιος ἴσθι','Όταν είσαι παιδί, να είσαι κόσμιος.'],['Ἡβῶν ἐγκρατής','Όταν είσαι έφηβος, να είσαι εγκρατής.'],['Μέσος δίκαιος','Στη μέση ηλικία, να είσαι δίκαιος.'],
+['Πρεσβύτης εὔλογος','Όταν γεράσεις, να είσαι λογικός.'],['Τελευτῶν ἄλυπος','Όταν πεθαίνεις, να είσαι χωρίς λύπη.']];
+
+// ===== Επιπλέον ερωτήσεις (χειρόγραφες) για τα μαθήματα =====
+const XQ={
+pn:['Ποιο πνεύμα έχει η λέξη «ἡμέρα»;|Δασεία|Ψιλή|Κανένα','Ποιο πνεύμα έχει η λέξη «ἄνθρωπος»;|Ψιλή|Δασεία|Περισπωμένη','Ποιο πνεύμα έχει η λέξη «ὁδός»;|Δασεία|Ψιλή|Κανένα','Ποιο πνεύμα έχει η λέξη «ἔργον»;|Ψιλή|Δασεία|Κανένα','Ποιο πνεύμα έχει η λέξη «ὕπνος»;|Δασεία|Ψιλή|Κανένα','Πώς γράφεται σωστά το «ρόδο» στα αρχαία;|ῥόδον|ρόδον|ῤόδον','Ποιο σημάδι είναι η οξεία;|ά|ὰ|ᾶ','Ποιο σημάδι είναι η βαρεία;|ὰ|ά|ᾶ','Ποιο σημάδι είναι η περισπωμένη;|ᾶ|ά|ὰ','Στη δίφθογγο «οι» το πνεύμα μπαίνει:|στο ι|στο ο|σε κανένα','Πώς ακουγόταν η δασεία στην αρχαία προφορά;|Σαν h|Σαν κ|Καθόλου','Γιατί λέμε «καθ’ ἡμέραν»;|Το τ έγινε θ πριν από δασεία|Το τ έγινε δ πριν από ψιλή|Το α έγινε ε','Η υπογεγραμμένη είναι:|ένα ι κάτω από το φωνήεν|ένα ι πάνω από το φωνήεν|ένα ν στο τέλος','Η οξεία της λήγουσας πριν από άλλη λέξη χωρίς στίξη γίνεται:|βαρεία|περισπωμένη|ψιλή','Ποιο γράμμα παίρνει πάντα δασεία στην αρχή λέξης;|υ|α|ο','Το πνεύμα γράφεται:|πάνω από το φωνήεν|κάτω από το φωνήεν|μετά το φωνήεν','Η δασεία στην αρχαία προφορά ακουγόταν σαν:|ένα h πριν από το φωνήεν|ένα κ|ένα σ','Ποια λέξη έχει ψιλή;|ἀρχή|ἁρμονία|ὁδός'],
+pr:['Ποιο είναι μακρό φωνήεν;|η|ε|ο','Ποιο είναι βραχύ φωνήεν;|ο|ω|η','Ποιο είναι δίχρονο φωνήεν;|ι|ε|η','Ποιο ζεύγος αποτελεί δίφθογγο;|αι|ια|αη','Ποιο ζεύγος αποτελεί δίφθογγο;|οι|οα|ιο','Ποιο ζεύγος αποτελεί δίφθογγο;|ει|εο|εα','Η ανασύσταση της αρχαίας προφοράς αφορά κατά προσέγγιση την:|Αττική της κλασικής εποχής|Κοινή της ρωμαϊκής εποχής|Βυζαντινή εποχή','Πώς διαβάζονται συνήθως τα αρχαία στο σχολείο;|Με τη νεοελληνική προφορά|Με την ακριβή αρχαία προφορά|Με λατινική προφορά','Τα δίχρονα φωνήεντα είναι άλλοτε:|μακρά, άλλοτε βραχέα|μόνο μακρά|μόνο βραχέα','Ποιο είναι μακρό φωνήεν;|ω|ε|ο','Πόσα είναι τα βραχέα φωνήεντα;|Δύο|Τρία|Τέσσερα','Πόσα είναι τα μακρά φωνήεντα;|Δύο|Τρία|Επτά','Πόσα είναι τα δίχρονα φωνήεντα;|Τρία|Δύο|Πέντε','Σε ποιο φωνήεν μπορεί να μπει περισπωμένη;|ω|ο|ε','Σε ποιο φωνήεν μπορεί να μπει περισπωμένη;|η|ε|ο','Τα φωνήεντα ε και ο είναι:|βραχέα|μακρά|δίχρονα','Τα φωνήεντα η και ω είναι:|μακρά|βραχέα|δίχρονα'],
+acc:['Πώς λέγεται η τελευταία συλλαβή;|Λήγουσα|Παραλήγουσα|Προπαραλήγουσα','Πώς λέγεται η τρίτη συλλαβή από το τέλος;|Προπαραλήγουσα|Παραλήγουσα|Λήγουσα','Ποια λέξη τονίζεται σωστά;|σῶμα|σώμα|σωμά','Ποια λέξη τονίζεται σωστά;|τεῖχος|τείχος|τειχὸς','Ποια λέξη τονίζεται σωστά;|ἄνθρωπος|ἀνθρῶπος|ἀνθρωπός','Ποια λέξη τονίζεται σωστά;|ἀγαθός|ἀγάθος|ἄγαθος','Αν η παραλήγουσα είναι μακρά και η λήγουσα βραχεία, η παραλήγουσα παίρνει:|περισπωμένη|οξεία|βαρεία','Η προπαραλήγουσα τονίζεται μόνο όταν η λήγουσα είναι:|βραχεία|μακρά|δίφθογγος','Ποια συλλαβή δεν μπορεί ποτέ να τονιστεί;|Η τέταρτη από το τέλος|Η λήγουσα|Η παραλήγουσα','Ποια λέξη έχει τόνο στην προπαραλήγουσα;|ἄνθρωπος|καλός|δῶρον','Ποια λέξη έχει περισπωμένη στην παραλήγουσα;|δῶρον|ἄνθρωπος|ἀγαθός','Ποια λέξη έχει τόνο στη λήγουσα;|καλός|σῶμα|ἄνθρωπος','Η περισπωμένη μπορεί να μπει:|στη λήγουσα ή την παραλήγουσα|στην προπαραλήγουσα|σε οποιαδήποτε συλλαβή','Η οξεία μπορεί να μπει:|σε μία από τις τρεις τελευταίες συλλαβές|μόνο στη λήγουσα|μόνο στην παραλήγουσα','Ποια λέξη έχει τόνο στην παραλήγουσα;|τεῖχος|ἄνθρωπος|ἀγαθός','Στη λέξη «ἄνθρωπος» ο τόνος είναι στην:|προπαραλήγουσα|παραλήγουσα|λήγουσα','Στη λέξη «ἀγαθός» ο τόνος είναι στη:|λήγουσα|παραλήγουσα|προπαραλήγουσα','Στη λέξη «δῶρον» ο τόνος είναι στην:|παραλήγουσα|λήγουσα|προπαραλήγουσα'],
+cases:['Η γενική δηλώνει, μεταξύ άλλων:|κτήση|άμεσο αντικείμενο|προσφώνηση','Η δοτική δηλώνει, μεταξύ άλλων:|έμμεσο αντικείμενο|προσφώνηση|κτήση','Η κλητική χρησιμοποιείται για:|προσφώνηση|κτήση|έκταση χρόνου','Το υποκείμενο μπαίνει σε:|ονομαστική|γενική|δοτική','Το κατηγορούμενο μπαίνει σε:|ονομαστική|δοτική|κλητική','«ὁ τοῦ ἀνδρὸς οἶκος» σημαίνει:|το σπίτι του άντρα|το σπίτι για τον άντρα|ο άντρας του σπιτιού','Στο «δίδωμι τῷ παιδί» το «τῷ παιδί» είναι:|έμμεσο αντικείμενο|άμεσο αντικείμενο|υποκείμενο','Η έκταση χώρου ή χρόνου δηλώνεται με:|αιτιατική|δοτική|κλητική','Το όργανο δηλώνεται με:|δοτική|γενική|αιτιατική','Η σύγκριση (ο δεύτερος όρος) δηλώνεται συχνά με:|γενική|κλητική|δοτική','Η αιτία δηλώνεται συχνά με:|γενική|κλητική|ονομαστική','Στο «ὦ φίλε» η λέξη «φίλε» είναι:|κλητική ενικού|ονομαστική|αιτιατική πληθυντικού','Η λέξη «λίθοις» είναι:|δοτική πληθυντικού|γενική ενικού|αιτιατική πληθυντικού','Η λέξη «τοῦ ἀνδρός» είναι:|γενική ενικού|δοτική ενικού|αιτιατική ενικού','Η διαίρεση (το όλον από το οποίο παίρνουμε μέρος) δηλώνεται με:|γενική|δοτική|αιτιατική','Ποια πτώση λέγεται και πτώση της προσφώνησης;|Η κλητική|Η γενική|Η δοτική','Η πτώση του άμεσου αντικειμένου λέγεται:|αιτιατική|γενική|κλητική'],
+neg:['Πριν από φωνήεν με ψιλή το οὐ γίνεται:|οὐκ|οὐχ|οὐδ','Πώς γράφεται σωστά;|οὐχ ὁρῶ|οὐκ ὁρῶ|οὐ ὁρῶ','Πώς γράφεται σωστά;|οὐκ ἄγω|οὐχ ἄγω|οὐδ ἄγω','Με προστακτική («μὴ λέγε») χρησιμοποιείται:|μή|οὐ|οὐδέ','Με υποτακτική χρησιμοποιείται:|μή|οὐ|οὐκ','Με ευκτική ευχής χρησιμοποιείται:|μή|οὐ|οὐδέν','Με οριστική (άρνηση πραγματικού γεγονότος) χρησιμοποιείται:|οὐ|μή|μηδέ','«οὐδέν» σημαίνει:|τίποτα|κανείς|ποτέ','«οὐδέποτε» σημαίνει:|ποτέ|πάντα|κανείς','«μηδείς» σημαίνει:|κανείς (με μή)|κάποιος|όλοι','«οὐδεὶς οὐδὲν ποιεῖ» σημαίνει:|κανείς δεν κάνει τίποτα|κάποιος κάνει κάτι|όλοι κάνουν κάτι','Οι σύνθετες αρνήσεις στα αρχαία:|ενισχύονται|ακυρώνουν η μία την άλλη|απαγορεύονται','«οὐ φημί» σημαίνει:|λέω ότι δεν|δεν ξέρω|λέω ότι ναι','Στις προτάσεις σκοπού η άρνηση είναι συνήθως:|μή|οὐ|οὐδέν','«μὴ φοβοῦ» σημαίνει:|μη φοβάσαι|δεν φοβάμαι|φοβήθηκα','«οὐ φοβοῦμαι» σημαίνει:|δεν φοβάμαι|μη φοβάσαι|ας φοβηθώ','«οὐδαμῶς» σημαίνει:|με κανέναν τρόπο|πάντοτε|κάπου','«οὐδαμοῦ» σημαίνει:|πουθενά|παντού|ποτέ'],
+abs:['Η γενική απόλυτη δηλώνει συνήθως:|χρόνο, αιτία ή υπόθεση|μόνο τόπο|μόνο τρόπο','Στη γενική απόλυτη η μετοχή συμφωνεί με το υποκείμενό της σε:|γενική|δοτική|αιτιατική','«τοῦ βασιλέως ἐλθόντος» σημαίνει:|όταν ήρθε ο βασιλιάς|ο βασιλιάς θα έρθει|για τον βασιλιά που έρχεται','Στο «τοῦ ἡλίου δύντος» η μετοχή είναι η λέξη:|δύντος|ἡλίου|τοῦ','Το υποκείμενο της γενικής απόλυτης μπαίνει σε:|γενική|ονομαστική|κλητική','Η γενική απόλυτη χρησιμοποιείται όταν το υποκείμενό της:|δεν είναι υποκείμενο ή αντικείμενο της κύριας πρότασης|είναι το υποκείμενο της κύριας πρότασης|είναι πάντα πρόσωπο','Το υποκείμενο του απαρεμφάτου στην αιτιατική με απαρέμφατο μπαίνει σε:|αιτιατική|γενική|ονομαστική','Στο «νομίζω τὸν φίλον σοφὸν εἶναι» το απαρέμφατο είναι:|εἶναι|νομίζω|σοφὸν','«νομίζω τὸν φίλον σοφὸν εἶναι» σημαίνει:|νομίζω ότι ο φίλος είναι σοφός|ο φίλος νομίζει ότι είμαι σοφός|θα γίνω σοφός φίλος','Η μετοχή «δύντος» είναι σε:|γενική|δοτική|αιτιατική','Η γενική απόλυτη αποδίδεται συνήθως με:|δευτερεύουσα πρόταση|ευθύ λόγο|ερώτηση','«τούτων λεχθέντων» σημαίνει:|όταν ειπώθηκαν αυτά|αυτά που λέγονται|ας λεχθούν αυτά','Στο «νομίζω τὸν φίλον σοφὸν εἶναι» το «σοφὸν» συμφωνεί με το:|τὸν φίλον|νομίζω|εἶναι','Στο «τοῦ ἡλίου δύντος» το «τοῦ ἡλίου» είναι σε:|γενική|δοτική|αιτιατική','«ταῦτα πραχθέντων» σημαίνει:|όταν έγιναν αυτά|αυτά που γίνονται|ας γίνουν αυτά','«τῶν στρατιωτῶν ἀπελθόντων» σημαίνει:|όταν έφυγαν οι στρατιώτες|οι στρατιώτες θα φύγουν|για τους στρατιώτες που φεύγουν','Στη γενική απόλυτη το ουσιαστικό και η μετοχή είναι σε:|γενική και τα δύο|δοτική και τα δύο|αιτιατική και τα δύο','«φημὶ τὸν ἄνδρα σοφὸν εἶναι» σημαίνει:|λέω ότι ο άντρας είναι σοφός|ο άντρας λέει ότι είμαι σοφός|είμαι ο σοφός άντρας','Στο «φημὶ τὸν ἄνδρα σοφὸν εἶναι» το υποκείμενο του «εἶναι» είναι:|τὸν ἄνδρα|φημί|σοφὸν'],
+koine:['Η Κοινή αναπτύχθηκε μετά τις κατακτήσεις του:|Μεγάλου Αλεξάνδρου|Περικλή|Κωνσταντίνου','Ποιο έργο γράφτηκε σε Κοινή;|Η Καινή Διαθήκη|Οι Πέρσαι του Αισχύλου|Η Ιλιάδα','Ποιος ιστορικός έγραψε σε Κοινή;|Πολύβιος|Ηρόδοτος|Θουκυδίδης','Η Κοινή είναι σε σχέση με την αττική:|απλούστερη|πιο πολύπλοκη|ίδια','Τι υποχωρεί σταδιακά στην Κοινή;|Η δοτική|Η αιτιατική|Η ονομαστική','Ο δυϊκός αριθμός στην Κοινή:|χάνεται|ενισχύεται|γίνεται υποχρεωτικός','Η ευκτική στην Κοινή χρησιμοποιείται:|λιγότερο|περισσότερο|μόνο στον προφορικό λόγο','Η Κοινή ήταν γλώσσα:|της Ανατολικής Μεσογείου|μόνο της Αθήνας|μόνο της Σπάρτης','Οι κατακτήσεις του Μεγάλου Αλεξάνδρου έγιναν τον:|4ο αι. π.Χ.|8ο αι. π.Χ.|1ο αι. μ.Χ.','Η Κοινή στηρίχτηκε κυρίως στην:|αττική διάλεκτο|δωρική διάλεκτο|αιολική διάλεκτο','Η Κοινή διαδόθηκε ως:|διεθνής γλώσσα|γλώσσα μόνο της ποίησης|μυστική γλώσσα ιερέων','Η Κοινή ονομάζεται και:|ελληνιστική Κοινή|δωρική|αιολική','Η Κοινή είναι πρόγονος:|της νέας ελληνικής|της λατινικής|της αραμαϊκής','Σε ποια γλώσσα γράφτηκαν τα Ευαγγέλια;|Στην Κοινή|Στη λατινική|Στην αρχαία αιγυπτιακή','Ο δυϊκός αριθμός αναφέρεται σε:|δύο πρόσωπα ή πράγματα|τρία πράγματα|πολλά πράγματα','Ο Μέγας Αλέξανδρος ήταν βασιλιάς των:|Μακεδόνων|Σπαρτιατών|Αθηναίων','Η Κοινή ήταν γλώσσα επικοινωνίας:|διαφορετικών λαών της Ανατολικής Μεσογείου|μόνο των Αθηναίων|μόνο των στρατιωτών','Η ευκτική, που υποχωρεί στην Κοινή, δηλώνει ευχή ή:|δυνατότητα|προσταγή|διάρκεια'],
+opt:['Ευκτική του εἰμί, γ΄ ενικό:|εἴη|ἔστι|ἦν','Ευκτική του εἰμί, α΄ ενικό:|εἴην|εἰμί|ὦ','Ευκτική του εἰμί, β΄ ενικό:|εἴης|εἶ|ἦσθα','Ευκτική του εἰμί, γ΄ πληθυντικό:|εἶεν|ἐστί|ὦσι','Ευκτική του εἰμί, α΄ πληθυντικό:|εἶμεν|ἐσμέν|ἦμεν','Ευκτική του εἰμί, β΄ πληθυντικό:|εἶτε|ἐστέ|ἦτε','Το «εἰ γάρ» στην αρχή πρότασης δηλώνει:|ευχή|ερώτηση|άρνηση','«εἴθε τοῦτο γένοιτο» σημαίνει:|μακάρι να γίνει αυτό|έγινε αυτό|γίνε αυτό','«βούλοιντο ἄν» σημαίνει:|θα ήθελαν|θέλησαν|ας θέλουν','Η ευκτική με «ἄν» κάνει την πρόταση:|δυνητική|ευχετική|προστακτική'],
+dia:['Ποια διάλεκτος μιλιόταν στην Αθήνα;|Αττική|Δωρική|Ιωνική','Ο Πίνδαρος χρησιμοποιεί:|δωρική διάλεκτο|ιωνική|αττική','Η Σαπφώ έγραφε στην:|αιολική διάλεκτο|ιωνική|δωρική','Ο Θουκυδίδης γράφει στην:|αττική διάλεκτο|ιωνική|δωρική','Ο Ιπποκράτης (Αφορισμοί) γράφει σε:|ιωνική διάλεκτο|αττική|δωρική','Η δωρική μιλιόταν στην:|Πελοπόννησο και την Κρήτη|Λέσβο|Ιωνία','Η αιολική μιλιόταν στη:|Λέσβο και τη Βοιωτία|Σπάρτη|Αθήνα','Η ιωνική μιλιόταν στην:|Ιωνία και τις Κυκλάδες|Κρήτη|Βοιωτία','Ο Αλκαίος έγραφε στην:|αιολική διάλεκτο|αττική|δωρική','Ο Πλάτων γράφει στην:|αττική διάλεκτο|ιωνική|δωρική','Η δωρική «μάτηρ» διατηρεί το:|ᾱ|η|ω'],
+perf:['Αναδιπλασιασμός είναι:|η επανάληψη του αρχικού συμφώνου με ε|η προσθήκη ε μπροστά από τη λέξη|η αλλαγή του φωνήεντος','Παρακείμενος του παιδεύω, β΄ ενικό:|πεπαίδευκας|ἐπαίδευσας|παιδεύεις','Στο «τέθυκα» το δασύ θ του θύω τρέπεται σε:|τ|κ|π','Ο υπερσυντέλικος παίρνει και:|αύξηση|κατάληξη -σα|ψιλή','Ο παρακείμενος δηλώνει αποτέλεσμα που:|διαρκεί|τελείωσε προ πολλού|θα έρθει','Υπερσυντέλικος του λύω, α΄ ενικό:|ἐλελύκειν|λέλυκα|ἔλυον','Παρακείμενος του πιστεύω:|πεπίστευκα|ἐπίστευκα|πίστευσα','Παρακείμενος του κελεύω:|κεκέλευκα|ἐκέλευκα|κέκελευσα','Παρακείμενος του παύω:|πέπαυκα|ἔπαυκα|παύσω'],
+oida:['Το οἶδα κατά κυριολεξία σημαίνει:|έχω δει|έχω πει|έχω πάει','Το φημί σημαίνει:|λέω, ισχυρίζομαι|ξέρω|βλέπω','Το οὐ φημί σημαίνει:|λέω ότι δεν|δεν ξέρω|δεν βλέπω','Οι περισσότεροι τύποι του ενεστώτα του φημί είναι:|εγκλιτικοί|προκλιτικοί|αναδιπλασιασμένοι','Ποιος τύπος του φημί δεν είναι εγκλιτικός;|φῄς|φησί|φαμέν','Ποιο ρήμα σημαίνει «ξέρω»;|οἶδα|φημί|λύω','Ποιο ρήμα σημαίνει «λέω, ισχυρίζομαι»;|φημί|οἶδα|εἰμί'],
+part:['Η μετοχή είναι:|ρηματικό επίθετο|ρηματικό ουσιαστικό|επίρρημα','«ὁ λύων» σημαίνει:|αυτός που λύνει|αυτός που έλυσε|ο λυμένος','Η επιρρηματική μετοχή δηλώνει:|χρόνο, αιτία ή υπόθεση|μόνο τόπο|μόνο ευχή','Η μετοχή του ενεστώτα δηλώνει συνήθως πράξη:|ταυτόχρονη|προηγούμενη|μελλοντική','Η μετοχή συμφωνεί με το όνομα σε:|γένος, αριθμό και πτώση|μόνο πτώση|μόνο γένος','«ἀκούσας ἀπῆλθεν» σημαίνει:|αφού άκουσε, έφυγε|ενώ ακούει, φεύγει|θα ακούσει και θα φύγει','«ταῦτα λέγων ἀπῆλθεν» σημαίνει:|ενώ έλεγε αυτά, έφυγε|αφού είπε αυτά, έφυγε|θα πει αυτά και θα φύγει','Η επιθετική μετοχή λειτουργεί σαν:|επίθετο|επίρρημα|σύνδεσμος'],
+place:['Η πρόθεση ἐν συντάσσεται με:|δοτική|αιτιατική|γενική','Η πρόθεση εἰς συντάσσεται με:|αιτιατική|δοτική|γενική','Οι προθέσεις ἐκ και ἀπό συντάσσονται με:|γενική|δοτική|αιτιατική','«εἰς τὰς Ἀθήνας» απαντά στο:|προς τα πού|πού|από πού','«ἐξ Ἀθηνῶν» απαντά στο:|από πού|πού|προς τα πού','«ἐν Ἀθήναις» απαντά στο:|πού|από πού|προς τα πού','Η στιγμή (πότε) δηλώνεται με:|δοτική|γενική|κλητική','«τρεῖς ἡμέρας» σημαίνει:|τρεις μέρες (διάρκεια)|σε τρεις μέρες|πριν από τρεις μέρες','«ἡμέρας» (γενική χρόνου) σημαίνει:|μέσα στη μέρα|για όλη τη μέρα|προς τη μέρα','«τῇ δευτέρᾳ ἡμέρᾳ» απαντά στο:|πότε (στιγμή)|πόσο καιρό|από πού'],
+vow:['Η συναίρεση είναι:|η ένωση δύο φωνηέντων σε ένα μακρό ή δίφθογγο|ο χωρισμός δύο φωνηέντων|η προσθήκη ενός συμφώνου','Ποια ρήματα έχουν συναίρεση;|Τα συνηρημένα (-έω, -άω, -όω)|Τα ρήματα σε -μι|Μόνο τα ανώμαλα','Στη συναίρεση το αποτέλεσμα είναι συνήθως:|μακρό φωνήεν ή δίφθογγος|βραχύ φωνήεν|σύμφωνο','Ποιο ρήμα είναι συνηρημένο;|τιμάω|λύω|ἄγω'],
+num:['Πώς λέγεται το «ένα» στο θηλυκό;|μία|ἕν|εἷς','Πώς λέγεται το «ένα» στο ουδέτερο;|ἕν|μία|εἷς','Ο αριθμός «ἑκατόν» είναι:|100|1.000|10.000','Ο αριθμός «ὀκτώ» είναι:|8|9|6'],
+adv:['Τα επιρρήματα από επίθετα σε -ος σχηματίζονται συνήθως με κατάληξη:|-ως|-ος|-ης','Το επίρρημα του «ἀγαθός» είναι:|εὖ|ἀγαθῶς|ἀγάθως','Το επίρρημα του «ταχύς» είναι:|ταχέως|ταχῶς|ταχύως','Το «ἀληθῶς» σημαίνει:|αληθινά|γρήγορα|πολύ'],
+augm:['Η συλλαβική αύξηση μπαίνει σε ρήματα που αρχίζουν από:|σύμφωνο|φωνήεν|δίφθογγο','Η χρονική αύξηση μπαίνει σε ρήματα που αρχίζουν από:|φωνήεν|σύμφωνο|διπλό σύμφωνο','Η χρονική αύξηση μετατρέπει το α σε:|η|ε|ω','Η χρονική αύξηση μετατρέπει το ο σε:|ω|η|ου']
+};
+
+// ===== Αυτόματες ερωτήσεις από τους πίνακες κάθε μαθήματος =====
+const _sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const _same=(a,b)=>{const p=x=>x.split('/').map(s=>s.trim());return p(a).some(x=>p(b).includes(x))};
+const genQ=l=>{const out=[];(l.tb||[]).forEach(k=>{const t=P[k],nm=t.name.split(':')[0];t.rows.forEach(r=>{for(let c=1;c<t.head.length;c++){const right=(r[c]||'').trim();if(!right||right==='—')continue;
+ const col=[...new Set(t.rows.map(x=>(x[c]||'').trim()))].filter(x=>x&&x!=='—'&&!_same(x,right));
+ const oth=[...new Set(t.rows.flatMap(x=>x.slice(1).map(y=>(y||'').trim())))].filter(x=>x&&x!=='—'&&!_same(x,right)&&!col.includes(x));
+ const ds=[..._sh(col),..._sh(oth)].slice(0,3);if(ds.length<2)continue;
+ out.push(`${nm}: ${r[0]}, ${t.head[c].toLowerCase()}|${right}|${ds.join('|')}`)}})});return out};
+L.forEach(l=>{l.hq=[...l.q,...(XQ[l.id]||[])];l.gen=()=>genQ(l)});
+
+// ===== Επιπλέον περιεχόμενο (v3.4) =====
+Object.assign(V,{
+'Μουσική και θέατρο':deck(`ἡ λύρα|λύρα|λύρα
+ὁ αὐλός|αυλός, πνευστό όργανο|αυλός
+ἡ ᾠδή|τραγούδι|ωδείο
+ὁ χορός|χορός, χορωδία|χορός
+ἡ τραγῳδία|τραγωδία|τραγωδία
+ἡ κωμῳδία|κωμωδία|κωμωδία
+τὸ μέλος|μελωδία, τραγούδι|μελωδία
+ὁ ῥυθμός|ρυθμός|ρυθμός
+ἡ ἁρμονία|αρμονία|αρμονία
+ὁ ὑποκριτής|ηθοποιός|υποκριτής
+ἡ σκηνή|σκηνή, σκηνικό|σκηνή
+τὸ δρᾶμα|δράμα, θεατρικό έργο|δράμα
+ἡ ὀρχήστρα|κυκλικός χώρος του χορού|ορχήστρα`),
+'Νόμος και δικαιοσύνη':deck(`τὸ δίκαιον|το δίκαιο|δίκαιο
+ἡ δίκη|δίκη|δίκη
+ὁ δικαστής|δικαστής|δικαστής
+ὁ συνήγορος|υπερασπιστής|συνήγορος
+ὁ μάρτυς|μάρτυρας|μάρτυρας
+ἡ ψῆφος|ψήφος|ψηφοφορία
+ὁ ὅρκος|όρκος|όρκος
+ἡ ἀδικία|αδικία|αδικία
+ἡ ἐλευθερία|ελευθερία|ελευθερία
+ἡ τιμωρία|τιμωρία|τιμωρία
+ἡ ἀπόφασις|απόφαση|απόφαση
+ὁ τύραννος|τύραννος|τυραννία`),
+'Αριθμοί και σχήματα':deck(`τὸ μέτρον|μέτρο|μέτρο
+τὸ στάδιον|στάδιο, μονάδα μήκους|στάδιο
+τὸ ἥμισυ|το μισό|ημι-
+διπλοῦς|διπλός|διπλός
+ὁ κύκλος|κύκλος|κύκλος
+ἡ γραμμή|γραμμή|γραμμή
+τὸ σημεῖον|σημείο, σημάδι|σημείο
+τὸ τρίγωνον|τρίγωνο|τρίγωνο
+ἡ σφαῖρα|σφαίρα|σφαίρα
+τὸ ἄθροισμα|άθροισμα|άθροισμα
+ὁ ἄξων|άξονας|άξονας
+ἡ γεωμετρία|γεωμετρία|γεωμετρία
+ἡ ἀριθμητική|αριθμητική|αριθμητική`),
+'Ρήματα IV':deck(`τίκτω|γεννώ|τόκος
+αἱρέω|παίρνω, αιχμαλωτίζω|αίρεση
+ἁρπάζω|αρπάζω|αρπαγή
+ἐρωτάω|ρωτώ|ερώτηση
+φοβέομαι|φοβάμαι|φόβος
+κλέπτω|κλέβω|κλέφτης
+ἀδικέω|αδικώ|αδικία
+διώκω|καταδιώκω|διωγμός
+ἀθροίζω|συγκεντρώνω|άθροισμα
+ἐπαινέω|επαινώ|έπαινος
+πείθομαι|υπακούω|πειθαρχία
+μιμέομαι|μιμούμαι|μίμηση
+ὀρχέομαι|χορεύω|ορχήστρα`),
+'Χρώματα και υλικά':deck(`ἐρυθρός|κόκκινος|ερυθρός
+ξανθός|ξανθός, κιτρινωπός|ξανθός
+χλωρός|πρασινωπός, χλωμός|χλωρίδα
+πορφυροῦς|πορφυρός|πορφύρα
+τὸ χρῶμα|χρώμα|χρώμα
+ὁ χρυσός|χρυσός|χρυσός
+ὁ ἄργυρος|ασήμι|αργυρός
+ὁ σίδηρος|σίδηρος|σίδηρος
+ὁ χαλκός|χαλκός|χαλκός
+τὸ ξύλον|ξύλο|ξύλο
+ἡ ἶρις|ίριδα, ουράνιο τόξο|ίριδα`)
+});
+R.push(
+['Ησίοδος, Έργα και Ημέραι 311','Η δουλειά δεν είναι ντροπή· η αργία είναι ντροπή.',gl('Ἔργον=δουλειά|δ’=δε|οὐδὲν=κανένα|ὄνειδος,=ντροπή|ἀεργίη=αργία (ιωνική μορφή)|δέ=δε|τ’=μόριο|ὄνειδος=ντροπή')],
+['Αριστοτέλης, Μετά τα Φυσικά','Όλοι οι άνθρωποι από τη φύση τους επιθυμούν να γνωρίζουν.',gl('Πάντες=όλοι|ἄνθρωποι=άνθρωποι|τοῦ=άρθρο|εἰδέναι=να γνωρίζουν (απαρέμφατο του οἶδα)|ὀρέγονται=επιθυμούν|φύσει=από τη φύση τους')],
+['Αριστοτέλης, Ηθικά Νικομάχεια (απόδοση)','Ο φίλος είναι άλλος εαυτός.',gl('Ὁ=άρθρο|φίλος=ο φίλος|ἄλλος=άλλος|αὐτός=ο ίδιος, ο εαυτός')],
+['Θουκυδίδης, Β΄ 43','Για τους επιφανείς άνδρες ολόκληρη η γη είναι τάφος.',gl('Ἀνδρῶν=ανδρών (γενική)|γὰρ=γιατί|ἐπιφανῶν=επιφανών|πᾶσα=ολόκληρη|γῆ=η γη|τάφος=τάφος')],
+['Σωκράτης (κατά την παράδοση, παραφράση)','Ένα ξέρω: ότι δεν ξέρω τίποτα.',gl('Ἓν=ένα|οἶδα,=ξέρω|ὅτι=ότι|οὐδὲν=τίποτα|οἶδα=ξέρω')],
+['Μένανδρος','Όποιον αγαπούν οι θεοί, πεθαίνει νέος.',gl('Ὃν=όποιον|οἱ=άρθρο|θεοὶ=θεοί|φιλοῦσιν=αγαπούν|ἀποθνῄσκει=πεθαίνει|νέος=νέος')],
+['Αισχύλος, Αγαμέμνων 177','Μάθηση μέσα από τον πόνο.',gl('Πάθει=με το πάθημα (δοτική)|μάθος=μάθηση')],
+['Δημοσθένης, Ὀλυνθιακὸς Γ΄','Ό,τι θέλει κανείς, αυτό και πιστεύει.',gl('Ὃ=ό,τι|βούλεται=θέλει|τοῦτο=αυτό|καὶ=και|οἴεται=πιστεύει')]
+);
+T.push(
+{t:'Ὁ Ὀρφεύς',lv:'Εύκολο',src:'Κείμενο εξάσκησης, γραμμένο για την εφαρμογή',tr:'Ο Ορφέας έχει λύρα και τραγουδά. Τα θηρία ακούν και ησυχάζουν. Η μουσική τέρπει όλους.',w:gl('Ὁ=άρθρο|Ὀρφεὺς=ο Ορφέας|λύραν=λύρα (αιτιατική)|ἔχει=έχει|καὶ=και|ᾄδει.=τραγουδά|Τὰ=άρθρο|θηρία=τα θηρία|ἀκούει=ακούει (ουδέτερο πληθυντικού με ρήμα ενικού)|καὶ=και|ἡσυχάζει.=ησυχάζει|Ἡ=άρθρο|μουσικὴ=η μουσική|πάντας=όλους|τέρπει.=τέρπει, ευχαριστεί')},
+{t:'Ὁ δικαστής',lv:'Μέτριο',src:'Κείμενο εξάσκησης, γραμμένο για την εφαρμογή',tr:'Ο δικαστής ακούει τους μάρτυρες. Οι μάρτυρες λένε την αλήθεια· ο όρκος είναι ισχυρός. Ο δικαστής κρίνει δίκαια.',w:gl('Ὁ=άρθρο|δικαστὴς=δικαστής|τοὺς=άρθρο|μάρτυρας=μάρτυρες (αιτιατική πληθυντικού)|ἀκούει.=ακούει|Οἱ=άρθρο|μάρτυρες=μάρτυρες|τὴν=άρθρο|ἀλήθειαν=αλήθεια|λέγουσιν·=λένε|ὁ=άρθρο|ὅρκος=όρκος|ἰσχυρός=ισχυρός|ἐστιν.=είναι|Ὁ=άρθρο|δικαστὴς=δικαστής|δίκαια=δίκαια (επίρρημα)|κρίνει.=κρίνει')},
+{t:'Τὸ θέατρον',lv:'Μέτριο',src:'Κείμενο εξάσκησης, γραμμένο για την εφαρμογή',tr:'Στο θέατρο οι άνθρωποι παρακολουθούν την τραγωδία. Ο χορός τραγουδά και χορεύει. Οι ηθοποιοί μιλούν.',w:gl('Ἐν=σε|τῷ=άρθρο|θεάτρῳ=θέατρο (δοτική)|οἱ=άρθρο|ἄνθρωποι=άνθρωποι|τὴν=άρθρο|τραγῳδίαν=τραγωδία|θεῶνται.=παρακολουθούν|Ὁ=άρθρο|χορὸς=ο χορός|ᾄδει=τραγουδά|καὶ=και|ὀρχεῖται.=χορεύει|Οἱ=άρθρο|ὑποκριταὶ=ηθοποιοί|λέγουσιν.=μιλούν')}
+);
+FACTS.push(
+'Η λέξη «θέατρο» προέρχεται από το <g>θεάομαι</g>, «κοιτάζω»: το θέατρο είναι ο τόπος όπου κοιτάζεις.',
+'Η λέξη «ορχήστρα» (<g>ὀρχήστρα</g>) ήταν ο κυκλικός χώρος όπου χόρευε ο χορός, από το <g>ὀρχέομαι</g>, «χορεύω».',
+'Το <g>στάδιον</g> ήταν μονάδα μήκους, περίπου 180–190 μέτρα· από αυτήν πήρε το όνομά του ο αγωνιστικός χώρος.',
+'Ο «τόκος» (<g>τόκος</g>) σημαίνει κατά λέξη «γέννημα», από το <g>τίκτω</g>: ο τόκος είναι το «παιδί» του χρήματος.',
+'Η λέξη «ψήφος» (<g>ψῆφος</g>) σήμαινε αρχικά βοτσαλάκι: με βοτσαλάκια ψήφιζαν και μετρούσαν.'
+);
+
+// ===== Επέκταση 7: ακόμη 7 μαθήματα (εἶμι, προστακτική, υποθέσεις, θέση επιθέτου, πλάγιος λόγος, σύνθετα, δυϊκός) =====
+Object.assign(P,{
+ei:verb('εἶμι (θα πάω)',['Ενεστώτας'],['εἶμι εἶ εἶσι(ν) ἴμεν ἴτε ἴασι(ν)']),
+imper:verb('λύω: προστακτική',['Ενεστώτας','Αόριστος'],['— λῦε λυέτω — λύετε λυέτωσαν','— λῦσον λυσάτω — λύσατε λυσάτωσαν']),
+cond:grid('Υποθετικοί λόγοι',['Είδος','Υπόθεση','Απόδοση'],['Πραγματική|εἰ + οριστική|οριστική','Προσδοκώμενη|ἐάν + υποτακτική|μέλλοντας ή ενεστώτας','Δυνητική|εἰ + ευκτική|ευκτική + ἄν','Ανύπαρκτη|εἰ + ιστορικός χρόνος|ιστορικός χρόνος + ἄν']),
+attr:grid('Θέση του επιθέτου',['Θέση','Παράδειγμα','Σημασία'],['Επιθετική (1)|ὁ ἀγαθὸς ἄνθρωπος|ο καλός άνθρωπος','Επιθετική (2)|ὁ ἄνθρωπος ὁ ἀγαθός|ο καλός άνθρωπος','Κατηγορηματική (1)|ὁ ἄνθρωπος ἀγαθός|ο άνθρωπος είναι καλός','Κατηγορηματική (2)|ἀγαθὸς ὁ ἄνθρωπος|ο άνθρωπος είναι καλός']),
+ind:grid('Πλάγια δήλωση',['Παράδειγμα','Σύνταξη','Σημασία'],['λέγει ὅτι σοφός ἐστιν|ὅτι + οριστική|λέει ότι είναι σοφός','φησὶ τὸν ἄνδρα σοφὸν εἶναι|αιτιατική + απαρέμφατο|λέει ότι ο άντρας είναι σοφός','οἶδά σε σοφὸν ὄντα|αιτιατική + μετοχή|ξέρω ότι είσαι σοφός','ἀκούω ὅτι ἦλθεν|ὅτι + οριστική|ακούω ότι ήρθε']),
+comp:grid('Σύνθετες λέξεις',['Λέξη','Μέρη','Σημασία'],['φιλόσοφος|φιλο- + σοφία|αυτός που αγαπά τη σοφία','δημοκρατία|δῆμος + κράτος|εξουσία του λαού','ἀριστοκρατία|ἄριστος + κράτος|εξουσία των αρίστων','ὀλιγαρχία|ὀλίγος + ἀρχή|εξουσία των λίγων','μονάρχης|μόνος + ἄρχω|αυτός που άρχει μόνος','ἱππόδρομος|ἵππος + δρόμος|τόπος αγώνων με άλογα','θεολόγος|θεός + λόγος|αυτός που μιλά για τους θεούς','γεωγραφία|γῆ + γράφω|περιγραφή της γης','ἀστρονόμος|ἄστρον + νόμος|αυτός που μελετά τους νόμους των άστρων','φιλάνθρωπος|φιλο- + ἄνθρωπος|αυτός που αγαπά τους ανθρώπους']),
+dual:grid('Δυϊκός αριθμός',['Λέξη','Ον./Αιτ./Κλ.','Γεν./Δοτ.'],['ὁ, ἡ, τό (άρθρο)|τώ|τοῖν','λόγος|λόγω|λόγοιν','χώρα|χώρᾱ|χώραιν','χεὶρ (χέρι)|χεῖρε|χειροῖν','ὀφθαλμός (μάτι)|ὀφθαλμώ|ὀφθαλμοῖν','πούς (πόδι)|πόδε|ποδοῖν'])
+});
+Object.assign(LBL,{ei:'εἶμι',imper:'προστακτική',cond:'υποθέσεις',attr:'θέση επιθέτου',ind:'πλάγια δήλωση',comp:'σύνθετα',dual:'δυϊκός'});
+DRILL['Ρήματα'].push('ei');
+TG['Άλλοι πίνακες'].push('imper','cond','attr','ind','comp','dual');
+Object.assign(XQ,{
+ei:['Ποια δύο ρήματα έχουν τον ίδιο τύπο «εἶ» (β΄ ενικό);|εἰμί και εἶμι|εἰμί και οἶδα|εἶμι και φημί','Το «ἰέναι» είναι απαρέμφατο του:|εἶμι|εἰμί|οἶδα','Το «εἶσι(ν)» είναι:|γ΄ ενικό του εἶμι|β΄ ενικό του εἰμί|γ΄ πληθυντικό του οἶδα','Το «ἴμεν» σημαίνει:|θα πάμε|είμαστε|ξέρουμε','Το «ἰών» σημαίνει:|πηγαίνοντας|όντας|ξέροντας','Το «ἴασι(ν)» σημαίνει:|θα πάνε|είναι|ξέρουν','Ο ενεστώτας του εἶμι δηλώνει συνήθως:|μέλλον (θα πάω)|παρελθόν|διάρκεια','Το «εἶμι» (θα πάω) διαφέρει από το «εἰμί» (είμαι) στον:|τόνο και στην ορθογραφία|μόνο στο νόημα της πρότασης|αριθμό','Το «εἶ» σημαίνει, ανάλογα με το ρήμα:|είσαι ή θα πας|μόνο είσαι|μόνο ξέρεις','Το «ἰέναι» σημαίνει:|να πάει|να είναι|να ξέρει']
+,imper:['Το «λῦσον» είναι προστακτική:|αορίστου|ενεστώτα|μέλλοντα','Το «λύετε» μπορεί να είναι:|οριστική ή προστακτική|μόνο οριστική|μόνο προστακτική','Προστακτική αορίστου του λύω, β΄ πληθυντικό:|λύσατε|λῦσον|λυέτωσαν','Προστακτική αορίστου του λύω, γ΄ ενικό:|λυσάτω|λυέτω|λῦσον','Η προστακτική έχει πρόσωπα:|β΄ και γ΄|μόνο α΄|α΄ και β΄','Η προστακτική δηλώνει:|εντολή ή παρότρυνση|μόνο ευχή|ερώτηση','«μὴ λῦε» σημαίνει:|μην λύνεις|να λύσεις|έλυσα','Η απαγόρευση στον αόριστο γίνεται με μή + :|υποτακτική|προστακτική αορίστου|οριστική']
+,cond:['«ἐὰν λέγῃς» σημαίνει:|αν λες (ή πεις)|αν έλεγες|αν είχες πει','Η ανύπαρκτη υπόθεση αναφέρεται σε κάτι:|που δεν έγινε|που θα γίνει|που γίνεται πάντα','Η απόδοση της δυνητικής υπόθεσης έχει:|ευκτική + ἄν|μέλλοντα|προστακτική','Η πρώτη πρόταση μιας υπόθεσης («εἰ…») λέγεται:|υπόθεση|απόδοση|σύνδεσμος','Η δεύτερη πρόταση (το αποτέλεσμα) λέγεται:|απόδοση|υπόθεση|αιτία','Η πραγματική υπόθεση δηλώνει κάτι που:|θεωρείται αληθινό|είναι αδύνατο|μπορεί να γίνει','Η άρνηση στην υπόθεση είναι συνήθως:|μή|οὐ|οὐδέ','Στην πραγματική υπόθεση η απόδοση έχει συνήθως:|οριστική|ευκτική με ἄν|υποτακτική','Το «ἄν» στη δυνητική απόδοση δηλώνει:|δυνατότητα|ευχή|απαγόρευση']
+,attr:['«ἡ καλὴ γυνή» σημαίνει:|η όμορφη γυναίκα|η γυναίκα είναι όμορφη|οι όμορφες γυναίκες','«καλὴ ἡ γυνή» σημαίνει:|η γυναίκα είναι όμορφη|η όμορφη γυναίκα|η γυναίκα του καλού','«τὸ δῶρον καλόν» σημαίνει:|το δώρο είναι καλό|το καλό δώρο|τα καλά δώρα','«τὸ καλὸν δῶρον» σημαίνει:|το καλό δώρο|το δώρο είναι καλό|τα δώρα είναι καλά','Το «ὁ σοφὸς ἀνήρ» είναι σε θέση:|επιθετική|κατηγορηματική|καμία','Το «σοφὸς ὁ ἀνήρ» είναι σε θέση:|κατηγορηματική|επιθετική|καμία','Το «ὁ ἀνὴρ σοφός» είναι σε θέση:|κατηγορηματική|επιθετική|καμία','Στην κατηγορηματική θέση το «εἰμί» συχνά:|παραλείπεται|είναι υποχρεωτικό πριν το επίθετο|γίνεται αρνητικό']
+,ind:['Μετά από το φημί συνήθως έχουμε:|απαρέμφατο|ὅτι + υποτακτική|προστακτική','«νομίζω τὸν φίλον ἥκειν» σημαίνει:|νομίζω ότι ο φίλος έχει έρθει|ο φίλος νομίζει ότι ήρθα|θέλω να έρθει ο φίλος','Το «ὡς» μπορεί να λειτουργεί σαν:|ὅτι (ότι)|οὐ|ἄν','Το «ὅτι» με ρήμα λόγου ή γνώμης εισάγει:|πλάγια δήλωση|απαγόρευση|ευχή','Με το οἶδα η πλάγια δήλωση γίνεται συχνά με:|μετοχή|προστακτική|ευκτική ευχής','«λέγω ὅτι οὐ φοβοῦμαι» σημαίνει:|λέω ότι δεν φοβάμαι|λέω να μη φοβάσαι|ρωτώ αν φοβάμαι','Στο «νομίζω τὸν φίλον ἥκειν» το απαρέμφατο είναι:|ἥκειν|νομίζω|φίλον','Στο «οἶδά σε σοφὸν ὄντα» η μετοχή είναι:|ὄντα|σοφὸν|οἶδά']
+,dual:['Ο δυϊκός χρησιμοποιείται κυρίως για:|ζευγάρια, π.χ. μάτια, χέρια|πολλά πράγματα|άγνωστες ποσότητες','Δυϊκός ον. του χεὶρ:|χεῖρε|χεῖρες|χειροῖν','Δυϊκός γεν. του πούς:|ποδοῖν|ποδῶν|πόδε','Δυϊκός ον. του πούς:|πόδε|πόδες|ποδοῖν','Ο δυϊκός έχει:|δύο τύπους πτώσεων|πέντε τύπους πτώσεων|έναν τύπο','Ο δυϊκός στη νέα ελληνική:|δεν υπάρχει|είναι υποχρεωτικός|υπάρχει μόνο στα ρήματα']
+});
+const L3=[
+{id:'ei',u:2,s:'εἶμι',t:'Το ρήμα εἶμι',d:'εἶμι, ἴμεν, ἰέναι: θα πάω',h:`<p>Το <g>εἶμι</g> (με περισπωμένη) δεν είναι το <g>εἰμί</g> (είμαι). Στην αττική σημαίνει <b>θα πάω</b>: έχει τύπους ενεστώτα, αλλά δηλώνει συνήθως <b>μέλλον</b>. Το απαρέμφατο είναι <g>ἰέναι</g> και η μετοχή <g>ἰών</g>. Προσοχή: το β΄ ενικό <g>εἶ</g> το έχουν και τα δύο ρήματα.</p>`,tb:['ei'],
+q:['Το «εἶμι» σημαίνει:|θα πάω|είμαι|ήμουν','Το «εἰμί» (με ι στην αρχή) σημαίνει:|είμαι|θα πάω|ξέρω','Απαρέμφατο του εἶμι:|ἰέναι|εἶναι|ἴμεν','Μετοχή του εἶμι (αρσενικό):|ἰών|ὤν|εἰς','γ΄ ενικό του εἶμι:|εἶσι(ν)|ἐστί(ν)|ἴασι(ν)']},
+{id:'imper',u:2,s:'λῦε',t:'Η προστακτική',d:'λῦε, λῦσον, λυέτω',h:`<p>Η <b>προστακτική</b> δίνει εντολή και έχει β΄ και γ΄ πρόσωπο. Στο <g>λύω</g>: ενεστώτας <g>λῦε</g>, <g>λυέτω</g>, <g>λύετε</g>, <g>λυέτωσαν</g>· αόριστος <g>λῦσον</g>, <g>λυσάτω</g>, <g>λύσατε</g>, <g>λυσάτωσαν</g>. Η <b>απαγόρευση</b> γίνεται με <g>μή</g>: με προστακτική ενεστώτα (<g>μὴ λῦε</g>) ή με υποτακτική αορίστου (<g>μὴ λύσῃς</g>).</p>`,tb:['imper'],
+q:['Προστακτική ενεστώτα του λύω, β΄ ενικό:|λῦε|λῦσον|λύεις','Προστακτική αορίστου του λύω, β΄ ενικό:|λῦσον|λῦε|ἔλυσον','Για απαγόρευση χρησιμοποιούμε:|μή|οὐ|οὐδέ','Προστακτική ενεστώτα του λύω, β΄ πληθυντικό:|λύετε|λύσετε|λύουσι','«λυέτω» σημαίνει:|ας λύνει|έλυσε|θα λύσει']},
+{id:'cond',u:3,s:'εἰ',t:'Υποθετικοί λόγοι',d:'εἰ, ἐάν και ἄν',h:`<p>Στον υποθετικό λόγο η πρώτη πρόταση είναι η <b>υπόθεση</b> και η δεύτερη η <b>απόδοση</b>. Τέσσερα βασικά είδη: <b>πραγματική</b> (<g>εἰ</g> + οριστική), <b>προσδοκώμενη</b> (<g>ἐάν</g> + υποτακτική), <b>δυνητική</b> (<g>εἰ</g> + ευκτική, με <g>ἄν</g> στην απόδοση) και <b>ανύπαρκτη</b> (<g>εἰ</g> + ιστορικός χρόνος, με <g>ἄν</g> στην απόδοση). Το <g>ἐάν</g> είναι <g>εἰ</g> + <g>ἄν</g>. Η άρνηση της υπόθεσης είναι <g>μή</g>.</p>`,tb:['cond'],
+q:['«εἰ τοῦτο λέγεις, ἁμαρτάνεις» είναι υπόθεση:|πραγματική|ανύπαρκτη|δυνητική','Η προσδοκώμενη υπόθεση ξεκινά με:|ἐάν + υποτακτική|εἰ + ευκτική|εἰ + ιστορικό χρόνο','Η δυνητική υπόθεση έχει:|εἰ + ευκτική|ἐάν + υποτακτική|εἰ + οριστική ενεστώτα','Το «ἐάν» είναι σύνθεση των:|εἰ και ἄν|ἐν και ἄν|ἐκ και ἄν','Το «εἰ» σημαίνει:|αν|ότι|ούτε']},
+{id:'attr',u:3,s:'ὁ',t:'Θέση του επιθέτου',d:'ὁ ἀγαθὸς ἄνθρωπος ή ὁ ἄνθρωπος ἀγαθός;',h:`<p>Η θέση του επιθέτου αλλάζει το νόημα. Στην <b>επιθετική θέση</b> το επίθετο είναι ανάμεσα στο άρθρο και στο ουσιαστικό (<g>ὁ ἀγαθὸς ἄνθρωπος</g>) ή έπεται με επανάληψη του άρθρου (<g>ὁ ἄνθρωπος ὁ ἀγαθός</g>): «ο καλός άνθρωπος». Στην <b>κατηγορηματική θέση</b> το επίθετο μένει έξω από την ομάδα άρθρο + ουσιαστικό (<g>ὁ ἄνθρωπος ἀγαθός</g>, <g>ἀγαθὸς ὁ ἄνθρωπος</g>): «ο άνθρωπος είναι καλός». Το <g>εἰμί</g> συχνά παραλείπεται.</p>`,tb:['attr'],
+q:['«ὁ ἀγαθὸς ἄνθρωπος» σημαίνει:|ο καλός άνθρωπος|ο άνθρωπος είναι καλός|ο καλός είναι άνθρωπος','«ὁ ἄνθρωπος ἀγαθός» σημαίνει:|ο άνθρωπος είναι καλός|ο καλός άνθρωπος|καλοί άνθρωποι','«ἀγαθὸς ὁ ἄνθρωπος» σημαίνει:|ο άνθρωπος είναι καλός|ο καλός άνθρωπος|ο άνθρωπος του καλού','Στην επιθετική θέση το επίθετο βρίσκεται:|ανάμεσα στο άρθρο και το ουσιαστικό ή μετά από επανάληψη του άρθρου|πριν από το άρθρο|πάντα στο τέλος της πρότασης','Στην κατηγορηματική θέση το επίθετο βρίσκεται:|έξω από την ομάδα άρθρο + ουσιαστικό|ανάμεσα σε άρθρο και ουσιαστικό|μόνο μετά από τελεία']},
+{id:'ind',u:3,s:'ὅτι',t:'Πλάγια δήλωση',d:'ὅτι, απαρέμφατο ή μετοχή',h:`<p>Όταν μεταφέρουμε τα λόγια ή τη γνώμη κάποιου, έχουμε <b>πλάγια δήλωση</b>. Τρεις τρόποι: με <g>ὅτι</g> (ή <g>ὡς</g>) + οριστική: <g>λέγει ὅτι σοφός ἐστιν</g>· με αιτιατική και <b>απαρέμφατο</b>, ειδικά μετά από <g>φημί</g> και <g>νομίζω</g>: <g>φησὶ τὸν ἄνδρα σοφὸν εἶναι</g>· και με αιτιατική και <b>μετοχή</b>, ειδικά μετά από <g>οἶδα</g>: <g>οἶδά σε σοφὸν ὄντα</g>.</p>`,tb:['ind'],
+q:['«λέγει ὅτι σοφός ἐστιν» σημαίνει:|λέει ότι είναι σοφός|λέει σοφός|ρωτά αν είναι σοφός','Το «ὅτι» στην πλάγια δήλωση σημαίνει:|ότι|ούτε|πότε','Το «φησὶ τὸν ἄνδρα σοφὸν εἶναι» έχει:|αιτιατική με απαρέμφατο|ὅτι + οριστική|γενική απόλυτη','Το «οἶδά σε σοφὸν ὄντα» έχει:|αιτιατική με μετοχή|ὅτι + οριστική|απαρέμφατο με γενική','«ἀκούω ὅτι ἦλθεν» σημαίνει:|ακούω ότι ήρθε|ακούω να έρχεται|ήρθα και άκουσα']},
+{id:'comp',u:4,s:'φιλο-',t:'Σύνθετες λέξεις',d:'φιλόσοφος, δημοκρατία, γεωγραφία',h:`<p>Πολλές ελληνικές λέξεις είναι <b>σύνθετες</b>: ενώνουν δύο θέματα, συχνά με το συνδετικό φωνήεν <g>ο</g>. Έτσι <g>δῆμος</g> + <g>κράτος</g> δίνει <g>δημοκρατία</g> («εξουσία του λαού») και <g>φιλο-</g> + <g>σοφία</g> δίνει <g>φιλόσοφος</g>. Αν ξέρεις τα μέρη, μπορείς να μαντέψεις τη σημασία και πολλές νέες ελληνικές λέξεις.</p>`,tb:['comp'],
+q:['«δημοκρατία» σημαίνει:|εξουσία του λαού|εξουσία των λίγων|εξουσία ενός','«ὀλιγαρχία» σημαίνει:|εξουσία των λίγων|εξουσία του λαού|εξουσία των αρίστων','Το «φιλόσοφος» αποτελείται από:|φιλο- + σοφία|φοβο- + σοφία|φυσι- + σοφία','Στο «γεωγραφία» το «γῆ» συνδυάζεται με το ρήμα:|γράφω|γαμῶ|γιγνώσκω','Το συνδετικό φωνήεν των σύνθετων είναι συχνά το:|ο|ε|η']},
+{id:'dual',u:5,s:'τώ',t:'Ο δυϊκός αριθμός',d:'τὼ ὀφθαλμώ: τα δύο μάτια',h:`<p>Εκτός από τον ενικό και τον πληθυντικό, η αρχαία είχε και <b>δυϊκό</b> αριθμό για <b>δύο</b> πρόσωπα ή πράγματα, κυρίως ζευγάρια (μάτια, χέρια, πόδια). Στην αττική έχει μόνο <b>δύο τύπους</b> πτώσεων: ονομαστική-αιτιατική-κλητική και γενική-δοτική. Δεν ήταν υποχρεωτικός και εξαφανίστηκε στην Κοινή.</p>`,tb:['dual'],
+q:['Ο δυϊκός δηλώνει:|δύο|τρία|πολλά','Δυϊκός ονομαστικής του λόγος:|λόγω|λόγοι|λόγους','Δυϊκός γενικής ή δοτικής του λόγος:|λόγοιν|λόγων|λόγῳ','Το άρθρο στον δυϊκό (ον./αιτ.) είναι:|τώ|τοί|τῷ','«τὼ ὀφθαλμώ» σημαίνει:|τα δύο μάτια|του ματιού|τα μάτια πολλών']}
+];
+L.push(...L3);
+L.sort((a,b)=>a.u-b.u);
+L.forEach(l=>{if(['ei','imper','cond','attr','ind','comp','dual'].includes(l.id)){l.hq=[...l.q,...(XQ[l.id]||[])];l.gen=()=>genQ(l)}});
+
+// ===== Επέκταση 8: ακόμη 6 μαθήματα (υγρόληκτα, β΄ αόριστος, τελικές, χρονικές, φιλοσοφικοί όροι, μέτρα) =====
+Object.assign(P,{
+liq:grid('Μέλλοντας υγρόληκτων',['Ρήμα','Μέλλοντας (α΄ ενικό)','Σημασία'],['μένω|μενῶ|θα μείνω','ἀγγέλλω|ἀγγελῶ|θα αναγγείλω','κρίνω|κρινῶ|θα κρίνω','φαίνω|φανῶ|θα δείξω','βάλλω|βαλῶ|θα ρίξω','νέμω|νεμῶ|θα μοιράσω','ἐγείρω|ἐγερῶ|θα ξυπνήσω','ἀποθνῄσκω|ἀποθανοῦμαι|θα πεθάνω']),
+aor2:grid('Β΄ αόριστος',['Ρήμα','Β΄ αόριστος','Σημασία'],['λείπω|ἔλιπον|άφησα','λαμβάνω|ἔλαβον|πήρα','ὁράω|εἶδον|είδα','λέγω|εἶπον|είπα','ἔρχομαι|ἦλθον|ήρθα','φέρω|ἤνεγκον|έφερα','ἔχω|ἔσχον|απέκτησα, έσχα','πίπτω|ἔπεσον|έπεσα','εὑρίσκω|εὗρον|βρήκα','τρέχω|ἔδραμον|έτρεξα','φεύγω|ἔφυγον|έφυγα','μανθάνω|ἔμαθον|έμαθα']),
+purp:grid('Τελικές προτάσεις',['Τρόπος','Παράδειγμα','Σημασία'],['ἵνα + υποτακτική|ἔρχεται ἵνα μάθῃ|έρχεται για να μάθει','ὅπως + υποτακτική|ἔρχεται ὅπως μάθῃ|έρχεται για να μάθει','μετοχή μέλλοντα|ἔρχεται μαθησόμενος|έρχεται για να μάθει','ἵνα μή + υποτακτική|φεύγει ἵνα μὴ ἀκούσῃ|φεύγει για να μην ακούσει']),
+time:grid('Χρονικοί σύνδεσμοι',['Σύνδεσμος','Σημασία','Συνήθης έγκλιση'],['ὅτε|όταν|οριστική','ἐπεί|αφού|οριστική','ὅταν|όταν (μελλοντικό ή επαναλαμβανόμενο)|υποτακτική','ἐπειδάν|αφού (μελλοντικό)|υποτακτική','ἕως|μέχρι να|οριστική ή υποτακτική','πρίν|πριν|απαρέμφατο','ὁπότε|όποτε|οριστική']),
+phil:grid('Φιλοσοφικοί όροι',['Όρος','Σημασία','Νεοελληνική λέξη'],['λόγος|λόγος, λογική|λογική','ἀρετή|αρετή, αριστεία|αρετή','φύσις|φύση|φυσική','ψυχή|πνοή, ψυχή|ψυχολογία','ἀλήθεια|ό,τι δεν κρύβεται|αλήθεια','εὐδαιμονία|ευτυχία, ευημερία|ευδαιμονία','σοφία|σοφία|φιλοσοφία','ἦθος|χαρακτήρας|ηθική','πόλις|πόλη-κράτος|πολιτική']),
+poet:grid('Μέτρα της ποίησης',['Μέτρο','Σχήμα','Παράδειγμα'],['δακτυλικό εξάμετρο|έξι πόδες, δάκτυλοι ή σπονδείοι|Ιλιάδα, Οδύσσεια','ἰαμβικό τρίμετρο|τρία μέτρα με ἴαμβους|διάλογοι της τραγωδίας','ἐλεγειακό δίστιχο|εξάμετρο + πεντάμετρο|ελεγείες','σαπφική στροφή|τέσσερις στίχοι|ποιήματα της Σαπφώς'])
+});
+Object.assign(LBL,{liq:'υγρόληκτα',aor2:'β΄ αόριστος',purp:'τελικές',time:'χρονικοί σύνδεσμοι',phil:'φιλοσοφικοί όροι',poet:'μέτρα'});
+TG['Άλλοι πίνακες'].push('liq','aor2','purp','time','phil','poet');
+Object.assign(XQ,{
+liq:['β΄ ενικό του μενῶ:|μενεῖς|μενῇς|μένεις','γ΄ ενικό του μενῶ:|μενεῖ|μενῇ|μένει','α΄ πληθυντικό του μενῶ:|μενοῦμεν|μένομεν|μενῶμεν','Το «ἀποθνῄσκω» έχει μέλλοντα:|ἀποθανοῦμαι|ἀποθνήσω|ἀποθνῄξω'],
+aor2:[],
+purp:['Η τελική πρόταση απαντά στο ερώτημα:|για ποιον σκοπό;|πότε;|πού;','Το «ὅπως» στις τελικές σημαίνει:|για να|αφού|ούτε','«φεύγει ἵνα μὴ ἀκούσῃ» σημαίνει:|φεύγει για να μην ακούσει|φεύγει επειδή δεν άκουσε|φεύγει αφού άκουσε','Ο αόριστος «μάθῃ» στο «ἵνα μάθῃ» είναι:|υποτακτική|οριστική|προστακτική','«ἦλθε μαθησόμενος» σημαίνει:|ήρθε για να μάθει|ήρθε αφού έμαθε|θα έρθει να μάθει','Η μετοχή μέλλοντα μπορεί να δηλώνει:|σκοπό|τόπο|ευχή','Το «ἵνα» με υποτακτική δηλώνει:|σκοπό|αιτία|υπόθεση','Η ευκτική στην τελική πρόταση εμφανίζεται μετά από:|ιστορικό χρόνο|μόνο αρχικό χρόνο|προστακτική'],
+time:['Το «ὁπότε» σημαίνει:|όποτε|πριν|ούτε','Το «ἐπειδάν» δηλώνει:|μελλοντικό χρόνο, «αφού»|πάντα παρελθόν|πάντα ευχή','Η χρονική πρόταση απαντά στο ερώτημα:|πότε;|πού;|γιατί;','Το «ἐπειδή» μπορεί να σημαίνει:|αφού ή επειδή|μόνο «πού»|μόνο «ούτε»'],
+phil:[],
+poet:['Η Ιλιάδα είναι γραμμένη σε:|δακτυλικό εξάμετρο|ἰαμβικό τρίμετρο|ελεγειακό δίστιχο','Ο σπονδείος έχει:|δύο μακρές|μία μακρά και μία βραχεία|τρεις βραχείες','Ο ἴαμβος είναι:|βραχεία + μακρά|μακρά + βραχεία|δύο βραχείες','Τα δράματα (διάλογοι) είναι κυρίως σε:|ἰαμβικό τρίμετρο|δακτυλικό εξάμετρο|σαπφική στροφή','Ο στίχος εξάμετρο έχει:|έξι πόδες|τρεις πόδες|πέντε πόδες','Η σαπφική στροφή έχει:|τέσσερις στίχους|δύο στίχους|έξι στίχους','Το ελεγειακό δίστιχο αποτελείται από:|εξάμετρο και πεντάμετρο|δύο εξάμετρα|δύο τρίμετρα','Η Ιλιάδα και η Οδύσσεια έχουν μέτρο:|δακτυλικό εξάμετρο|ἰαμβικό τρίμετρο|σαπφική στροφή']
+});
+const L4=[
+{id:'liq',u:2,s:'μενῶ',t:'Μέλλοντας υγρόληκτων',d:'μένω → μενῶ, ἀγγέλλω → ἀγγελῶ',h:`<p>Τα ρήματα με θέμα σε <b>λ, μ, ν, ρ</b> (υγρόληκτα) σχηματίζουν τον μέλλοντα <b>χωρίς σ</b> και παίρνουν συναιρεμένες καταλήξεις, όπως ένα συνηρημένο: <g>μένω</g> → <g>μενῶ</g>, <g>μενεῖς</g>, <g>μενεῖ</g>, <g>μενοῦμεν</g>, <g>μενεῖτε</g>, <g>μενοῦσι(ν)</g>.</p>`,tb:['liq'],
+q:['Μέλλοντας του μένω:|μενῶ|μένσω|μενήσω','Μέλλοντας του ἀγγέλλω:|ἀγγελῶ|ἀγγέλσω|ἀγγελήσω','Τα υγρόληκτα σχηματίζουν μέλλοντα:|χωρίς σ, με συναιρεμένες καταλήξεις|με σ και αύξηση|με κ','Μέλλοντας του κρίνω:|κρινῶ|κρίσω|κρινήσω','Μέλλοντας του βάλλω:|βαλῶ|βάλσω|βαλήσω']},
+{id:'aor2',u:2,s:'ἔλιπον',t:'Β΄ αόριστος',d:'ἔλαβον, εἶδον, εἶπον, ἦλθον',h:`<p>Πολλά συχνά ρήματα έχουν <b>β΄ αόριστο</b>: το θέμα αλλάζει και δεν υπάρχει <g>σ</g> ή <g>κ</g>. Οι καταλήξεις είναι ίδιες με του παρατατικού (<g>-ον, -ες, -ε(ν), -ομεν, -ετε, -ον</g>): <g>λαμβάνω</g> → <g>ἔλαβον</g>, <g>λέγω</g> → <g>εἶπον</g>, <g>ὁράω</g> → <g>εἶδον</g>.</p>`,tb:['aor2'],
+q:['Β΄ αόριστος του λαμβάνω:|ἔλαβον|ἔλαμψα|ἐλάμβανον','Β΄ αόριστος του ὁράω:|εἶδον|ἔβλεψα|ὤφθην','Β΄ αόριστος του λέγω:|εἶπον|ἔλεξα|ἔλεγον','Β΄ αόριστος του ἔρχομαι:|ἦλθον|ἐλήλυθα|ἤρχετο','Οι καταλήξεις του β΄ αορίστου μοιάζουν με του:|παρατατικού|μέλλοντα|παρακειμένου']},
+{id:'purp',u:3,s:'ἵνα',t:'Τελικές προτάσεις',d:'ἵνα, ὅπως και μετοχή μέλλοντα',h:`<p>Ο <b>σκοπός</b> εκφράζεται με <g>ἵνα</g> ή <g>ὅπως</g> + υποτακτική (αν το κύριο ρήμα είναι σε αρχικό χρόνο), με ευκτική μετά από ιστορικό χρόνο, και με <b>μετοχή μέλλοντα</b>: <g>ἔρχεται μαθησόμενος</g>. Η άρνηση είναι <g>ἵνα μή</g> ή <g>ὅπως μή</g>.</p>`,tb:['purp'],
+q:['Ο σκοπός εκφράζεται με:|ἵνα + υποτακτική|ὅτι + οριστική|εἰ + ευκτική','«ἔρχεται ἵνα μάθῃ» σημαίνει:|έρχεται για να μάθει|έρχεται και έμαθε|ήρθε επειδή έμαθε','Η άρνηση στην τελική πρόταση είναι:|ἵνα μή|ἵνα οὐ|οὐδέ','Το «ἵνα» και το «ὅπως» στην τελική συντάσσονται συνήθως με:|υποτακτική|προστακτική|απαρέμφατο','Το «μαθησόμενος» είναι:|μετοχή μέλλοντα|μετοχή αορίστου|οριστική μέλλοντα']},
+{id:'time',u:3,s:'ὅτε',t:'Χρονικές προτάσεις',d:'ὅτε, ἐπεί, ἕως, πρίν',h:`<p>Οι χρονικές προτάσεις απαντούν στο «πότε;». Συνηθισμένοι σύνδεσμοι: <g>ὅτε</g> (όταν), <g>ἐπεί</g> (αφού), <g>ἕως</g> (μέχρι να), <g>πρίν</g> (πριν), <g>ὁπότε</g> (όποτε). Για μελλοντικά ή επαναλαμβανόμενα γεγονότα έχουμε <g>ὅταν</g> και <g>ἐπειδάν</g> + υποτακτική· το <g>πρίν</g> συντάσσεται συνήθως με απαρέμφατο.</p>`,tb:['time'],
+q:['Το «ὅτε» σημαίνει:|όταν|επειδή|ούτε','Το «ἐπεί» σημαίνει:|αφού|μέχρι να|πριν','Το «ἕως» σημαίνει:|μέχρι να|πριν|επειδή','Το «πρίν» συντάσσεται συνήθως με:|απαρέμφατο|υποτακτική|προστακτική','Το «ὅταν» συντάσσεται με:|υποτακτική|οριστική|απαρέμφατο']},
+{id:'phil',u:4,s:'ἀρετή',t:'Φιλοσοφικοί όροι',d:'λόγος, ἀρετή, εὐδαιμονία, ἦθος',h:`<p>Πολλές λέξεις της φιλοσοφίας είναι καθημερινές ελληνικές λέξεις που απέκτησαν βαθύτερο νόημα. Το <g>λόγος</g> σημαίνει λόγο αλλά και λογική, το <g>ἦθος</g> τον χαρακτήρα, η <g>εὐδαιμονία</g> την ευτυχισμένη ζωή και η <g>ἀλήθεια</g> κατά λέξη «ό,τι δεν κρύβεται» (<g>ἀ-</g> + <g>λήθη</g>).</p>`,tb:['phil'],
+q:['«ἦθος» σημαίνει:|χαρακτήρας|θεός|νόμος','«εὐδαιμονία» σημαίνει:|ευτυχία, ευημερία|σοφία|δύναμη','«ἀλήθεια» κατά λέξη:|ό,τι δεν κρύβεται|ό,τι δεν ξέρω|ό,τι ακούγεται','«ψυχή» αρχικά σημαίνει:|πνοή, ψυχή|σώμα|πόλη','«φύσις» σημαίνει:|φύση|τέχνη|νόμος']},
+{id:'poet',u:5,s:'⏑⏑',t:'Μέτρα της ποίησης',d:'Εξάμετρο, ἴαμβος, ελεγείο',h:`<p>Η αρχαία ποίηση δεν ομοιοκαταληκτεί· στηρίζεται στη <b>διάρκεια των συλλαβών</b> (μακρές και βραχείες). Το <b>δακτυλικό εξάμετρο</b> (έξι πόδες, μακρά + δύο βραχείες ή δύο μακρές) είναι το μέτρο του έπους. Το <b>ἰαμβικό τρίμετρο</b> (ὁ ἴαμβος = βραχεία + μακρά) είναι το μέτρο των διαλόγων της τραγωδίας. Το <b>ελεγειακό δίστιχο</b> ενώνει εξάμετρο και πεντάμετρο.</p>`,tb:['poet'],
+q:['Η Ιλιάδα και η Οδύσσεια είναι σε:|δακτυλικό εξάμετρο|ἰαμβικό τρίμετρο|ελεγειακό δίστιχο','Ο δάκτυλος αποτελείται από:|μία μακρά και δύο βραχείες|δύο μακρές|μία βραχεία και μία μακρά','Το ἰαμβικό τρίμετρο χρησιμοποιείται κυρίως στους:|διαλόγους της τραγωδίας|ύμνους μόνο|νόμους','Το ελεγειακό δίστιχο έχει:|εξάμετρο και πεντάμετρο|δύο εξάμετρα|τρία τρίμετρα','Το «εξάμετρο» έχει:|έξι μέτρα (πόδες)|έξι λέξεις|έξι στίχους']}
+];
+L.push(...L4);
+L.sort((a,b)=>a.u-b.u);
+L4.forEach(l=>{l.hq=[...l.q,...(XQ[l.id]||[])];l.gen=()=>genQ(l)});
+
+const VERSION='3.5';
+const ICON={
+ home:'<path d="M3 10 12 4l9 6M5 10v9M9 10v9M15 10v9M19 10v9M3 21h18"/>',
+ lessons:'<path d="M4 4h12a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3zM4 17a3 3 0 0 1 3-3h12"/>',
+ words:'<rect x="3" y="7" width="14" height="14" rx="1"/><path d="M7 7V3h14v14h-4"/>',
+ practice:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/>',
+ texts:'<path d="M6 3h11v15a3 3 0 0 0 3 3H8a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3zM9 8h5M9 12h5"/>'};
+const TABS=[['home','Αρχική'],['lessons','Μαθήματα'],['words','Λέξεις'],['practice','Εξάσκηση'],['texts','Κείμενα']];
+let S={done:{},box:{},xp:0,streak:{last:'',n:0},theme:'auto',size:1,anim:true,acc:'terra',goal:20,dxp:0,dday:'',goalHit:0,ans:0,cor:0,secret:0};
+const NAT=(()=>{try{return window.ArchaiaStore&&typeof window.ArchaiaStore.get==='function'?window.ArchaiaStore:null}catch(e){return null}})();
+const sc=o=>o?(o.xp||0)+Object.keys(o.done||{}).length*100+Object.keys(o.box||{}).length:-1;
+function merge(a,b){if(!a||!a.done||!a.box)return b&&b.done&&b.box?b:null;if(!b||!b.done||!b.box)return a;const [x,y]=sc(a)>=sc(b)?[a,b]:[b,a],r=Object.assign({},y,x);r.done=Object.assign({},y.done,x.done);r.box={};new Set([...Object.keys(x.box),...Object.keys(y.box)]).forEach(k=>r.box[k]=Math.max(x.box[k]||0,y.box[k]||0));['xp','ans','cor','goalHit','secret'].forEach(k=>r[k]=Math.max(x[k]||0,y[k]||0));return r}
+function readStores(){let a=null,b=null;try{if(NAT)a=JSON.parse(NAT.get('p')||'null')}catch(e){}try{b=JSON.parse(localStorage.getItem('archaia2'))}catch(e){}return merge(a,b)}
+try{const s=readStores();if(s)S=Object.assign(S,s)}catch(e){}
+let cloudRef=null,cloudT=0;
+const save=()=>{let j='';try{j=JSON.stringify(S)}catch(e){return}try{localStorage.setItem('archaia2',j)}catch(e){}try{if(NAT)NAT.set('p',j)}catch(e){}if(cloudRef){clearTimeout(cloudT);cloudT=setTimeout(()=>{try{cloudRef.set({p:j,t:Date.now()}).catch(()=>{})}catch(e){}},1500)}};
+addEventListener('pagehide',()=>save());document.addEventListener('visibilitychange',()=>{if(document.hidden)save()});
+(async()=>{try{if(!window.claude||!claude.use)return;const [db,us]=await Promise.all([claude.use('db'),claude.use('user')]);if(!db||!us)return;const id=await us.id();if(!id)return;const ref=db.collection('data/users/'+id).doc('archaia');let remote=null;try{const snap=await Promise.race([ref.get(),new Promise((_,j)=>setTimeout(j,10000))]);if(snap&&snap.exists){remote=JSON.parse(snap.data().p)}}catch(e){}const m=merge(S,remote);if(m&&JSON.stringify(m)!==JSON.stringify(S)){Object.assign(S,m);try{localStorage.setItem('archaia2',JSON.stringify(S))}catch(e){}try{if(NAT)NAT.set('p',JSON.stringify(S))}catch(e){}if(typeof cur!=='undefined'&&cur==='home'&&!document.querySelector('#qz .opts'))try{VIEWS.home()}catch(e){}}cloudRef=ref;save()}catch(e){}})();
+const ROOT=document.documentElement,ORIG=ROOT.getAttribute('data-theme');
+const PAL=[['terra','Τερακότα','#b0431d','#e47a4b'],['aegean','Αιγαίο','#1f5f8b','#6fb1e0'],['olive','Ελιά','#5a6b1f','#b5c86a'],['purple','Πορφύρα','#7a2e66','#d98fc4'],['gold','Χρυσός','#8a6410','#e6b84f'],['cypress','Κυπαρίσσι','#1d6b62','#6cc7bb']];
+function applyAcc(){let el=document.getElementById('accst');if(!el){el=document.createElement('style');el.id='accst';document.head.appendChild(el)}const p=PAL.find(x=>x[0]===S.acc);el.textContent=!p||p[0]==='terra'?'':`html:root{--acc:${p[2]}}@media (prefers-color-scheme:dark){html:root:not([data-theme="light"]){--acc:${p[3]}}}html:root[data-theme="dark"]{--acc:${p[3]}}`}
+function prefs(){applyAcc();if(S.theme==='auto'){ORIG?ROOT.setAttribute('data-theme',ORIG):ROOT.removeAttribute('data-theme')}else ROOT.setAttribute('data-theme',S.theme);ROOT.style.fontSize=['15px','16px','18px'][S.size]||'16px';document.body.classList.toggle('noanim',!S.anim)}
+prefs();
+const day=(d=new Date())=>d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
+const streakNow=()=>{const t=day(),y=day(new Date(Date.now()-864e5));return S.streak.last===t||S.streak.last===y?S.streak.n:0};
+function active(pts){S.xp+=pts;const t=day(),y=day(new Date(Date.now()-864e5));if(S.dday!==t){S.dday=t;S.dxp=0}S.dxp+=pts;if(S.dxp>=(S.goal||20))S.goalHit=1;if(S.streak.last!==t){S.streak.n=S.streak.last===y?S.streak.n+1:1;S.streak.last=t}save()}
+const $=s=>document.querySelector(s),main=$('#main');
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const nk=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const same=(a,b)=>{const p=x=>x.split('/').map(s=>s.trim());return p(a).some(x=>p(b).includes(x))};
+const allWords=()=>Object.entries(V).flatMap(([d,a])=>a.map(c=>[c[0],c[1],c[2],d]));
+const knownN=()=>allWords().filter(c=>(S.box[c[0]]||0)>=3).length;
+const LV=[[0,'Αρχάριος'],[25,'Μαθητευόμενος'],[75,'Φιλομαθής'],[150,'Γραμματικός'],[300,'Σοφιστής'],[600,'Φιλόσοφος']];
+function level(){let i=0;LV.forEach((l,k)=>{if(S.xp>=l[0])i=k});const nx=LV[i+1];return{name:LV[i][1],pct:nx?(S.xp-LV[i][0])/(nx[0]-LV[i][0]):1,left:nx?nx[0]-S.xp:0,next:nx&&nx[1]}}
+function medals(){const n=L.filter(l=>S.done[l.id]).length,k=knownN(),st=streakNow();return[
+ ['Α','Πρώτο βήμα','1 μάθημα',n>=1],['Β','Μαθητής','5 μαθήματα',n>=5],['Γ','Σπουδαστής','15 μαθήματα',n>=15],['Δ','Απόφοιτος','Όλα τα μαθήματα',n>=L.length],
+ ['Ε','Λεξιλόγιο','50 λέξεις',k>=50],['Ζ','Λεξιλογάς','150 λέξεις',k>=150],['Η','Επιμονή','3 μέρες στη σειρά',st>=3],['Θ','Σταθερότητα','7 μέρες στη σειρά',st>=7],
+ ['Ι','Ένας αιώνας','100 πόντοι',S.xp>=100],['Κ','Μεγάλος μαθητής','500 πόντοι',S.xp>=500],['Λ','Στόχος','Πέτυχες τον στόχο ημέρας',!!S.goalHit],['Μ','Μυστικό','Βρήκες το κρυφό',!!S.secret]]}
+const tbl=k=>{const t=P[k];return `<div class="card flat" style="outline:0;box-shadow:none"><b class="gr">${t.name}</b><div class="scroll"><table><tr>${t.head.map(h=>`<th>${h}</th>`).join('')}</tr>${t.rows.map(r=>`<tr>${r.map((c,i)=>i?`<td>${c}</td>`:`<th>${c}</th>`).join('')}</tr>`).join('')}</table></div></div>`};
+function temple(){return `<svg class="temple" viewBox="0 0 160 110" aria-hidden="true"><path d="M10 41L80 8L150 41Z" fill="var(--acc)" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/><path d="M16 54V41H144V54Z" fill="var(--card)" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>${[25,50,75,100,125].map(x=>`<path d="M${x} 91V54H${x+10}V91Z" fill="var(--card)" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>`).join('')}<path d="M13 95H147V101H6V95Z" fill="var(--acc)" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/></svg>`}
+function laurel(){let s='';for(let i=0;i<9;i++){const d=100+i*14,a=d*Math.PI/180,y=(50+34*Math.sin(a)).toFixed(1);[1,-1].forEach(sg=>{const x=(50+34*Math.cos(a)*sg).toFixed(1),rot=sg===1?d+90:270-d;s+=`<ellipse cx="${x}" cy="${y}" rx="7" ry="3" transform="rotate(${rot} ${x} ${y})" fill="var(--acc)"/>`})}return `<svg viewBox="0 0 100 100" width="92" height="92" aria-hidden="true">${s}</svg>`}
+function ask(el,text,right,opts,after){
+ el.innerHTML=`<p><b>${text}</b></p><div class="opts">${opts.map(o=>`<button>${o}</button>`).join('')}</div><div class="fb" aria-live="polite"></div>`;
+ const bs=[...el.querySelectorAll('.opts button')];
+ bs.forEach((b,i)=>b.onclick=()=>{const ok=opts[i]===right;S.ans=(S.ans||0)+1;if(ok)S.cor=(S.cor||0)+1;save();bs.forEach((x,j)=>{x.disabled=true;if(opts[j]===right){x.classList.add('right');x.append(' ✓')}});if(!ok){b.classList.add('wrong');b.append(' ✗')}after(ok,el.querySelector('.fb'))});
+}
+const QN=[5,10,15,20];
+const qsel=()=>`<div class="qn" role="group" aria-label="Πόσες ερωτήσεις"><span class="mute">Ερωτήσεις:</span>${QN.map(n=>`<button class="chip" data-qn="${n}" aria-pressed="${(S.qn||10)===n}">${n}</button>`).join('')}</div>`;
+const qwire=root=>root.querySelectorAll('[data-qn]').forEach(b=>b.onclick=()=>{S.qn=+b.dataset.qn;save();root.querySelectorAll('[data-qn]').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+const drawQs=(hq,gq,n)=>{const seen=new Set(),u=a=>shuffle(a).filter(q=>{const k=q.split('|').slice(0,2).join('|');if(seen.has(k))return false;seen.add(k);return true});const h=u(hq),g=u(gq),k=Math.min(h.length,Math.ceil(n/2));let o=h.slice(0,k).concat(g.slice(0,n-k));if(o.length<n)o=o.concat(h.slice(k,k+n-o.length));return shuffle(o)};
+const lessonQs=(l,n)=>drawQs(l.hq,l.gen(),n);
+function runQuiz(el,qs,done){
+ let k=0,score=0;el.className='card';
+ const step=()=>{const [t,r,...x]=qs[k].split('|');ask(el,`${k+1}/${qs.length}. ${t}`,r,shuffle([r,...x]),(ok,fb)=>{score+=ok;if(ok)active(1);fb.innerHTML=`<div class="bar"><button class="primary">${k<qs.length-1?'Επόμενη':'Αποτέλεσμα'}</button></div>`;fb.querySelector('button').onclick=()=>{k++;if(k<qs.length){step();slideIn(el)}else done(score)}})};
+ step();
+}
+let fi=(new Date().getDate()+new Date().getMonth()*5)%FACTS.length,goLesson=null;
+function home(){
+ const n=L.filter(l=>S.done[l.id]).length,k=knownN(),lv=level(),next=L.find(l=>!S.done[l.id]),all=allWords(),dt=new Date();
+ const wd=all[(dt.getFullYear()*372+dt.getMonth()*31+dt.getDate())%all.length],C=2*Math.PI*40,r=R[(dt.getDate()+dt.getMonth()*3)%R.length];
+ main.innerHTML=`<div class="card hero"><div><div class="big">Χαῖρε!</div><span class="lvl-name">${lv.name}</span><div class="progress"><i data-p="${lv.pct*100}%" style="width:0"></i></div><small class="mute">${lv.next?`Ακόμα ${lv.left} πόντοι για «${lv.next}»`:'Έφτασες στο ανώτατο επίπεδο'}</small></div><div class="sun">${temple()}</div></div>
+ <div class="stats"><div class="stat"><b data-count="${streakNow()}">0</b><span>μέρες στη σειρά</span></div><div class="stat"><b data-count="${k}">0</b><span>λέξεις μαθημένες</span></div><div class="stat"><b data-count="${S.xp}">0</b><span>πόντοι</span></div></div>
+ ${(()=>{const g=S.goal||20,d=S.dday===day()?S.dxp:0;return `<div class="card" style="padding:14px 18px"><div class="spread"><b class="gr">Στόχος ημέρας</b><span class="mute">${Math.min(d,g)} / ${g}</span></div><div class="progress"><i data-p="${Math.min(100,d/g*100)}%" style="width:0"></i></div><small class="mute">${d>=g?'Πέτυχες τον στόχο σου σήμερα!':`Ακόμα ${g-d} πόντοι (κάθε σωστή απάντηση δίνει 1)`}</small></div>`})()}
+ <div class="card"><div class="ringrow"><svg class="ring" viewBox="0 0 100 100" role="img" aria-label="${n} από ${L.length} μαθήματα"><circle cx="50" cy="50" r="40" fill="none" stroke="var(--line)" stroke-width="10"/><circle cx="50" cy="50" r="40" fill="none" stroke="var(--acc)" stroke-width="10" stroke-dasharray="0 ${C}" data-dash="${C*n/L.length} ${C}" transform="rotate(-90 50 50)"/><text x="50" y="58" text-anchor="middle">${n}/${L.length}</text></svg><div><b class="gr">Μαθήματα</b><p class="mute" style="margin:2px 0 8px">${next?'Επόμενο: '+next.t:'Ολοκλήρωσες όλα τα μαθήματα!'}</p>${next?'<button class="primary" id="nx">Συνέχισε</button>':''}</div></div>
+ <div class="quick"><button data-q="words">Κάρτες λέξεων</button><button data-q="mix">Γενικό κουίζ</button><button data-q="texts">Ένα κείμενο</button></div></div>
+ <h3 class="sec">Ξέρεις ότι;</h3><div class="card fact"><div id="fc">${FACTS[fi]}</div><div class="bar"><button id="fn">Άλλο ένα</button></div></div>
+ <h3 class="sec">Η λέξη της ημέρας</h3><div class="card wod"><span class="w">${wd[0]}</span><b>${wd[1]}</b><span class="mute">${wd[2]&&wd[2]!=='—'?wd[2]:wd[3]}</span></div>
+ <h3 class="sec">Ρητό για σήμερα</h3><div class="card"><div class="words" style="font-size:1.4rem">${r[2].map(x=>x[0]).join(' ')}</div><p style="margin:6px 0 0"><b>${r[1]}</b></p><p class="mute" style="margin:0">${r[0]}</p></div>
+ <h3 class="sec">Παράσημα</h3><div class="medals">${medals().map(m=>`<div class="medal ${m[3]?'':'off'}"><div class="m">${m[0]}</div><b>${m[1]}</b><small>${m[2]}</small></div>`).join('')}</div>
+ <div class="bar" style="justify-content:center;margin-top:24px"><button id="hs">Ρυθμίσεις</button></div><p class="foot">Δημιουργός<br><b>Χάρης Καρυπίδης</b></p>`;
+ const b=$('#nx');if(b)b.onclick=()=>{goLesson=L.indexOf(next);location.hash='lessons'};
+ main.querySelectorAll('[data-q]').forEach(x=>x.onclick=()=>{if(x.dataset.q==='mix'){mode='mix'}location.hash=x.dataset.q==='mix'?'practice':x.dataset.q});
+ $('#fn').onclick=()=>{fi=(fi+1)%FACTS.length;$('#fc').innerHTML=FACTS[fi]};
+ $('#hs').onclick=openSettings;
+}
+function lessons(){
+ const n=L.filter(l=>S.done[l.id]).length;
+ main.innerHTML=`<h2 class="pg">Μαθήματα</h2><p class="mute">${n} από ${L.length} ολοκληρωμένα. Για να περάσεις ένα μάθημα, απάντησε σωστά τουλάχιστον στο 80% των ερωτήσεων. Το πλήθος (5, 10, 15 ή 20) το διαλέγεις εσύ και οι ερωτήσεις τραβιούνται τυχαία από μεγάλη τράπουλα.</p><div class="progress"><i data-p="${n/L.length*100}%" style="width:0"></i></div>${U.map((u,ui)=>{const ls=L.filter(l=>l.u===ui),d=ls.filter(l=>S.done[l.id]).length;return `<div class="unit" style="--c:var(--u${ui})">${ui+1}. ${u} · ${d}/${ls.length}</div><div class="list">${ls.map(l=>`<button class="row ${S.done[l.id]?'done':''}" style="--c:var(--u${ui})" data-id="${l.id}"><span class="gl">${l.s}</span><span><b>${l.t}</b><small>${l.d}</small></span><span class="tag ${S.done[l.id]?'ok':''}">${S.done[l.id]?'✓':'›'}</span></button>`).join('')}</div>`}).join('')}`;
+ main.querySelectorAll('[data-id]').forEach(b=>b.onclick=()=>{const ix=L.findIndex(l=>l.id===b.dataset.id);swap(()=>lesson(ix),1)});
+}
+function lesson(i){
+ const l=L[i],ls=L.filter(x=>x.u===l.u);scrollTo(0,0);
+ main.innerHTML=`<div class="bar"><button id="back">← Μαθήματα</button></div><div class="lhead" style="--c:var(--u${l.u})"><span class="gl">${l.s}</span><div><div class="ulbl">${U[l.u]} · ${ls.indexOf(l)+1}/${ls.length}</div><h2 class="pg">${l.t}</h2><div class="mute">${l.d}</div></div></div><div class="card">${l.h}</div>${(l.tb||[]).map(tbl).join('')}<div id="qsel">${qsel()}</div><div class="bar"><button class="primary" id="go">Κάνε το κουίζ</button></div><div id="qz"></div>`;
+ $('#back').onclick=()=>swap(lessons,-1);qwire(main);
+ $('#go').onclick=()=>{$('#go').hidden=true;$('#qsel').hidden=true;const el=$('#qz');let qs=lessonQs(l,S.qn||10);
+  const end=sc=>{const pass=sc>=Math.ceil(qs.length*.8),had=S.done[l.id];if(pass){S.done[l.id]=1;active(had?1:5)}const nx=L[i+1];el.className='card win';el.innerHTML=`${pass?laurel()+confetti():''}<h3>${sc} στις ${qs.length}</h3><p>${pass?'Το μάθημα ολοκληρώθηκε. Μπράβο!':'Ξαναδιάβασε τη θεωρία και δοκίμασε πάλι.'}</p>${qsel()}<div class="bar" style="justify-content:center"><button id="again">Ξανά το κουίζ</button><button class="primary" id="nx2">${pass&&nx?'Επόμενο μάθημα':'Όλα τα μαθήματα'}</button></div>`;qwire(el);$('#again').onclick=()=>{qs=lessonQs(l,S.qn||10);runQuiz(el,qs,end)};$('#nx2').onclick=()=>pass&&nx?swap(()=>lesson(i+1),1):swap(lessons,-1)};
+  runQuiz(el,qs,end);el.scrollIntoView({block:'nearest'})};
+}
+let wv='cards',dk=Object.keys(V)[0],last=null,tg=Object.keys(TG)[0],tk=TG[tg][0];
+function words(){
+ main.innerHTML=`<h2 class="pg">Λέξεις</h2><div class="seg" style="--n:3">${[['cards','Κάρτες'],['dict','Λεξικό'],['tables','Πίνακες']].map(t=>`<button data-w="${t[0]}" class="${wv===t[0]?'on':''}">${t[1]}</button>`).join('')}</div><div id="wb"></div>`;
+ main.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{wv=b.dataset.w;swap(words,0)});
+ ({cards:cardsView,dict:dictView,tables:tablesView})[wv]($('#wb'));
+}
+function cardsView(el){
+ const cards=V[dk],box=c=>S.box[c[0]]||0,known=cards.filter(c=>box(c)>=3).length;
+ const pool=cards.filter(c=>c!==last),min=Math.min(...pool.map(box)),c=shuffle(pool.filter(c=>box(c)===min))[0];last=c;
+ const note=dk==='Άλλαξαν σημασία'?c[2]:(c[2]&&c[2]!=='—'?'Συγγενικό: '+c[2]:'');
+ el.innerHTML=`<div class="chips">${Object.keys(V).map(d=>`<button class="chip" aria-pressed="${d===dk}">${d}</button>`).join('')}</div><p class="mute" style="margin:0">Μαθημένες: ${known} από ${cards.length}. Μια λέξη μετρά ως μαθημένη όταν την ξέρεις 3 φορές στη σειρά. Οι πιο αδύναμες έρχονται πρώτες.</p><div class="progress"><i data-p="${known/cards.length*100}%" style="width:0"></i></div>
+ <div class="fl" id="fl"><div class="inner" role="button" tabindex="0" aria-label="Γύρνα την κάρτα"><div class="face"><span class="big">${c[0]}</span><span class="mute">Πάτησε για να δεις τη σημασία</span></div><div class="face back" aria-hidden="true"><span class="big">${c[0]}</span><b style="font-size:1.25rem">${c[1]}</b><span class="mute">${note}</span></div></div></div>
+ <div class="bar" id="rate" hidden><button id="n">Δεν την ήξερα</button><button class="primary" id="y">Την ήξερα</button></div>`;
+ el.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{dk=b.textContent;last=null;words()});
+ const flip=()=>{$('#fl').classList.add('flipped');$('#fl .back').removeAttribute('aria-hidden');$('#rate').hidden=false};
+ $('#fl .inner').onclick=flip;$('#fl .inner').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}};
+ $('#y').onclick=()=>{S.box[c[0]]=box(c)+1;active(1);words();slideIn($('#fl'))};
+ $('#n').onclick=()=>{S.box[c[0]]=0;save();words();slideIn($('#fl'))};
+}
+function dictView(el){
+ el.innerHTML=`<input id="q" type="search" placeholder="Αναζήτηση στα αρχαία ή στα νέα ελληνικά" aria-label="Αναζήτηση λέξης"><div id="dl"></div>`;
+ const all=allWords();
+ const draw=()=>{const q=nk($('#q').value.trim()),r=q?all.filter(c=>nk(c[0]).includes(q)||nk(c[1]).includes(q)||nk(c[2]).includes(q)):all;
+  $('#dl').innerHTML=`<p class="mute">${r.length} λέξεις</p>`+r.slice(0,120).map(c=>`<div class="dr"><span class="gr">${c[0]}</span><span>${c[1]}</span><small>${c[3]}${c[2]&&c[2]!=='—'?' · '+c[2]:''}</small></div>`).join('')+(r.length>120?'<p class="mute">Στένεψε την αναζήτηση για να δεις περισσότερες.</p>':'')};
+ $('#q').oninput=draw;draw();
+}
+function tablesView(el){
+ el.innerHTML=`<div class="chips">${Object.keys(TG).map(g=>`<button class="chip" data-g="${g}" aria-pressed="${g===tg}">${g}</button>`).join('')}</div><div class="chips" style="padding-top:0">${TG[tg].map(k=>`<button class="chip" data-k="${k}" aria-pressed="${k===tk}">${LBL[k]||P[k].name}</button>`).join('')}</div>${tbl(tk)}`;
+ el.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{tg=b.dataset.g;tk=TG[tg][0];words()});
+ el.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{tk=b.dataset.k;words()});
+}
+function vocabQs(n){const all=allWords();return shuffle(all).slice(0,n).map(c=>{const rp=c[1].split(/,\s*/).map(nk),w=[];for(const x of shuffle(all)){if(w.length===3)break;if(x[1].split(/,\s*/).map(nk).some(p=>rp.includes(p)))continue;if(w.some(y=>nk(y)===nk(x[1])))continue;w.push(x[1])}return `Τι σημαίνει «${c[0]}»;|${c[1]}|${w.join('|')}`})}
+function etyQs(n){const all=allWords().filter(c=>!/^(Άλλαξαν|Χρήσιμες|Μικρές)/.test(c[3])&&c[2]&&c[2]!=='—'),key=s=>nk(s).slice(0,4);
+ return shuffle(all).slice(0,n).map(c=>{const w=[];for(const x of shuffle(all)){if(w.length===3)break;if(key(x[2])===key(c[2])||w.some(y=>key(y)===key(x[2])))continue;w.push(x[2])}return `Ποια νεοελληνική λέξη συγγενεύει με το «${c[0]}»;|${c[2]}|${w.join('|')}`})}
+let grp=Object.keys(DRILL)[0],pk=DRILL[grp][0],okc=0,tot=0,mode='forms';
+function practice(){
+ const M=[['forms','Τύποι'],['mix','Γενικό κουίζ'],['vocab','Λεξιλόγιο'],['ety','Ετυμολογία']];
+ main.innerHTML=`<h2 class="pg">Εξάσκηση</h2><div class="seg four">${M.map(m=>`<button data-m="${m[0]}" class="${mode===m[0]?'on':''}">${m[1]}</button>`).join('')}</div><div id="pa"></div>`;
+ main.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{mode=b.dataset.m;swap(practice,0)});
+ const pa=$('#pa');
+ if(mode!=='forms'){
+  const info={mix:'Τυχαίες ερωτήσεις από όλα τα μαθήματα.',vocab:'Τυχαίες λέξεις: διάλεξε τη σημασία τους.',ety:'Βρες τη νεοελληνική λέξη που συγγενεύει.'}[mode];
+  pa.innerHTML=`<p class="mute">${info}</p>${qsel()}<div class="bar"><button class="primary" id="st">Ξεκίνα</button></div><div id="qz"></div>`;qwire(pa);
+  $('#st').onclick=()=>{$('#st').hidden=true;pa.querySelector('.qn').hidden=true;const n=S.qn||10,el=$('#qz'),qs=mode==='mix'?drawQs(L.flatMap(l=>l.hq),L.flatMap(l=>l.gen()),n):mode==='vocab'?vocabQs(n):etyQs(n);
+   const end=s=>{el.className='card win';el.innerHTML=`${s>=Math.ceil(qs.length*.8)?laurel()+confetti():''}<h3>${s} στα ${qs.length}</h3><p>${s>=Math.ceil(qs.length*.8)?'Εξαιρετικά!':s>=Math.ceil(qs.length*.5)?'Καλή προσπάθεια.':'Συνέχισε την εξάσκηση.'}</p><div class="bar" style="justify-content:center"><button class="primary" id="ag">Νέο κουίζ</button></div>`;if(s>=Math.ceil(qs.length*.8))active(3);$('#ag').onclick=practice};
+   runQuiz(el,qs,end)};return}
+ pa.innerHTML=`<div class="chips">${Object.keys(DRILL).map(g=>`<button class="chip" data-g="${g}" aria-pressed="${g===grp}">${g}</button>`).join('')}</div><div class="chips" style="padding-top:0">${DRILL[grp].map(k=>`<button class="chip" data-k="${k}" aria-pressed="${k===pk}">${LBL[k]||P[k].name}</button>`).join('')}</div><div class="card" id="d"></div><p class="mute" id="sc">Σκορ: ${okc} / ${tot}</p><details><summary>Δες τον πίνακα</summary>${tbl(pk)}</details>`;
+ pa.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{grp=b.dataset.g;pk=DRILL[grp][0];okc=tot=0;practice()});
+ pa.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{pk=b.dataset.k;okc=tot=0;practice()});
+ const q=()=>{const t=P[pk],r=t.rows[Math.random()*t.rows.length|0],col=1+(Math.random()*(t.head.length-1)|0),right=r[col];
+  const others=shuffle([...new Set(t.rows.flatMap(x=>x.slice(1)))].filter(x=>!same(x,right))).slice(0,3);
+  ask($('#d'),`${t.name.split(':')[0]}: ${r[0]}, ${t.head[col].toLowerCase()}`,right,shuffle([right,...others]),(ok,fb)=>{tot++;okc+=ok;if(ok)active(1);$('#sc').textContent=`Σκορ: ${okc} / ${tot}`;fb.innerHTML='<div class="bar"><button class="primary">Επόμενη</button></div>';fb.querySelector('button').onclick=q})};
+ q();
+}
+let tv='read',dq='';
+function delphic(){
+ const box=$('#tx');
+ box.innerHTML=`<div class="card"><b class="gr">Τα 147 Δελφικά Παραγγέλματα</b><p class="mute" style="margin:4px 0 0">Τα σύντομα ρητά που οι αρχαίοι συνέδεαν με το μαντείο του Απόλλωνα στους Δελφούς και με τους Επτά Σοφούς, όπως τα διασώζει ο Στοβαίος. Το γνωστό «Γνῶθι σαυτόν» εμφανίζεται εκεί ως «Σαυτὸν ἴσθι» (αρ. 8). Πάτησε ένα για να δεις τη σημασία του.</p></div><div class="card" id="dqc"><b class="gr">Κουίζ δελφικών</b>${qsel()}<div class="bar"><button class="primary" id="dgo">Ξεκίνα</button></div><div id="dqz"></div></div><input id="dsr" type="search" placeholder="Αναζήτηση ή αριθμός (1–147)" aria-label="Αναζήτηση παραγγέλματος" value="${dq}"><div id="dlist"></div>`;
+ qwire(box);
+ const list=()=>{const q=nk(dq.trim()),r=DELPH.map((d,i)=>[i+1,d[0],d[1]]).filter(x=>!q||String(x[0])===q||nk(x[1]).includes(q)||nk(x[2]).includes(q));
+  $('#dlist').innerHTML=`<p class="mute">${r.length} από 147</p>`+r.map(x=>`<button class="drow" aria-expanded="false"><span class="dn">${x[0]}</span><span class="dg">${x[1]}</span><span class="dm" hidden>${x[2]}</span></button>`).join('');
+  $('#dlist').querySelectorAll('.drow').forEach(b=>b.onclick=()=>{const o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',!o);b.querySelector('.dm').hidden=o})};
+ $('#dsr').oninput=e=>{dq=e.target.value;list()};list();
+ $('#dgo').onclick=()=>{const n=S.qn||10;$('#dgo').hidden=true;box.querySelector('.qn').hidden=true;const el=$('#dqz'),pick=shuffle(DELPH).slice(0,n);
+  const qs=pick.map((d,i)=>{const others=shuffle(DELPH.filter(x=>x!==d)),k=i%2;return k?`Ποιο παράγγελμα σημαίνει: «${d[1]}»|${d[0]}|${others.slice(0,3).map(x=>x[0]).join('|')}`:`Τι σημαίνει «${d[0]}»;|${d[1]}|${others.slice(0,3).map(x=>x[1]).join('|')}`});
+  const end=sc=>{const ok=sc>=Math.ceil(qs.length*.8);el.className='card win';el.innerHTML=`${ok?laurel()+confetti():''}<h3>${sc} στις ${qs.length}</h3><p>${ok?'Εξαιρετικά! Γνωρίζεις τα παραγγέλματα.':'Ξαναδιάβασε τη λίστα και δοκίμασε πάλι.'}</p><div class="bar" style="justify-content:center"><button class="primary" id="dag">Νέο κουίζ</button></div>`;if(ok)active(3);$('#dag').onclick=()=>swap(texts,0)};
+  runQuiz(el,qs,end);el.scrollIntoView({block:'nearest'})};
+}
+function texts(){
+ main.innerHTML=`<h2 class="pg">Κείμενα</h2><div class="seg three"><button data-v="read" class="${tv==='read'?'on':''}">Αναγνώσματα</button><button data-v="say" class="${tv==='say'?'on':''}">Ρητά</button><button data-v="del" class="${tv==='del'?'on':''}">Δελφικά</button></div><p class="mute">Πάτησε κάθε λέξη για να δεις τι σημαίνει. Προσπάθησε να μεταφράσεις πριν ανοίξεις τη μετάφραση.</p><div id="tx"></div>`;
+ main.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{tv=b.dataset.v;swap(texts,0)});
+ if(tv==='del'){delphic();return}
+ const items=tv==='read'?T.map(t=>({w:t.w,tr:t.tr,top:`<b>${t.t}</b><span class="lv">${t.lv}</span><br>${t.src}`})):R.map(r=>({w:r[2],tr:r[1],top:r[0]}));
+ $('#tx').innerHTML=items.map((it,i)=>`<section class="card"><div class="words">${it.w.map((x,j)=>`<button data-i="${i}" data-j="${j}" aria-pressed="false">${x[0]}</button>`).join('')}</div><p id="g${i}" aria-live="polite" class="gloss">${it.top}</p><details><summary>Μετάφραση</summary><p style="margin:6px 0 0">${it.tr}</p></details></section>`).join('');
+ main.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>{const {i,j}=b.dataset;main.querySelectorAll(`[data-i="${i}"]`).forEach(x=>x.setAttribute('aria-pressed',x===b));const x=items[i].w[j];$('#g'+i).textContent=`${x[0]} = ${x[1]}`});
+}
+const reduced=()=>!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
+const canAnim=()=>S.anim&&!reduced()&&!!document.body.animate;
+function slideIn(el){if(el&&canAnim())el.animate([{opacity:0,transform:'translateX(34px)'},{opacity:1,transform:'none'}],{duration:300,easing:'cubic-bezier(.2,.7,.2,1)'})}
+function confetti(){if(!canAnim())return '';let h='<div class="cf" aria-hidden="true">';for(let i=0;i<22;i++)h+=`<i style="--x:${(Math.random()*96+2).toFixed(0)}%;--dl:${(Math.random()*.5).toFixed(2)}s;--c:var(--u${i%5})"></i>`;return h+'</div>'}
+let swapTok=0;
+function swap(render,dir){
+ const tok=++swapTok,run=()=>{if(tok!==swapTok)return;render();scrollTo(0,0);if(!canAnim())return;main.classList.add('stag');setTimeout(()=>main.classList.remove('stag'),900);main.animate([{opacity:0,transform:`translateX(${dir*30}px)`},{opacity:1,transform:'none'}],{duration:340,easing:'cubic-bezier(.2,.7,.2,1)'})};
+ if(!canAnim()){run();return}
+ const a=main.animate([{opacity:1,transform:'none'},{opacity:0,transform:`translateX(${-dir*30}px)`}],{duration:140,easing:'ease-in',fill:'forwards'});
+ a.onfinish=()=>{a.cancel();run()};a.oncancel=()=>{};
+}
+function count(e,to){if(!canAnim()||!to){e.textContent=to;return}const t0=performance.now(),f=t=>{const k=Math.min(1,(t-t0)/800);e.firstChild.nodeValue=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+function fillIn(){requestAnimationFrame(()=>{document.querySelectorAll('[data-p]').forEach(e=>{e.style.width=e.dataset.p;e.removeAttribute('data-p')});document.querySelectorAll('[data-dash]').forEach(e=>{e.setAttribute('stroke-dasharray',e.dataset.dash);e.removeAttribute('data-dash')});document.querySelectorAll('[data-count]').forEach(e=>{const t=+e.dataset.count;e.removeAttribute('data-count');count(e,t)})})}
+new MutationObserver(fillIn).observe(main,{childList:true,subtree:true});
+let sheet=null;
+let sub=null,secretOpen=false,secR=null,bmsg='',taps=0;
+const isDark=()=>{const t=ROOT.getAttribute('data-theme');return t==='dark'||(t!=='light'&&!!(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))};
+const enc=o=>{const b=new TextEncoder().encode(JSON.stringify(o));let t='';b.forEach(x=>t+=String.fromCharCode(x));return btoa(t)};
+const dec=c=>JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(c.replace(/\s+/g,'')),ch=>ch.charCodeAt(0))));
+function restore(o){
+ if(!o||typeof o!=='object'||!o.done||typeof o.done!=='object'||!o.box||typeof o.box!=='object'||typeof o.xp!=='number'||!Number.isFinite(o.xp))throw new Error('bad');
+ const ids=new Set(L.map(l=>l.id)),ws=new Set(allWords().map(c=>c[0])),n={done:{},box:{},xp:Math.max(0,Math.floor(o.xp)),streak:{last:'',n:0}};
+ Object.keys(o.done).forEach(k=>{if(ids.has(k)&&o.done[k])n.done[k]=1});
+ Object.keys(o.box).forEach(k=>{const v=o.box[k];if(ws.has(k)&&Number.isFinite(v)&&v>=0)n.box[k]=Math.floor(v)});
+ if(o.streak&&typeof o.streak.last==='string'&&Number.isFinite(o.streak.n))n.streak={last:o.streak.last,n:Math.max(0,Math.floor(o.streak.n))};
+ const nn=v=>Number.isFinite(v)&&v>=0;
+ [['theme',v=>['auto','light','dark'].includes(v)],['size',v=>[0,1,2].includes(v)],['anim',v=>typeof v==='boolean'],['acc',v=>PAL.some(p=>p[0]===v)],['goal',v=>[10,20,50,100].includes(v)],['dday',v=>typeof v==='string'],['dxp',nn],['goalHit',v=>v===0||v===1],['ans',nn],['cor',nn],['secret',v=>v===0||v===1]].forEach(([k,f])=>{if(k in o&&f(o[k]))n[k]=o[k]});
+ S=Object.assign({done:{},box:{},xp:0,streak:{last:'',n:0},theme:'auto',size:1,anim:true,acc:'terra',goal:20,dxp:0,dday:'',goalHit:0,ans:0,cor:0,secret:0},n);save();prefs();
+}
+function drawSheet(){
+ const n=L.filter(l=>S.done[l.id]).length,seg=(attr,items,cur)=>`<div class="seg" style="--n:${items.length}">${items.map(t=>`<button ${attr}="${t[0]}" class="${String(cur)===String(t[0])?'on':''}">${t[1]}</button>`).join('')}</div>`;
+ const acc=S.ans?Math.round(100*(S.cor||0)/S.ans):0,cp=PAL.find(p=>p[0]===S.acc)||PAL[0],dk=isDark();
+ const code=sub==='export'?enc(S):'';
+ const sec=secretOpen?(()=>{secR=secR||R[Math.random()*R.length|0];return `<div class="card win" style="margin-top:14px"><b class="gr" style="font-size:1.3rem">Μυστικό δωμάτιο</b><p class="words" style="justify-content:center;font-size:1.4rem">${secR[2].map(x=>x[0]).join(' ')}</p><p style="margin:0"><b>${secR[1]}</b></p><small class="mute">${secR[0]}</small><div class="bar" style="justify-content:center"><button id="sn">Άλλο ένα</button></div>${confetti()}</div>`})():'';
+ $('#shb').innerHTML=`<h4>Θέμα</h4>${seg('data-th',[['auto','Αυτόματο'],['light','Φωτεινό'],['dark','Σκούρο']],S.theme)}
+ <h4>Χρώμα</h4><div class="swatches">${PAL.map(p=>`<button class="sw" data-ac="${p[0]}" aria-label="${p[1]}" title="${p[1]}" aria-pressed="${p[0]===cp[0]}" style="background:${dk?p[3]:p[2]}"></button>`).join('')}<span class="mute">${cp[1]}</span></div>
+ <h4>Μέγεθος γραμμάτων</h4>${seg('data-sz',[[0,'Μικρό'],[1,'Κανονικό'],[2,'Μεγάλο']],S.size)}
+ <h4>Κινήσεις και εφέ</h4>${seg('data-an',[[1,'Ναι'],[0,'Όχι']],S.anim?1:0)}
+ <h4>Στόχος ημέρας (πόντοι)</h4>${seg('data-gl',[[10,'10'],[20,'20'],[50,'50'],[100,'100']],S.goal||20)}
+ <h4>Στατιστικά</h4><div class="stats" style="margin-top:8px"><div class="stat"><b>${S.ans||0}</b><span>απαντήσεις</span></div><div class="stat"><b>${S.ans?acc+'%':'–'}</b><span>σωστές</span></div><div class="stat"><b>${S.xp}</b><span>πόντοι</span></div></div><p class="mute" style="margin:8px 0 0">${n} από ${L.length} μαθήματα · ${knownN()} λέξεις μαθημένες</p>
+ <h4>Αντίγραφο ασφαλείας</h4><p class="mute" style="margin:6px 0 0">Μετέφερε την πρόοδό σου σε άλλη συσκευή ή έκδοση με έναν κωδικό.</p><div class="bar"><button id="bx">Δημιουργία κωδικού</button><button id="bi">Επαναφορά από κωδικό</button></div>
+ ${sub==='export'?`<textarea id="bt" readonly rows="4" aria-label="Κωδικός προόδου">${code}</textarea><div class="bar"><button class="primary" id="bc">Αντιγραφή</button></div>`:''}${sub==='import'?`<textarea id="bt" rows="4" placeholder="Επικόλλησε εδώ τον κωδικό" aria-label="Κωδικός προόδου"></textarea><div class="bar"><button class="primary" id="ba">Εφαρμογή</button></div>`:''}<p id="bm" class="mute" aria-live="polite" style="margin:8px 0 0">${bmsg}</p>
+ <h4>Πρόοδος</h4><div class="bar" id="rs"><button id="rst">Μηδενισμός προόδου</button></div>
+ <div class="about"><b id="abt">Αρχαία από την αρχή</b>${L.length} μαθήματα · ${allWords().length} λέξεις · ${Object.keys(P).length} πίνακες<br>Δημιουργός: Χάρης Καρυπίδης<br>Έκδοση ${VERSION}</div>${sec}`;
+ const q=(a,f)=>$('#shb').querySelectorAll(`[${a}]`).forEach(b=>b.onclick=()=>{f(b.getAttribute(a));save();prefs();drawSheet()});
+ q('data-th',v=>S.theme=v);q('data-ac',v=>S.acc=v);q('data-sz',v=>S.size=+v);q('data-an',v=>S.anim=v==='1');q('data-gl',v=>S.goal=+v);
+ $('#bx').onclick=()=>{sub=sub==='export'?null:'export';bmsg='';drawSheet()};
+ $('#bi').onclick=()=>{sub=sub==='import'?null:'import';bmsg='';drawSheet()};
+ if($('#bc'))$('#bc').onclick=()=>{const t=$('#bt');t.select();const ok=()=>{$('#bm').textContent='Ο κωδικός αντιγράφηκε.'},no=()=>{t.select();$('#bm').textContent='Επίλεξε τον κωδικό και αντίγραψέ τον χειροκίνητα.'};try{navigator.clipboard.writeText(t.value).then(ok,no)}catch(e){no()}};
+ if($('#ba'))$('#ba').onclick=()=>{try{restore(dec($('#bt').value));sub=null;bmsg='Η πρόοδος επαναφέρθηκε.';drawSheet();VIEWS[cur]()}catch(e){$('#bm').textContent='Ο κωδικός δεν είναι έγκυρος.'}};
+ $('#abt').onclick=()=>{taps++;if(taps>=5){taps=0;if(!secretOpen){secretOpen=true;S.secret=1;save()}drawSheet()}};
+ if($('#sn'))$('#sn').onclick=()=>{secR=R[Math.random()*R.length|0];drawSheet()};
+ $('#rst').onclick=()=>{$('#rs').innerHTML='<b>Να σβηστεί όλη η πρόοδος;</b><button id="ry" class="primary">Ναι, μηδένισε</button><button id="rn">Άκυρο</button>';$('#ry').onclick=()=>{S.done={};S.box={};S.xp=0;S.streak={last:'',n:0};S.dxp=0;S.dday='';S.goalHit=0;S.ans=0;S.cor=0;S.secret=0;secretOpen=false;save();drawSheet();VIEWS[cur]()};$('#rn').onclick=drawSheet};
+}
+function openSettings(){
+ if(sheet)return;
+ sub=null;secretOpen=false;secR=null;bmsg='';taps=0;
+ const bd=document.createElement('div');bd.className='backdrop';
+ bd.innerHTML='<div class="sheet" role="dialog" aria-modal="true" aria-label="Ρυθμίσεις"><div class="grab"></div><div class="sh-head"><h3>Ρυθμίσεις</h3><button id="shx" aria-label="Κλείσιμο">✕</button></div><div id="shb"></div></div>';
+ document.body.appendChild(bd);sheet=bd;drawSheet();
+ bd.onclick=e=>{if(e.target===bd)closeSettings()};$('#shx').onclick=closeSettings;$('#shx').focus();
+}
+function closeSettings(){if(!sheet)return false;const bd=sheet;sheet=null;bd.classList.add('closing');setTimeout(()=>bd.remove(),canAnim()?260:0);return true}
+addEventListener('keydown',e=>{if(e.key==='Escape')closeSettings()});
+window.archaiaBack=()=>{if(closeSettings())return true;if(location.hash!==''&&location.hash!=='#home'){location.hash='home';return true}return false};
+const VIEWS={home,lessons:()=>{if(goLesson!==null){const i=goLesson;goLesson=null;lesson(i)}else lessons()},words,practice,texts};
+let cur='home';
+$('#tabs').innerHTML=TABS.map(t=>`<button data-v="${t[0]}"><svg viewBox="0 0 24 24" aria-hidden="true">${ICON[t[0]]}</svg>${t[1]}</button>`).join('')+'<i class="ind"></i>';
+function show(v,first){
+ if(!VIEWS[v])v='home';
+ const ci=TABS.findIndex(t=>t[0]===cur),ni=TABS.findIndex(t=>t[0]===v);cur=v;
+ document.querySelectorAll('#tabs button').forEach(b=>b.dataset.v===v?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
+ $('#tabs').style.setProperty('--i',ni);
+ const go=()=>{VIEWS[v]();main.dataset.v=v};
+ if(first){go();scrollTo(0,0)}else swap(go,ni>=ci?1:-1);
+}
+document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{if(location.hash.slice(1)===b.dataset.v)show(b.dataset.v);else location.hash=b.dataset.v});
+addEventListener('hashchange',()=>show(location.hash.slice(1)));
+$('#splash').onclick=()=>document.body.classList.add('skip');
+$('#gear').onclick=openSettings;
+document.querySelectorAll('.ver').forEach(e=>e.textContent='v'+VERSION);
+if(window.ResizeObserver){const nv=document.querySelector('nav.tabs');new ResizeObserver(()=>ROOT.style.setProperty('--tabh',nv.offsetHeight+'px')).observe(nv)}
+show(location.hash.slice(1),true);fillIn();
+</script>
+
+</body></html>
