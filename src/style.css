@@ -1,9 +1,9 @@
 /* Διάταξη: splash, μετά οθόνες με κάτω μπάρα. Ύφος ερυθρόμορφου αγγείου: πηλός, μαύρο μελάνι, τερακότα, μαίανδρος. */
 :root{--bg:#ead6b6;--card:#f5e8cf;--ink:#1f1510;--mute:#6a5646;--line:#cdb48d;--acc:#b0431d;--on:#fff6e6;--ok:#2d6a3e;--okbg:#d3e4c3;--no:#9b1b30;--nobg:#f0cfc4;--bar:#1f1510;--barfg:#ead6b6;
---u0:#b0431d;--u1:#9a6a12;--u2:#4f6a2c;--u3:#2f4d73;--u4:#7a3b64;--u5:#1d6b62;
+--u0:#b0431d;--u1:#9a6a12;--u2:#4f6a2c;--u3:#2f4d73;--u4:#7a3b64;--u5:#1d6b62;--u6:#a02c3a;--u7:#33667a;
 --disp:'GFS Didot','Noto Serif',serif;--body:'Noto Sans',system-ui,sans-serif}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17100d;--card:#241913;--ink:#f1dfc3;--mute:#b19a80;--line:#4a3629;--acc:#e47a4b;--on:#1c110b;--ok:#9bd3a3;--okbg:#1d3524;--no:#ffa0ad;--nobg:#47212a;--bar:#0e0907;--barfg:#f1dfc3;--u0:#e47a4b;--u1:#e0b25a;--u2:#a9bb6e;--u3:#7fa6d6;--u4:#d391bb;--u5:#6cc7bb;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#17100d;--card:#241913;--ink:#f1dfc3;--mute:#b19a80;--line:#4a3629;--acc:#e47a4b;--on:#1c110b;--ok:#9bd3a3;--okbg:#1d3524;--no:#ffa0ad;--nobg:#47212a;--bar:#0e0907;--barfg:#f1dfc3;--u0:#e47a4b;--u1:#e0b25a;--u2:#a9bb6e;--u3:#7fa6d6;--u4:#d391bb;--u5:#6cc7bb;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17100d;--card:#241913;--ink:#f1dfc3;--mute:#b19a80;--line:#4a3629;--acc:#e47a4b;--on:#1c110b;--ok:#9bd3a3;--okbg:#1d3524;--no:#ffa0ad;--nobg:#47212a;--bar:#0e0907;--barfg:#f1dfc3;--u0:#e47a4b;--u1:#e0b25a;--u2:#a9bb6e;--u3:#7fa6d6;--u4:#d391bb;--u5:#6cc7bb;--u6:#f08a96;--u7:#7cc4d8;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17100d;--card:#241913;--ink:#f1dfc3;--mute:#b19a80;--line:#4a3629;--acc:#e47a4b;--on:#1c110b;--ok:#9bd3a3;--okbg:#1d3524;--no:#ffa0ad;--nobg:#47212a;--bar:#0e0907;--barfg:#f1dfc3;--u0:#e47a4b;--u1:#e0b25a;--u2:#a9bb6e;--u3:#7fa6d6;--u4:#d391bb;--u5:#6cc7bb;--u6:#f08a96;--u7:#7cc4d8;color-scheme:dark}
 *{box-sizing:border-box}
 body{background-color:var(--bg);background-image:radial-gradient(var(--line) 1px,transparent 1.4px);background-size:22px 22px;color:var(--ink);font:1rem/1.6 var(--body)}
 g,.gr{font-family:var(--disp);font-size:1.12em}
@@ -157,3 +157,12 @@ body.noanim main,body.noanim main *,body.noanim .sheet,body.noanim .backdrop,bod
 .sw[aria-pressed="true"]{outline:3px solid var(--ink);outline-offset:2px}
 textarea{width:100%;margin-top:8px;font:12px/1.4 ui-monospace,Menlo,Consolas,monospace;padding:8px;background:var(--card);color:var(--ink);border:1.5px solid var(--ink);border-radius:2px;resize:vertical}
 .about b{cursor:default;user-select:none;-webkit-user-select:none}
+
+/* --- v4.0: τι νέο υπάρχει, πρόκληση ημέρας, λάθη μου, κάρτες --- */
+.card.wn{border-color:var(--acc);box-shadow:4px 4px 0 var(--acc)}.card.wn ul{margin:8px 0 0;padding-left:1.2em}.card.wn li{margin:4px 0;font-size:.95rem}
+.badge{font:500 .72rem var(--body);letter-spacing:.08em;text-transform:uppercase;border:1.5px solid var(--acc);color:var(--acc);padding:1px 8px;white-space:nowrap}
+.card.daily{border-left:6px solid var(--acc)}
+.seg.five{grid-template-columns:repeat(3,1fr)}.seg.five button{font-size:.85rem}.seg.five button:nth-child(n+4){border-top:1.5px solid var(--ink)}
+.face .big.rev{font-family:var(--body);font-size:2rem;line-height:1.25}
+.kbd-hint{font-size:.78rem;margin:10px 0 0;text-align:center}
+.about .wnlist{text-align:left;margin-top:10px}.about .wnlist ul{font-size:.85rem}

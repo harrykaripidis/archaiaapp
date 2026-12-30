@@ -1,4 +1,4 @@
-# Κλειδιά υπογραφής: ΠΟΤΕ στο GitHub
+# Κλειδιά υπογραφής: μένουν πάντα έξω από το GitHub
 *.jks
 *.keystore
 *.idsig
@@ -7,4 +7,5 @@ dist/
 android/build/
 android/*.apk
 node_modules/
+tests/shots/
 *.png.tmp
